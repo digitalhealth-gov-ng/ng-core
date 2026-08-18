@@ -4,7 +4,7 @@
 * [**Artifacts Summary**](artifacts.md)
 * **NG Requestor**
 
-## : NG Requestor - JSON Representation
+## : NG Requestor - JSON Representation 
 
 | |
 | :--- |
