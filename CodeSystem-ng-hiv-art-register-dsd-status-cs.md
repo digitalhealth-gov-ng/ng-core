@@ -17,7 +17,7 @@ Facility- and community-based differentiated-service-delivery model codes printe
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivArtRegisterDsdStatusVS](ValueSet-ng-hiv-art-register-dsd-status-vs.md)
+* [NG HIV ART Register DSD Status](ValueSet-ng-hiv-art-register-dsd-status-vs.md)
 
 
 
@@ -44,26 +44,6 @@ Facility- and community-based differentiated-service-delivery model codes printe
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Facility- and community-based differentiated-service-delivery model codes printed in column A33 of the National ART Register.",

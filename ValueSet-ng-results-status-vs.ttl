@@ -17,7 +17,7 @@
   ] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet ng-results-status-vs</b></p><a name=\"ng-results-status-vs\"> </a><a name=\"hcng-results-status-vs\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/R4/shareablevalueset.html\">Shareable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <a href=\"http://hl7.org/fhir/R4/codesystem-observation-status.html\"><code>http://hl7.org/fhir/observation-status</code></a><span title=\"Version is explicitly stated to be 4.0.1\"> version ?4.0.1</span></li></ul><p>This value set excludes codes based on the following rules:</p><ul><li>Exclude codes from<a href=\"http://hl7.org/fhir/R4/codesystem-observation-status.html\"><code>http://hl7.org/fhir/observation-status</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references\"> version ?4.0.1</span> where concept  is-a <a href=\"http://hl7.org/fhir/R4/codesystem-observation-status.html#observation-status-entered-in-error\">entered-in-error</a></li></ul></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet ng-results-status-vs</b></p><a name=\"ng-results-status-vs\"> </a><a name=\"hcng-results-status-vs\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/R4/shareablevalueset.html\">Shareable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <a href=\"http://hl7.org/fhir/R4/codesystem-observation-status.html\"><code>http://hl7.org/fhir/observation-status</code></a><span title=\"Version is explicitly stated to be 4.0.1\"> version ?4.0.1</span></li></ul><p>This value set excludes codes based on the following rules:</p><ul><li>Exclude codes from<a href=\"http://hl7.org/fhir/R4/codesystem-observation-status.html\"><code>http://hl7.org/fhir/observation-status</code></a><span title=\"Version is explicitly stated to be 4.0.1\"> version ?4.0.1</span> where concept  is-a <a href=\"http://hl7.org/fhir/R4/codesystem-observation-status.html#observation-status-entered-in-error\">entered-in-error</a></li></ul></div>"
   ] ;
   fhir:ValueSet.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-status-vs"] ;
   fhir:ValueSet.identifier [
@@ -30,7 +30,7 @@
   fhir:ValueSet.title [ fhir:value "Results Status Codes - IPS"] ;
   fhir:ValueSet.status [ fhir:value "active"] ;
   fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-08-12T13:22:49+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.date [ fhir:value "2026-08-18T06:18:50+01:00"^^xsd:dateTime] ;
   fhir:ValueSet.publisher [ fhir:value "NDHI"] ;
   fhir:ValueSet.contact [
      fhir:index 0 ;
@@ -39,28 +39,6 @@
        fhir:index 0 ;
        fhir:ContactPoint.system [ fhir:value "url" ] ;
        fhir:ContactPoint.value [ fhir:value "https://digitalhealth.gov.ng" ]
-     ], [
-       fhir:index 1 ;
-       fhir:ContactPoint.system [ fhir:value "email" ] ;
-       fhir:ContactPoint.value [ fhir:value "emeka2015@gmail.com" ]
-     ]
-  ], [
-     fhir:index 1 ;
-     fhir:ContactDetail.name [ fhir:value "Nigeria Digital in Health Initiative." ] ;
-     fhir:ContactDetail.telecom [
-       fhir:index 0 ;
-       fhir:ContactPoint.system [ fhir:value "email" ] ;
-       fhir:ContactPoint.value [ fhir:value "lekeojewale@gmail.com" ] ;
-       fhir:ContactPoint.use [ fhir:value "work" ]
-     ]
-  ], [
-     fhir:index 2 ;
-     fhir:ContactDetail.name [ fhir:value "Nigeria Digital in Health Initiative." ] ;
-     fhir:ContactDetail.telecom [
-       fhir:index 0 ;
-       fhir:ContactPoint.system [ fhir:value "email" ] ;
-       fhir:ContactPoint.value [ fhir:value "emeka2015@gmail.com" ] ;
-       fhir:ContactPoint.use [ fhir:value "work" ]
      ]
   ] ;
   fhir:ValueSet.description [ fhir:value "IPS Observation status codes allowable for results.  This value set includes all observation status codes except \\\"entered-in-error\\\" from http://hl7.org/fhir/observation-status."] ;
@@ -84,6 +62,7 @@
      fhir:ValueSet.compose.exclude [
        fhir:index 0 ;
        fhir:ValueSet.compose.include.system [ fhir:value "http://hl7.org/fhir/observation-status" ] ;
+       fhir:ValueSet.compose.include.version [ fhir:value "4.0.1" ] ;
        fhir:ValueSet.compose.include.filter [
          fhir:index 0 ;
          fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;

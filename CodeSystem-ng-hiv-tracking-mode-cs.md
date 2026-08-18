@@ -17,7 +17,7 @@ Tracking modes printed for T19–T23.
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivTrackingModeVS](ValueSet-ng-hiv-tracking-mode-vs.md)
+* [NG HIV Tracking Register Tracking Mode](ValueSet-ng-hiv-tracking-mode-vs.md)
 
 
 
@@ -44,26 +44,6 @@ Tracking modes printed for T19–T23.
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Tracking modes printed for T19–T23.",

@@ -17,11 +17,11 @@ Local codes required to represent the Integrated Laboratory Monitoring Register 
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivIntLabRegisterDsdStatusVS](ValueSet-ng-hiv-int-lab-register-dsd-status-vs.md)
-* [NgHivIntLabRegisterModeOfTestingVS](ValueSet-ng-hiv-int-lab-register-mode-of-testing-vs.md)
-* [NgHivIntLabRegisterMonitoringTypeVS](ValueSet-ng-hiv-int-lab-register-monitoring-type-vs.md)
-* [NgHivIntLabRegisterViralLoadCategoryVS](ValueSet-ng-hiv-int-lab-register-viral-load-category-vs.md)
-* [NgHivIntLabRegisterViralLoadDisaggregationVS](ValueSet-ng-hiv-int-lab-register-viral-load-disaggregation-vs.md)
+* [NG HIV Integrated Laboratory Register DSD Status](ValueSet-ng-hiv-int-lab-register-dsd-status-vs.md)
+* [NG HIV Integrated Laboratory Register Mode of Testing](ValueSet-ng-hiv-int-lab-register-mode-of-testing-vs.md)
+* [NG HIV Integrated Laboratory Register Monitoring Type](ValueSet-ng-hiv-int-lab-register-monitoring-type-vs.md)
+* [NG HIV Integrated Laboratory Register Viral-Load Category](ValueSet-ng-hiv-int-lab-register-viral-load-category-vs.md)
+* [NG HIV Integrated Laboratory Register Viral-Load Disaggregation](ValueSet-ng-hiv-int-lab-register-viral-load-disaggregation-vs.md)
 
 
 
@@ -48,26 +48,6 @@ Local codes required to represent the Integrated Laboratory Monitoring Register 
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Local codes required to represent the Integrated Laboratory Monitoring\nRegister revised November 2025. The source workbook does not provide a complete\nEID-entry-point legend or a POC error-code catalogue; those values are therefore\nrepresented using existing terminology or free text in the logical model.",

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-monthly-summary-cs | *Version*:0.0.0 |
-| Draft as of 2026-07-29 | *Computable Name*:NgHivArtMonthlySummaryCS |
+| Active as of 2026-07-29 | *Computable Name*:NgHivArtMonthlySummaryCS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.20 | |
 
  
@@ -17,19 +17,19 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivArtMonthlyAgeGroupVS](ValueSet-ng-hiv-art-monthly-age-group-vs.md)
-* [NgHivArtMonthlyAhdCategoryVS](ValueSet-ng-hiv-art-monthly-ahd-category-vs.md)
-* [NgHivArtMonthlyCervicalAgeGroupVS](ValueSet-ng-hiv-art-monthly-cervical-age-group-vs.md)
-* [NgHivArtMonthlyCervicalScreeningResultVS](ValueSet-ng-hiv-art-monthly-cervical-screening-result-vs.md)
-* [NgHivArtMonthlyCervicalScreeningTimingVS](ValueSet-ng-hiv-art-monthly-cervical-screening-timing-vs.md)
-* [NgHivArtMonthlyCervicalTreatmentTypeVS](ValueSet-ng-hiv-art-monthly-cervical-treatment-type-vs.md)
-* [NgHivArtMonthlyCmResultVS](ValueSet-ng-hiv-art-monthly-cm-result-vs.md)
-* [NgHivArtMonthlyCragAgeGroupVS](ValueSet-ng-hiv-art-monthly-crag-age-group-vs.md)
-* [NgHivArtMonthlyCragResultVS](ValueSet-ng-hiv-art-monthly-crag-result-vs.md)
-* [NgHivArtMonthlyIndicatorVS](ValueSet-ng-hiv-art-monthly-indicator-vs.md)
-* [NgHivArtMonthlyInterruptionOutcomeVS](ValueSet-ng-hiv-art-monthly-interruption-outcome-vs.md)
-* [NgHivArtMonthlyMmdDurationVS](ValueSet-ng-hiv-art-monthly-mmd-duration-vs.md)
-* [NgHivArtMonthlyTbAhdAgeGroupVS](ValueSet-ng-hiv-art-monthly-tb-ahd-age-group-vs.md)
+* [NG HIV ART Monthly Age Groups](ValueSet-ng-hiv-art-monthly-age-group-vs.md)
+* [NG HIV ART Monthly AHD Categories](ValueSet-ng-hiv-art-monthly-ahd-category-vs.md)
+* [NG HIV ART Monthly Cervical Screening Age Groups](ValueSet-ng-hiv-art-monthly-cervical-age-group-vs.md)
+* [NG HIV ART Monthly Cervical Screening Results](ValueSet-ng-hiv-art-monthly-cervical-screening-result-vs.md)
+* [NG HIV ART Monthly Cervical Screening Timing](ValueSet-ng-hiv-art-monthly-cervical-screening-timing-vs.md)
+* [NG HIV ART Monthly Cervical Treatment Types](ValueSet-ng-hiv-art-monthly-cervical-treatment-type-vs.md)
+* [NG HIV ART Monthly Cryptococcal Meningitis Results](ValueSet-ng-hiv-art-monthly-cm-result-vs.md)
+* [NG HIV ART Monthly CrAg Age Groups](ValueSet-ng-hiv-art-monthly-crag-age-group-vs.md)
+* [NG HIV ART Monthly Serum CrAg Results](ValueSet-ng-hiv-art-monthly-crag-result-vs.md)
+* [NG HIV ART Monthly Summary Indicators](ValueSet-ng-hiv-art-monthly-indicator-vs.md)
+* [NG HIV ART Monthly Interruption Outcomes](ValueSet-ng-hiv-art-monthly-interruption-outcome-vs.md)
+* [NG HIV ART Monthly MMD Duration](ValueSet-ng-hiv-art-monthly-mmd-duration-vs.md)
+* [NG HIV ART Monthly TB and AHD Age Groups](ValueSet-ng-hiv-art-monthly-tb-ahd-age-group-vs.md)
 
 
 
@@ -47,7 +47,7 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
   "version" : "0.0.0",
   "name" : "NgHivArtMonthlySummaryCS",
   "title" : "NG HIV ART Monthly Summary Codes",
-  "status" : "draft",
+  "status" : "active",
   "experimental" : false,
   "date" : "2026-07-29",
   "publisher" : "NDHI",
@@ -56,26 +56,6 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Indicator, stratifier-dimension and local disaggregation codes for the Nigeria ART Monthly Summary Form revised November 2025.",
@@ -279,27 +259,27 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
   },
   {
     "code" : "age-1-4",
-    "display" : "1–4 years"
+    "display" : "1-4 years"
   },
   {
     "code" : "age-5-9",
-    "display" : "5–9 years"
+    "display" : "5-9 years"
   },
   {
     "code" : "age-10-14",
-    "display" : "10–14 years"
+    "display" : "10-14 years"
   },
   {
     "code" : "age-15-19",
-    "display" : "15–19 years"
+    "display" : "15-19 years"
   },
   {
     "code" : "age-20-24",
-    "display" : "20–24 years"
+    "display" : "20-24 years"
   },
   {
     "code" : "age-25-49",
-    "display" : "25–49 years"
+    "display" : "25-49 years"
   },
   {
     "code" : "age-50-plus",
@@ -311,7 +291,7 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
   },
   {
     "code" : "age-5-14",
-    "display" : "5–14 years"
+    "display" : "5-14 years"
   },
   {
     "code" : "age-15-plus",
@@ -319,7 +299,7 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
   },
   {
     "code" : "age-10-14-crag",
-    "display" : "10–14 years"
+    "display" : "10-14 years"
   },
   {
     "code" : "age-15-plus-crag",
@@ -327,31 +307,31 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
   },
   {
     "code" : "cervical-age-15-19",
-    "display" : "15–19 years"
+    "display" : "15-19 years"
   },
   {
     "code" : "cervical-age-20-24",
-    "display" : "20–24 years"
+    "display" : "20-24 years"
   },
   {
     "code" : "cervical-age-25-29",
-    "display" : "25–29 years"
+    "display" : "25-29 years"
   },
   {
     "code" : "cervical-age-30-34",
-    "display" : "30–34 years"
+    "display" : "30-34 years"
   },
   {
     "code" : "cervical-age-35-39",
-    "display" : "35–39 years"
+    "display" : "35-39 years"
   },
   {
     "code" : "cervical-age-40-44",
-    "display" : "40–44 years"
+    "display" : "40-44 years"
   },
   {
     "code" : "cervical-age-45-49",
-    "display" : "45–49 years"
+    "display" : "45-49 years"
   },
   {
     "code" : "cervical-age-50-plus",
@@ -363,7 +343,7 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
   },
   {
     "code" : "mmd-3-5-months",
-    "display" : "3–5 months"
+    "display" : "3-5 months"
   },
   {
     "code" : "mmd-6-plus-months",

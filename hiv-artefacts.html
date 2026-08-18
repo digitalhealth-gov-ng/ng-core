@@ -128,6 +128,7 @@
       <li><a href="general.html">General Requirements</a></li>
       <li><a href="clinical-notes.html">General Clinical Notes</a></li>
       <li><a href="provenance.html">Basic Provenance</a></li>
+      <li><a href="functional-non-functional.html">EMR Functional n Non-Func. Req.</a></li>
       <li><a href="nhmis.html">Relationship with NHMIS</a></li>
       <li><a href="registries.html">Registries &amp; Shared Services</a></li>
       <li><a href="other-igs.html">Relationship with Other IGs</a></li>
@@ -233,7 +234,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#questionnaire-forms" id="markdown-toc-questionnaire-forms">Questionnaire (Forms)</a></li>
   <li><a href="#questionnaireresponse-example-forms" id="markdown-toc-questionnaireresponse-example-forms">QuestionnaireResponse (Example Forms)</a></li>
   <li><a href="#logical-models-registers-and-worksheets" id="markdown-toc-logical-models-registers-and-worksheets">Logical Models (Registers and Worksheets)</a></li>
-  <li><a href="#measure-and-measurereport-aggregates---draft" id="markdown-toc-measure-and-measurereport-aggregates---draft">Measure and MeasureReport (Aggregates) - DRAFT</a></li>
+  <li><a href="#measure-and-measurereport-aggregates" id="markdown-toc-measure-and-measurereport-aggregates">Measure and MeasureReport (Aggregates)</a></li>
   <li><a href="#hiv-terminologies" id="markdown-toc-hiv-terminologies">HIV Terminologies</a></li>
   <li><a href="#exchange-documents" id="markdown-toc-exchange-documents">Exchange Documents</a></li>
   <li><a href="#implementation-guidance" id="markdown-toc-implementation-guidance">Implementation Guidance</a></li>
@@ -250,7 +251,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>These Nigeria Core profiles provide the patient, workforce, organisation, location, relationship, and encounter context required by HIV programme artefacts.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -301,7 +302,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>These Nigeria Core clinical profiles support the extraction, persistence, exchange, and reuse of structured data collected through HIV programme forms and workflows.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -372,7 +373,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>These Questionnaire artefacts support structured collection of HIV care, treatment, transfer, pharmacy, enhanced adherence counselling, and integrated laboratory information.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -413,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>The following QuestionnaireResponse examples demonstrate how completed HIV programme forms can be represented and exchanged using FHIR.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -469,7 +470,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>These logical models describe the data structures used for longitudinal programme monitoring, clinical follow-up, laboratory monitoring, client tracking, and pharmacy operations.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -506,11 +507,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h3 id="measure-and-measurereport-aggregates---draft">Measure and MeasureReport (Aggregates) - DRAFT</h3>
+<h3 id="measure-and-measurereport-aggregates">Measure and MeasureReport (Aggregates)</h3>
 
 <p>These artefacts define aggregate reporting logic and demonstrate submission of programme and NHMIS reporting results.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -520,14 +521,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </thead>
   <tbody>
     <tr>
-      <td><a href="Measure-NgMeasure-NHMIS-001.html">NHMIS Monthly Outpatient Attendance Measure</a></td>
-      <td>Defines the computable aggregate measure, population criteria, and reporting logic for the published monthly attendance indicator.</td>
-      <td>Reporting implementations <strong>SHALL</strong> use the published Measure definition for calculation and disaggregation.</td>
-    </tr>
-    <tr>
-      <td><a href="MeasureReport-NgMeasureReport-NHMIS-001.html">NHMIS Monthly Outpatient Attendance Measure Report</a></td>
+      <td><a href="MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.html">Example HIV ART Monthly Summary MeasureReport</a></td>
       <td>Provides a conformant aggregate result instance for the reporting period and measure.</td>
-      <td>Submitted aggregate results <strong>SHALL</strong> conform to the published MeasureReport artefact, reference the applicable Measure, and include the reporting period, subject or reporter, status, type, and required groups or populations.</td>
+      <td>Submitted aggregate results <strong>SHALL</strong> conform to the published <a href="StructureDefinition-ng-measure-report.html">NgMeasureReport</a> artefact, reference <a href="StructureDefinition-ng-measure.html">NgMeasure</a>, and include the reporting period, subject or reporter, status, type, and required groups or populations.</td>
     </tr>
   </tbody>
 </table>
@@ -538,7 +534,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="hiv-codesystems">HIV CodeSystems</h4>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -694,7 +690,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h5 id="clinical-and-programme-form-valuesets">Clinical and Programme Form ValueSets</h5>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -873,7 +869,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h5 id="register-and-worksheet-valuesets">Register and Worksheet ValueSets</h5>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -1022,7 +1018,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h5 id="art-monthly-reporting-valuesets">ART Monthly Reporting ValueSets</h5>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -1106,7 +1102,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="hiv-conceptmaps">HIV ConceptMaps</h4>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -1131,7 +1127,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Systems performing translation <strong>SHOULD</strong> use the published ConceptMap or <code class="language-plaintext highlighter-rouge">$translate</code>, retain the source coding, record the target coding and equivalence, and <strong>SHALL NOT</strong> treat experimental mappings as clinically authoritative without programme validation.</td>
     </tr>
     <tr>
-      <td><a href="ConceptMap-WHOHivToNgHivLocal.html">WHO HIV Concepts → NG HIV Local Concepts</a></td>
+      <td><a href="ConceptMap-NgHivLocalToWHOHiv.html">NG HIV Local Concepts → WHO HIV Concepts</a></td>
       <td>Maps WHO HIV Concepts to Nigeria HIV local concepts to identifiers to support standardised exchange of HIV program data.</td>
       <td>Systems performing translation <strong>SHOULD</strong> use the published ConceptMap or <code class="language-plaintext highlighter-rouge">$translate</code>, retain the source coding, record the target coding and equivalence, and <strong>SHALL NOT</strong> treat experimental mappings as clinically authoritative without programme validation.</td>
     </tr>
@@ -1142,7 +1138,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>These artefacts support document-based exchange and traceability of HIV information between authorised facilities, laboratories, pharmacies, programmes, repositories, and health information exchanges.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -1193,7 +1189,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Aug 12, 2026 13:22+0100">2026-08-12</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 06:18+0100">2026-08-18</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

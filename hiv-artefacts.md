@@ -82,14 +82,13 @@ These logical models describe the data structures used for longitudinal programm
 | [NG HIV Tracking Register](StructureDefinition-NgHivTrackingRegister.md) | Defines the structure for tracing clients, recording contact attempts, outcomes, DSD information, and discontinuation or defaulting reasons. | Implementations using this programme tool**SHOULD**preserve its mandatory data semantics when mapping to operational FHIR resources; they**SHALL**document any omitted or transformed fields. |
 | [NG HIV Pharmacy Daily Worksheet](StructureDefinition-NgHivPharmacyDailyWorksheet.md) | Defines daily pharmacy activity, medicine movement, regimen and DSD summaries, and HEI prophylaxis information. | Implementations using this programme tool**SHOULD**preserve its mandatory data semantics when mapping to operational FHIR resources; they**SHALL**document any omitted or transformed fields. |
 
-### Measure and MeasureReport (Aggregates) - DRAFT
+### Measure and MeasureReport (Aggregates)
 
 These artefacts define aggregate reporting logic and demonstrate submission of programme and NHMIS reporting results.
 
 | | | |
 | :--- | :--- | :--- |
-| [NHMIS Monthly Outpatient Attendance Measure](Measure-NgMeasure-NHMIS-001.md) | Defines the computable aggregate measure, population criteria, and reporting logic for the published monthly attendance indicator. | Reporting implementations**SHALL**use the published Measure definition for calculation and disaggregation. |
-| [NHMIS Monthly Outpatient Attendance Measure Report](MeasureReport-NgMeasureReport-NHMIS-001.md) | Provides a conformant aggregate result instance for the reporting period and measure. | Submitted aggregate results**SHALL**conform to the published MeasureReport artefact, reference the applicable Measure, and include the reporting period, subject or reporter, status, type, and required groups or populations. |
+| [Example HIV ART Monthly Summary MeasureReport](MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.md) | Provides a conformant aggregate result instance for the reporting period and measure. | Submitted aggregate results**SHALL**conform to the published[NgMeasureReport](StructureDefinition-ng-measure-report.md)artefact, reference[NgMeasure](StructureDefinition-ng-measure.md), and include the reporting period, subject or reporter, status, type, and required groups or populations. |
 
 ### HIV Terminologies
 
@@ -226,7 +225,7 @@ The HIV terminology artefacts provide controlled codes, permitted answer sets, r
 | [NG HIV LOINC to SNOMED CT (Experimental)](ConceptMap-NgHivLOINCToSNOMEDCT.md) | Maps selected HIV laboratory and observation identifiers expressed in LOINC to semantically corresponding SNOMED CT concepts for cross-terminology search, analytics, and clinical interpretation. | Systems performing translation**SHOULD**use the published ConceptMap or`$translate`, retain the source coding, record the target coding and equivalence, and**SHALL NOT**treat experimental mappings as clinically authoritative without programme validation. |
 | [NG HIV Local Concepts to SNOMED CT (Experimental)](ConceptMap-NgHivLocalToSNOMEDCT.md) | Maps Nigeria HIV local clinical and programme concepts to SNOMED CT to support semantic normalisation and exchange with systems using SNOMED CT. | Systems performing translation**SHOULD**use the published ConceptMap or`$translate`, retain the source coding, record the target coding and equivalence, and**SHALL NOT**treat experimental mappings as clinically authoritative without programme validation. |
 | [NG HIV Local Concepts → LOINC](ConceptMap-NgHivLocalToLOINC.md) | Maps Nigeria HIV local laboratory and observation concepts to LOINC identifiers to support standardised ordering, result exchange, and analytics. | Systems performing translation**SHOULD**use the published ConceptMap or`$translate`, retain the source coding, record the target coding and equivalence, and**SHALL NOT**treat experimental mappings as clinically authoritative without programme validation. |
-| [WHO HIV Concepts → NG HIV Local Concepts](ConceptMap-WHOHivToNgHivLocal.md) | Maps WHO HIV Concepts to Nigeria HIV local concepts to identifiers to support standardised exchange of HIV program data. | Systems performing translation**SHOULD**use the published ConceptMap or`$translate`, retain the source coding, record the target coding and equivalence, and**SHALL NOT**treat experimental mappings as clinically authoritative without programme validation. |
+| [NG HIV Local Concepts → WHO HIV Concepts](ConceptMap-NgHivLocalToWHOHiv.md) | Maps WHO HIV Concepts to Nigeria HIV local concepts to identifiers to support standardised exchange of HIV program data. | Systems performing translation**SHOULD**use the published ConceptMap or`$translate`, retain the source coding, record the target coding and equivalence, and**SHALL NOT**treat experimental mappings as clinically authoritative without programme validation. |
 
 ### Exchange Documents
 

@@ -17,7 +17,7 @@ High-level DSD model codes printed in T15.
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivTrackingDsdModelVS](ValueSet-ng-hiv-tracking-dsd-model-vs.md)
+* [NG HIV Tracking Register DSD Model](ValueSet-ng-hiv-tracking-dsd-model-vs.md)
 
 
 
@@ -44,26 +44,6 @@ High-level DSD model codes printed in T15.
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "High-level DSD model codes printed in T15.",

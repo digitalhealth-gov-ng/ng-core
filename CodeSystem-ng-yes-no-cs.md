@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-yes-no-cs | *Version*:0.0.0 |
-| Active as of 2026-08-12 | *Computable Name*:NgYesNoCS |
+| Active as of 2026-08-18 | *Computable Name*:NgYesNoCS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.111 | |
 
  
@@ -17,8 +17,8 @@ Yes/No Codes Represented as Boolean.
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivLocalConceptsVS](ValueSet-ng-hiv-local-concepts.md)
-* [NgYesNoVS](ValueSet-ng-yes-no-vs.md)
+* [NG HIV Local Concepts](ValueSet-ng-hiv-local-concepts.md)
+* [NG Yes/No Codes VS](ValueSet-ng-yes-no-vs.md)
 
 
 
@@ -38,33 +38,13 @@ Yes/No Codes Represented as Boolean.
   "title" : "Yes/No Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-12T13:22:49+01:00",
+  "date" : "2026-08-18T06:18:50+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Yes/No Codes Represented as Boolean.",

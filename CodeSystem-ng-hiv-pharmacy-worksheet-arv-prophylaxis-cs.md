@@ -17,7 +17,7 @@ ARV prophylaxis codes printed in W17 for HIV-exposed infants.
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivPharmacyWorksheetArvProphylaxisVS](ValueSet-ng-hiv-pharmacy-worksheet-arv-prophylaxis-vs.md)
+* [NG HIV Pharmacy Worksheet HEI ARV Prophylaxis Regimen](ValueSet-ng-hiv-pharmacy-worksheet-arv-prophylaxis-vs.md)
 
 
 
@@ -44,26 +44,6 @@ ARV prophylaxis codes printed in W17 for HIV-exposed infants.
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "ARV prophylaxis codes printed in W17 for HIV-exposed infants.",

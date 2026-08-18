@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CapabilityStatement/NgCoreServerRequirements | *Version*:0.0.0 |
 | Active as of 2026-08-09 | *Computable Name*:NgCoreServerRequirements |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.13.21 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.13.1 | |
 | **Usage:**Clinical Venue: , Clinical Venue: , Clinical Venue:  | |
 
  
@@ -210,26 +210,6 @@ The runtime CapabilityStatement returned by `GET [base]/metadata` SHALL describe
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Authoritative computable FHIR R4 server requirements defining the Nigeria Core\nnational server capability baseline.",

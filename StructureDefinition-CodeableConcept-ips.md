@@ -17,7 +17,7 @@ This profile represents the constraint applied to the CodeableConcept data type 
 
 **Usages:**
 
-* Use this DataType Profile: [DiagnosticReport (IPS)](StructureDefinition-ng-diagnostic-report.md), [NG IPS Composition](StructureDefinition-ng-ips-composition.md) and [Specimen profile](StructureDefinition-ng-specimen.md)
+* Use this DataType Profile: [DiagnosticReport (IPS)](StructureDefinition-ng-diagnostic-report.md), [Bundle NG IPS Composition](StructureDefinition-ng-ips-composition.md) and [NG Specimen](StructureDefinition-ng-specimen.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ng.gov.digitalhealth.fhir-ig|current/StructureDefinition/StructureDefinition-CodeableConcept-ips.json)
 
@@ -53,26 +53,6 @@ Other representations of profile: [CSV](StructureDefinition-CodeableConcept-ips.
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "This profile represents the constraint applied to the CodeableConcept data type by the International Patient Summary (IPS) FHIR Implementation Guide to use the Coding-uv-ips data type profile.",

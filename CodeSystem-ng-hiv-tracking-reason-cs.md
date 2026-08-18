@@ -17,7 +17,7 @@ Reason-for-tracking codes printed for T16.
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivTrackingReasonVS](ValueSet-ng-hiv-tracking-reason-vs.md)
+* [NG HIV Tracking Register Reason for Tracking](ValueSet-ng-hiv-tracking-reason-vs.md)
 
 
 
@@ -44,26 +44,6 @@ Reason-for-tracking codes printed for T16.
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Reason-for-tracking codes printed for T16.",

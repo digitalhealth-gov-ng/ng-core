@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CapabilityStatement/NgGeneralHospitalTerminologyCapability | *Version*:0.0.0 |
 | Active as of 2026-08-09 | *Computable Name*:NgGeneralHospitalTerminologyCapability |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.13.10 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.13.6 | |
 | **Usage:**Clinical Venue:  | |
 
  
@@ -82,26 +82,6 @@ Where declared by the computable CapabilityStatement, the following server-level
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Minimum computable FHIR requirements for the Nigeria Core Terminology Service role in General Hospital facilities.",

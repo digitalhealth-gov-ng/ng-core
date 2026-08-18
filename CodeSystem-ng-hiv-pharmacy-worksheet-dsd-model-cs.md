@@ -17,7 +17,7 @@ DSD models represented by W9 and W10.
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivPharmacyWorksheetDsdModelVS](ValueSet-ng-hiv-pharmacy-worksheet-dsd-model-vs.md)
+* [NG HIV Pharmacy Worksheet DSD Model](ValueSet-ng-hiv-pharmacy-worksheet-dsd-model-vs.md)
 
 
 
@@ -44,26 +44,6 @@ DSD models represented by W9 and W10.
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "DSD models represented by W9 and W10.",

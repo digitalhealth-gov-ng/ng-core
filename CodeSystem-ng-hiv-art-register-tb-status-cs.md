@@ -17,7 +17,7 @@ Combined TB screening, diagnostic and treatment status codes printed on column A
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgHivArtRegisterTbStatusVS](ValueSet-ng-hiv-art-register-tb-status-vs.md)
+* [NG HIV ART Register TB Status](ValueSet-ng-hiv-art-register-tb-status-vs.md)
 
 
 
@@ -44,26 +44,6 @@ Combined TB screening, diagnostic and treatment status codes printed on column A
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Combined TB screening, diagnostic and treatment status codes printed on column A20 of the National ART Register.",

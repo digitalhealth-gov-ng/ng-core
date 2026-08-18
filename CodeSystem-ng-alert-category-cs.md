@@ -17,7 +17,7 @@ Categories used to classify alerts represented using the Nigeria Alert Flag prof
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NgAlertCategoryVS](ValueSet-ng-alert-category-vs.md)
+* [Nigeria Alert Category Value Set](ValueSet-ng-alert-category-vs.md)
 
 
 
@@ -44,26 +44,6 @@ Categories used to classify alerts represented using the Nigeria Alert Flag prof
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "Categories used to classify alerts represented using the Nigeria Alert Flag profile.",

@@ -11,8 +11,6 @@
 | Draft as of 2026-07-10 | *Computable Name*:NigeriaCore |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1 | |
 
-### Introduction
-
 This implementation guide is under active development (version 0.0.0) and is not yet a final, normative release.
 
 The Nigeria Core FHIR Implementation Guide provides the national foundation for standards-based health information exchange in Nigeria. It defines a reusable minimum set of FHIR profiles, extensions, terminology bindings, identifiers, RESTful interactions, and implementation expectations for government institutions, health programmes, regulators, healthcare providers, registries, vendors, and other digital health platforms.
@@ -41,7 +39,7 @@ The guide provides a foundation for eCHIS, MNCH, HIV, tuberculosis, malaria, imm
 
 **Profile and Interaction Support:** A system supports both Nigeria Core Profile content and the defined RESTful interactions for exchanging that content.
 
-See [Conformance Requirements](conformance.md) for the rules used to claim conformance.
+See **Conformance Requirements** for the rules used to claim conformance.
 
 ### National Interoperability Context
 
@@ -61,8 +59,9 @@ It also supports the Nigeria [Shared Health Record](ng-ps.md), aligned where app
 
 | | |
 | :--- | :--- |
-| [Conformance](conformance.md) | Conformance rules,[General requirements](general.md),[Must Support](general.md),[Clinical notes](clinical-notes.md),[Basic Provenance](provenance.md),[security](security.md)and[relationship with other IGs](other-igs.md). |
-| [FHIR Artifacts](artifacts.md) | Formal profiles, extensions, logical models, and other FHIR artefacts. |
+| **Conformance** | Conformance rules,[General requirements](general.md),[Must Support](general.md),[Clinical notes](clinical-notes.md),[Basic Provenance](provenance.md),[security](security.md)and[relationship with other IGs](other-igs.md). |
+| [EMR Functional and Non-Functional Requirements](functional-non-functional.md) | The functional and non-functional requirement inventories broad electronic health record and health information system capability set. |
+| **FHIR Artifacts** | Formal profiles, extensions, logical models, and other FHIR artefacts. First arranged by health programs |
 | [Search Parameters and Operations](index.md) | Nigeria Core operations and search parameters. |
 | [Terminology](artifacts.md#terminology-value-sets) | CodeSystems, ValueSets, ConceptMaps, and terminology bindings. |
 | [Capability Statements](index.md) | Expected server and client capabilities. |
@@ -135,7 +134,19 @@ Nigeria Core supports harmonisation of Nigerian health data standards, reuse of 
 
 The guide will evolve through stakeholder review, technical working groups, Connectathons, implementation feedback, formal standards processes—including the Standards Organisation of Nigeria—and real-world testing.
 
-### Dependencies
+### Governance Principles and Dependencies
+
+Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and explicitly declared R4-compatible HL7 Terminology package at the time of an IG release. Canonical references resolvable through package dependencies SHALL be version-pinned during publication. Terminology package upgrades SHALL be deliberate IG dependency upgrades rather than automatic runtime changes.
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -162,26 +173,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     "telecom" : [{
       "system" : "url",
       "value" : "https://digitalhealth.gov.ng"
-    },
-    {
-      "system" : "email",
-      "value" : "emeka2015@gmail.com"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "lekeojewale@gmail.com",
-      "use" : "work"
-    }]
-  },
-  {
-    "name" : "Nigeria Digital in Health Initiative.",
-    "telecom" : [{
-      "system" : "email",
-      "value" : "emeka2015@gmail.com",
-      "use" : "work"
     }]
   }],
   "description" : "The Nigeria Core Implementation Guide defines the minimum set of FHIR RESTful interactions for each of the Nigeria Core Profiles to access patient data. The Profiles are updated monthly to support the latest requirements from The Nigeria Digital in Health Initiative under Sector Wide Approach (SWaP) for Health Information in Nigeria.",
@@ -196,16 +187,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
   "license" : "CC0-1.0",
   "fhirVersion" : ["4.0.1"],
   "dependsOn" : [{
-    "id" : "hl7tx",
-    "extension" : [{
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment",
-      "valueMarkdown" : "Automatically added as a dependency - all IGs depend on HL7 Terminology"
-    }],
-    "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
-    "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
-  },
-  {
     "id" : "hl7ext",
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment",
@@ -216,10 +197,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     "version" : "5.3.0"
   },
   {
+    "id" : "hl7_terminology_r4",
+    "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
+    "packageId" : "hl7.terminology.r4",
+    "version" : "7.3.0"
+  },
+  {
     "id" : "hl7_fhir_uv_ips",
     "uri" : "http://hl7.org/fhir/uv/ips/ImplementationGuide/hl7.fhir.uv.ips",
     "packageId" : "hl7.fhir.uv.ips",
     "version" : "2.0.1"
+  },
+  {
+    "id" : "smart_who_int_hiv",
+    "uri" : "http://smart.who.int/hiv/ImplementationGuide/smart.who.int.hiv",
+    "packageId" : "smart.who.int.hiv",
+    "version" : "1.0.0"
   },
   {
     "id" : "hl7_fhir_uv_xver_r5_r4",
@@ -258,6 +251,17 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       {
         "url" : "value",
         "valueString" : "2.16.840.1.113884.3.9944.1"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueString" : "pin-canonicals"
+      },
+      {
+        "url" : "value",
+        "valueString" : "pin-multiples"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -554,6 +558,17 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "code",
+        "valueCode" : "pin-canonicals"
+      },
+      {
+        "url" : "value",
+        "valueString" : "pin-multiples"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
         "valueCode" : "autoload-resources"
       },
       {
@@ -807,54 +822,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     "resource" : [{
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-mnch-referral-bundle.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-mnch-referral-bundle"
-      },
-      "name" : "2-NGReferral MNCH Transaction Bundle",
-      "description" : "Transaction bundle for MNCH referrals between facilities and/or payers.\nMUST contain a Patient and a ServiceRequest (the referral order).\nOptional entries (Communication, Task, etc.) may support initiation, response, and tracking.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-aefi-report-bundle.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-aefi-report-bundle"
-      },
-      "name" : "4-NG AEFI Report Bundle",
-      "description" : "Minimal transaction bundle to report an AEFI with Patient, Immunization, AdverseEvent, and supporting data.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-imm-smart-scheduler-bundle.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-imm-smart-scheduler-bundle"
-      },
-      "name" : "4-NG Immunization SMART Scheduler Bundle",
-      "description" : "A minimal transaction bundle to schedule an immunization visit with optional recommendations.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Observation"
       },
       {
@@ -867,38 +834,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       "name" : "Alcohol Use Observation Example",
       "description" : "An example indicating an average consumption of one alcoholic drink per day.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-observation-alcohol-use"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-art-eligibility-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-art-eligibility-status-vs"
-      },
-      "name" : "ART Eligibility Status",
-      "description" : "ART Eligibility Status",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-plan-for-next-step-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-plan-for-next-step-vs"
-      },
-      "name" : "ART Not Started - Plan For Next Step",
-      "description" : "Codes used for representing the plan for next steps when a patient didn't start ART the same day.",
-      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -960,56 +895,72 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       "reference" : {
         "reference" : "StructureDefinition/ng-ips-bundle"
       },
-      "name" : "Bundle (IPS)",
+      "name" : "Bundle NG (IPS)",
       "description" : "This profile represents the constraints applied to the Bundle resource by the International Patient Summary (IPS) FHIR Implementation Guide.",
       "exampleBoolean" : false
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
+        "valueString" : "StructureDefinition:resource"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-cervical-cancer-screening-type-vs.html"
+        "valueUri" : "StructureDefinition-ng-aefi-report-bundle.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-hiv-cervical-cancer-screening-type-vs"
+        "reference" : "StructureDefinition/ng-aefi-report-bundle"
       },
-      "name" : "Cervical Cancer Screening Type",
-      "description" : "Codes used for representing the cervical screening type.",
+      "name" : "Bundle NG AEFI Report",
+      "description" : "Minimal transaction bundle to report an AEFI with Patient, Immunization, AdverseEvent, and supporting data.",
       "exampleBoolean" : false
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
+        "valueString" : "StructureDefinition:resource"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-children-developmental-milestone-cs.html"
+        "valueUri" : "StructureDefinition-ng-imm-smart-scheduler-bundle.html"
       }],
       "reference" : {
-        "reference" : "CodeSystem/ng-children-developmental-milestone-cs"
+        "reference" : "StructureDefinition/ng-imm-smart-scheduler-bundle"
       },
-      "name" : "Children Developmental Milestone Codes CodeSystem",
-      "description" : "Code used for representing the child's developmental milestone.",
+      "name" : "Bundle NG Immunization SMART Scheduler",
+      "description" : "A minimal transaction bundle to schedule an immunization visit with optional recommendations.",
       "exampleBoolean" : false
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
+        "valueString" : "StructureDefinition:resource"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-children-developmental-milestone-vs.html"
+        "valueUri" : "StructureDefinition-ng-ips-composition.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-children-developmental-milestone-vs"
+        "reference" : "StructureDefinition/ng-ips-composition"
       },
-      "name" : "Children Developmental Milestone ValueSet",
-      "description" : "Children Developmental Milestone",
+      "name" : "Bundle NG IPS Composition",
+      "description" : "International Patient Summary (IPS) Composition adapted for Nigeria Core.\nConforms to IPS v2 Composition and narrows key references to local NG profiles where available.\nIncludes common IPS sections: Problems, Allergies, Medications, Immunizations, Procedures, Results, Devices, and Plan of Care.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-mnch-referral-bundle.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-mnch-referral-bundle"
+      },
+      "name" : "Bundle NG Referral MNCH",
+      "description" : "Transaction bundle for MNCH referrals between facilities and/or payers.\nMUST contain a Patient and a ServiceRequest (the referral order).\nOptional entries (Communication, Task, etc.) may support initiation, response, and tracking.",
       "exampleBoolean" : false
     },
     {
@@ -1127,22 +1078,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-current-smoking-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-current-smoking-status-vs"
-      },
-      "name" : "Current Smoking Status",
-      "description" : "ValueSet for smoking status.  This value set includes a set of specific SNOMED CT codes (no subtypes included) that may be used to represent smoking status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
       },
       {
@@ -1170,70 +1105,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "Diagnostics Report Status Codes - IPS",
       "description" : "IPS Diagnostic Report status codes allowable for diagnostics reports.  This value set includes all status codes except \\\"entered-in-error\\\" from http://hl7.org/fhir/diagnostic-report-status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-dsd-assessment-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-dsd-assessment-status-vs"
-      },
-      "name" : "Differentiated Service Delivery - Assessment Status",
-      "description" : "Code used for indicating the status of the DSD assessment.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-dsd-assessment-status-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-dsd-assessment-status-cs"
-      },
-      "name" : "Differentiated Service Delivery - Assessment Status",
-      "description" : "Code used for indicating the status of the DSD assessment.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-dsd-reason-for-category-change-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-dsd-reason-for-category-change-vs"
-      },
-      "name" : "Differentiated Service Delivery - Reason For Category Change",
-      "description" : "Code used for indicating the reason for the category change for the DSD assessment.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-edema-presence-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-edema-presence-vs"
-      },
-      "name" : "Edema Presence Codes ValueSet",
-      "description" : "Observation codes used for indicating the prescence of Edema.",
       "exampleBoolean" : false
     },
     {
@@ -1847,6 +1718,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-naming-system-example.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-naming-system-example"
+      },
+      "name" : "Example NG NamingSystem with URI, OID, UUID and legacy identifier",
+      "description" : "Illustrative NamingSystem showing all FHIR R4 uniqueId.type codes.\nThe values are examples only and are not assigned Nigerian identifiers.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       },
       {
@@ -2055,22 +1942,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-family-planning-method-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-family-planning-method-vs"
-      },
-      "name" : "Family Planning Method",
-      "description" : "Family Planning Method",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "OperationDefinition"
       },
       {
@@ -2103,22 +1974,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-arv-treatment-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-arv-treatment-vs"
-      },
-      "name" : "HIV - ARV Drugs ValueSet",
-      "description" : "A list of codes describing the ARV Drugs.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -2145,22 +2000,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
         "reference" : "CodeSystem/ng-hiv-reason-not-started-art-cs"
       },
       "name" : "HIV - Reason Not Started ART CodeSystem",
-      "description" : "Reason Not Started ART",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-not-started-art-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-not-started-art-vs"
-      },
-      "name" : "HIV - Reason Not Started ART ValueSet",
       "description" : "Reason Not Started ART",
       "exampleBoolean" : false
     },
@@ -2199,118 +2038,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-arv-regimen-change-category-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-arv-regimen-change-category-vs"
-      },
-      "name" : "HIV ARV Regimen Change Category",
-      "description" : "Codes used for representing the category for the ARV regimen change.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-arv-regimen-change-category-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-arv-regimen-change-category-cs"
-      },
-      "name" : "HIV ARV Regimen Change Category",
-      "description" : "Codes used for representing the category for the ARV regimen change.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-arv-regimen-change-type-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-arv-regimen-change-type-vs"
-      },
-      "name" : "HIV ARV Regimen Change Type",
-      "description" : "Codes used for representing the type of change associated with the ARV regimen (Switch or Substitute).",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-arv-regimen-substitute-type-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-arv-regimen-substitute-type-cs"
-      },
-      "name" : "HIV ARV Regimen Substitue Type",
-      "description" : "Codes used for representing the type for the ARV regimen substitued.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-arv-side-effects-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-arv-side-effects-vs"
-      },
-      "name" : "HIV ARV Side Effects",
-      "description" : "Codes used for representing any side effects of the ARV medication prescribed to the patient.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-cervical-cancer-screened-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-cervical-cancer-screened-vs"
-      },
-      "name" : "HIV Cervical Cancer Screened",
-      "description" : "Codes used for representing whether screening for cervical cancer was done.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-cervical-cancer-screening-type-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-cervical-cancer-screening-type-cs"
-      },
-      "name" : "HIV Cervical Cancer Screening Type",
-      "description" : "Codes used for representing the cervical screening type.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -2322,54 +2049,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "HIV Differentiated Service Delivery",
       "description" : "Code used for indicating a DSD assessment.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-disclosure-stage-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-disclosure-stage-vs"
-      },
-      "name" : "HIV Disclosure Stage",
-      "description" : "Codes used for representing the stages of disclosure for the patient's current HIV status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-dsd-category-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-dsd-category-cs"
-      },
-      "name" : "HIV DSD - Category CodeSystem",
-      "description" : "Code used for indicating the category for the DSD assessment.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-dsd-category-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-dsd-category-vs"
-      },
-      "name" : "HIV DSD - Category ValueSet",
-      "description" : "Code used for indicating the category for the DSD assessment.",
       "exampleBoolean" : false
     },
     {
@@ -2395,86 +2074,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-eac-given-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-eac-given-cs"
-      },
-      "name" : "HIV EAC Given CodeSystem",
-      "description" : "Codes used for representing the Enhanced Adherence Councilling (EAC) given.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-eac-given-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-eac-given-vs"
-      },
-      "name" : "HIV EAC Given ValueSet",
-      "description" : "Codes used for representing the EAC given.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-art-eligibility-status-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-art-eligibility-status-cs"
-      },
-      "name" : "HIV Eligility Status for ART Codes",
-      "description" : "Observation codes used for indicating patient eligibility for ART.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-encounter-location-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-encounter-location-vs"
-      },
-      "name" : "HIV Encounter Locations",
-      "description" : "Code used for representing the location where the patient is receiving health services.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-encounter-type-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-encounter-type-vs"
-      },
-      "name" : "HIV Encounter Type",
-      "description" : "Codes used for indicating the type of encounter.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-ng-hiv-family-index-case-contacts-questionnaire-cs.html"
       }],
       "reference" : {
@@ -2482,134 +2081,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "HIV Family Index Case Contacts Questionnaire",
       "description" : "Proprietary Codes used in the Family Index Case Contacts Questionnaire.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-art-follow-up-status-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-art-follow-up-status-cs"
-      },
-      "name" : "HIV Follow Up Status CodeSystem",
-      "description" : "A list of codes describing the follow up statuses",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-art-follow-up-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-art-follow-up-status-vs"
-      },
-      "name" : "HIV Follow Up Status ValueSet",
-      "description" : "FollowUp Status",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-health-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-health-status-vs"
-      },
-      "name" : "HIV Health Status",
-      "description" : "Codes used for representing a patient health status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-index-case-partner-questionnaire-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-index-case-partner-questionnaire-cs"
-      },
-      "name" : "HIV Index Case Sex Partner Questionnaire",
-      "description" : "Proprietary Codes used in the Index Case Partner Questionnaire.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-occupation-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-occupation-cs"
-      },
-      "name" : "HIV Occupation Codes",
-      "description" : "Codes used for representing the patient's occupation",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-occupation-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-occupation-vs"
-      },
-      "name" : "HIV Occupation Valueset",
-      "description" : "Occupation",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-opportunistic-infections-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-opportunistic-infections-vs"
-      },
-      "name" : "HIV Opportunistic Infections ValueSet",
-      "description" : "Codes used for representing opportunistic infections.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-pain-scale-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-pain-scale-vs"
-      },
-      "name" : "HIV Pain Scale",
-      "description" : "Codes used for representing level of pain (pain scale).",
       "exampleBoolean" : false
     },
     {
@@ -2631,86 +2102,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-partner-case-closure-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-partner-case-closure-status-vs"
-      },
-      "name" : "HIV Partner Case Closure Status ValueSet",
-      "description" : "Codes used for indicating the closure status for partner services.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-partner-notification-plan-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-partner-notification-plan-cs"
-      },
-      "name" : "HIV Partner Notification Plan CodeSystem",
-      "description" : "Codes used for indicating the plan for notifying the partner regarding the index case's HIV status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-partner-notification-plan-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-partner-notification-plan-vs"
-      },
-      "name" : "HIV Partner Notification Plan ValueSet",
-      "description" : "Codes used for indicating the plan for notifying the partner regarding the index case's HIV status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-patient-education-level-value-set.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-patient-education-level-value-set"
-      },
-      "name" : "HIV Patient Education Level",
-      "description" : "Codes used for indicating the patient's highest qualification.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-patient-education-level-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-patient-education-level-cs"
-      },
-      "name" : "HIV Patient Education Level Codes",
-      "description" : "Codes used for indicating the patient's highest qualification.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -2722,86 +2113,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "HIV Period of HIV Exposure",
       "description" : "Codes used for indicating the period when last the individual was exposed to HIV.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-physical-exam-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-physical-exam-vs"
-      },
-      "name" : "HIV Physical Examinations",
-      "description" : "Codes used for representing a physical examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-physical-examination-interpretation-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-physical-examination-interpretation-vs"
-      },
-      "name" : "HIV Physical Examinations Interpretation",
-      "description" : "Codes used for interpreting the finding associated with the physical examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-positive-tracking-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-positive-tracking-cs"
-      },
-      "name" : "HIV Positive Tracking",
-      "description" : "Codes used for representing HIV positive tracking.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-tracking-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-tracking-vs"
-      },
-      "name" : "HIV Positive Tracking Care Plan Activivity Codes",
-      "description" : "Codes used for representing activity in the Care Plan.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-prevention-plan-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-prevention-plan-vs"
-      },
-      "name" : "HIV Prevention Plan",
-      "description" : "Codes used for representing the patient's plan for the prevention of HIV being transmitted to others.",
       "exampleBoolean" : false
     },
     {
@@ -2823,182 +2134,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-for-arv-regimen-change-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-for-arv-regimen-change-vs"
-      },
-      "name" : "HIV Reason For ARV Regimen Change",
-      "description" : "Codes used for representing the reasons for changing the ARV regimen.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-for-not-testing-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-for-not-testing-vs"
-      },
-      "name" : "HIV Reason For Not Testing",
-      "description" : "Reason For Not Testing",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-stopped-art-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-stopped-art-vs"
-      },
-      "name" : "HIV Reason For Stopping ART",
-      "description" : "Codes used for representing the reasons for stopping ART.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-index-case-not-interviewed-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-index-case-not-interviewed-vs"
-      },
-      "name" : "HIV Reason Index Case Not Interviewed",
-      "description" : "Codes used for indicating the reason why the index case was not interviewed.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-not-linked-to-partner-services-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-not-linked-to-partner-services-vs"
-      },
-      "name" : "HIV Reason Not Linked to Partner Services",
-      "description" : "Codes used for indicating the reason why the partner was not linked to partner services.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-partner-not-contacted-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-partner-not-contacted-vs"
-      },
-      "name" : "HIV Reason Partner Not Contacted ValueSet",
-      "description" : "Codes used for indicating the reason why the partner was not contacted.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-partner-not-notified-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-partner-not-notified-vs"
-      },
-      "name" : "HIV Reason Partner Not Notified ValueSet",
-      "description" : "Codes used for indicating the reason why the partner was not notified about the index case's HIV status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-reason-for-art-eligibility-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-reason-for-art-eligibility-vs"
-      },
-      "name" : "HIV Reasons For ART Eligibility",
-      "description" : "Reasons For ART Eligibility",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-reason-for-art-eligibility-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-reason-for-art-eligibility-cs"
-      },
-      "name" : "HIV Reasons For ART Eligibility",
-      "description" : "Reasons For ART Eligibility",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-residential-type-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-residential-type-vs"
-      },
-      "name" : "HIV Residential Type",
-      "description" : "Codes used for representing patient residential type.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-routine-indication-viral-load-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-routine-indication-viral-load-cs"
-      },
-      "name" : "HIV Routine Indication Viral Load",
-      "description" : "Codes used for representing routine indication for viral load.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -3010,214 +2145,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "HIV Service Providers CodeSystem",
       "description" : "Code used for representing the classification of organizations providing health services.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-status-vs"
-      },
-      "name" : "HIV Status Codes",
-      "description" : "A list of codes describing the patient's HIV status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-targeted-indication-viral-load-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-targeted-indication-viral-load-cs"
-      },
-      "name" : "HIV Targeted Indication Viral Load",
-      "description" : "Codes used for representing targeted indication for viral load.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-test-results-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-test-results-vs"
-      },
-      "name" : "HIV Test Results",
-      "description" : "HIV Test Results",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-test-result-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-test-result-vs"
-      },
-      "name" : "HIV Test Results",
-      "description" : "Codes used for representing a patient HIV test results.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-test-type-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-test-type-vs"
-      },
-      "name" : "HIV Test Types",
-      "description" : "HIV Test Types",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-viral-load-indication-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-viral-load-indication-vs"
-      },
-      "name" : "HIV Viral Load Indication",
-      "description" : "Codes used for representing viral load indication.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-vl-indication-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-vl-indication-vs"
-      },
-      "name" : "HIV Viral Load Indication",
-      "description" : "Codes used for representing the indication type for the viral load.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-viral-load-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-viral-load-status-vs"
-      },
-      "name" : "HIV Viral Load Status",
-      "description" : "Codes used for representing patient's viral load status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-cd4-vl-classification-for-treatment-failure-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-cd4-vl-classification-for-treatment-failure-cs"
-      },
-      "name" : "HIV Viral Load/CD4 Count Classifications CodeSystem",
-      "description" : "Codes used for indicating the classification for the Viral Load/CD4 count treatment failure.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-cd4-vl-classification-for-treatment-failure-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-cd4-vl-classification-for-treatment-failure-vs"
-      },
-      "name" : "HIV Viral Load/CD4 Count Classifications ValueSet",
-      "description" : "Codes used for indicating the classification for the Viral Load/CD4 count treatment failure.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-who-stage-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-who-stage-vs"
-      },
-      "name" : "HIV WHO Stage",
-      "description" : "WHO Stage",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-arv-adherence-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-arv-adherence-cs"
-      },
-      "name" : "HIV-ARV Adherence CodeSystem",
-      "description" : "ARV Adherence",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-arv-adherence-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-arv-adherence-vs"
-      },
-      "name" : "HIV-ARV Adherence ValueSet",
-      "description" : "ARV Adherence",
       "exampleBoolean" : false
     },
     {
@@ -3243,102 +2170,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-cervical-cancer-screening-method-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-cervical-cancer-screening-method-vs"
-      },
-      "name" : "HIV-Cervical Cancer Screening Method",
-      "description" : "Cervical Cancer Screening Method.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-cervical-cancer-screening-method-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-cervical-cancer-screening-method-cs"
-      },
-      "name" : "HIV-Cervical Cancer Screening Method CodeSystem",
-      "description" : "A list of codes describing the Cervical Cancer Screening Method",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-cervical-cancer-screening-via-result-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-cervical-cancer-screening-via-result-cs"
-      },
-      "name" : "HIV-Cervical Cancer Screening Results CodeSyetem",
-      "description" : "A list of codes describing the Cervical Cancer Screening Results",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-cervical-cancer-screening-hpv-result-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-cervical-cancer-screening-hpv-result-cs"
-      },
-      "name" : "HIV-Cervical Cancer Screening Results CodeSystem",
-      "description" : "A list of codes describing the Cervical Cancer Screening Results",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-cervical-cancer-screening-result-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-cervical-cancer-screening-result-vs"
-      },
-      "name" : "HIV-Cervical Cancer Screening Results ValueSet",
-      "description" : "A list of codes describing the Cervical Cancer Screening Results",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-cervical-cancer-treatment-received-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-cervical-cancer-treatment-received-vs"
-      },
-      "name" : "HIV-Cervical Cancer Treatment Received ValueSet",
-      "description" : "Cervical Cancer Treatment Received",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-ng-hiv-final-outcome-value-set.html"
       }],
       "reference" : {
@@ -3346,86 +2177,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "HIV-Final Outcome ValueSet",
       "description" : "Final Outcome",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-encounter-visit-type-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-encounter-visit-type-cs"
-      },
-      "name" : "HIV-Nature of Encounter CodeSystem",
-      "description" : "A list of codes describing the nature of the patient visit to the health facility",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-encounter-visit-type-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-encounter-visit-type-vs"
-      },
-      "name" : "HIV-Nature of Encounter ValueSet",
-      "description" : "A list of codes describing the nature of the patient visit to the health facility",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-opportunistic-infections-treatment-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-opportunistic-infections-treatment-vs"
-      },
-      "name" : "HIV-Opportunistic Infection Medication Codes ValueSet",
-      "description" : "A list of codes describing the medication for opportunistic infections related to the patient.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-precancerous-lesion-treatment-received-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-precancerous-lesion-treatment-received-cs"
-      },
-      "name" : "HIV-Precancerous Lesion Treatment Received CodeSystem",
-      "description" : "A list of codes describing the precancerous lesion treatment received",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-hiv-suspicious-cancerous-treatment-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-hiv-suspicious-cancerous-treatment-cs"
-      },
-      "name" : "HIV-Suspicious Cancerous Treatment CodeSystem",
-      "description" : "A list of codes describing the suspicious Cancerous treatment",
       "exampleBoolean" : false
     },
     {
@@ -3491,22 +2242,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       "name" : "MNCH Referral Update Message",
       "description" : "Referring midwife notifies receiving facility about patient en route.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-communication"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-pregnancy-mode-of-delivery-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-pregnancy-mode-of-delivery-vs"
-      },
-      "name" : "Mode Of Delivery",
-      "description" : "Codes used for representing mode of delivery.",
-      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -3579,12 +2314,60 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-observation-alcohol-use.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-observation-alcohol-use"
+      },
+      "name" : "NG Alcohol Use Observation",
+      "description" : "A Nigeria Core Observation representing the average number of alcoholic drinks consumed per day.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-flag.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-flag"
+      },
+      "name" : "NG Alert Flag",
+      "description" : "Flag profile for prominent clinical, public-health,\nsafety, or administrative alerts that require display, review,\nacknowledgement, or action.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-allergy-intolerance.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-allergy-intolerance"
+      },
+      "name" : "NG Allergy Intolerance",
+      "description" : "Nigeria Core profile for recording a patient's allergy or intolerance and the associated risk of an adverse reaction.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-ng-appointment.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/ng-appointment"
       },
-      "name" : "Ng Appointment",
+      "name" : "NG Appointment",
       "description" : "Appointment profile for Nigeria Core (e.g., immunization, ePharmacy counseling, referrals).",
       "exampleBoolean" : false
     },
@@ -3602,6 +2385,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG Authoritative Server Requirements",
       "description" : "Authoritative computable FHIR R4 server requirements for Nigeria Core. This\nCapabilityStatement defines the national baseline for resource support, Nigeria\nCore profiles, RESTful interactions, search capability, operations, reference\nhandling, successful outcomes, security expectations, and OperationOutcome\nfailure behaviour.\n\nFacility-, program-, registry-, terminology-, regulator-, Shared Health Record-,\nand sandbox-specific CapabilityStatements may narrow or extend this national\nbaseline for their declared scope.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-bc-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-bc-naming-system"
+      },
+      "name" : "NG Birth Certificate NamingSystem",
+      "description" : "Candidate NamingSystem definition for the National Birth Certificate namespace.",
       "exampleBoolean" : false
     },
     {
@@ -3931,6 +2730,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-observation.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-observation"
+      },
+      "name" : "NG Composite Observation",
+      "description" : "A composite Nigeria Core Observation used during client registration to record selected age, pregnancy, HIV-status, and birth-weight observations as components.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-ng-condition.html"
       }],
       "reference" : {
@@ -3970,6 +2785,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG Consent",
       "description" : "Minimal consent profile for Nigerian implementations (e.g., NDPR / NIS ISO/TR 17975 use). Keeps constraints light to reduce QA noise.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-current-smoking-status-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-current-smoking-status-vs"
+      },
+      "name" : "NG Current Smoking Status",
+      "description" : "ValueSet for smoking status.  This value set includes a set of specific SNOMED CT codes (no subtypes included) that may be used to represent smoking status.",
       "exampleBoolean" : false
     },
     {
@@ -4034,6 +2865,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG DeviceType Codes",
       "description" : "Local mirror of Device Type.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-documents.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-documents"
+      },
+      "name" : "NG Document Reference",
+      "description" : "Profile for indexing and exchanging\nclinical, administrative, and public-health documents \nassociated with a patient.",
       "exampleBoolean" : false
     },
     {
@@ -4299,6 +3146,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-arv-treatment-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-arv-treatment-vs"
+      },
+      "name" : "NG HIV - ARV Drugs",
+      "description" : "A list of codes describing the ARV Drugs.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-ng-hiv-adult-art-medication-vs.html"
       }],
       "reference" : {
@@ -4321,7 +3184,7 @@ The guide will evolve through stakeholder review, technical working groups, Conn
         "reference" : "ValueSet/ng-hiv-art-monthly-age-group-vs"
       },
       "name" : "NG HIV ART Monthly Age Groups",
-      "description" : "Age groups used for ART1–ART4.",
+      "description" : "Age groups used for ART1-ART4.",
       "exampleBoolean" : false
     },
     {
@@ -4515,6 +3378,38 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       "name" : "NG HIV ART Monthly Summary Indicators",
       "description" : "The 24 ART monthly summary indicators.",
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Measure"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Measure-NgMeasure-HIV-ART-Monthly.html"
+      }],
+      "reference" : {
+        "reference" : "Measure/NgMeasure-HIV-ART-Monthly"
+      },
+      "name" : "NG HIV ART Monthly Summary Measure",
+      "description" : "Defines the 24 indicators and reporting dimensions for the Nigeria National ART Monthly Summary Form revised November 2025.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "MeasureReport"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.html"
+      }],
+      "reference" : {
+        "reference" : "MeasureReport/NgMeasureReport-HIV-ART-Monthly-001"
+      },
+      "name" : "NG HIV ART Monthly Summary MeasureReport - July 2026 Example",
+      "description" : "Synthetic facility-level example in which every stratifier declared by the Nigeria HIV ART Monthly Summary Measure is represented in the corresponding MeasureReport group.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure-report"
     },
     {
       "extension" : [{
@@ -5035,6 +3930,38 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-eac-given-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-eac-given-vs"
+      },
+      "name" : "NG HIV EAC Given",
+      "description" : "Codes used for representing the EAC given.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-eac-given-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-eac-given-cs"
+      },
+      "name" : "NG HIV EAC Given",
+      "description" : "Codes used for representing the Enhanced Adherence Councilling (EAC) given.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-ng-hiv-eac-intervention-services-vs.html"
       }],
       "reference" : {
@@ -5171,6 +4098,38 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       "name" : "NG HIV Enhanced Adherence Counselling Questionnaire Response Example",
       "description" : "Fictional completed EAC response showing three counselling sessions, improving adherence and a suppressed post-EAC viral-load result.",
       "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-art-follow-up-status-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-art-follow-up-status-cs"
+      },
+      "name" : "NG HIV Follow Up Status CodeSystem",
+      "description" : "A list of codes describing the follow up statuses",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-art-follow-up-status-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-art-follow-up-status-vs"
+      },
+      "name" : "NG HIV Follow Up Status ValueSet",
+      "description" : "FollowUp Status",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -5595,6 +4554,86 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-local-concepts.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-local-concepts"
+      },
+      "name" : "NG HIV Local Concepts",
+      "description" : "Local HIV, TB/HIV, demographic and program concepts referenced by the supplied HIV ConceptMaps. Codes remain in their original local CodeSystems.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ConceptMap"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ConceptMap-NgHivLocalToSNOMEDCT.html"
+      }],
+      "reference" : {
+        "reference" : "ConceptMap/NgHivLocalToSNOMEDCT"
+      },
+      "name" : "NG HIV Local Concepts to SNOMED CT",
+      "description" : "Unidirectional mapping from local HIV-related concepts to valid SNOMED CT identifiers in the supplied source.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ConceptMap"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ConceptMap-NgHivLocalToLOINC.html"
+      }],
+      "reference" : {
+        "reference" : "ConceptMap/NgHivLocalToLOINC"
+      },
+      "name" : "NG HIV Local Concepts → LOINC",
+      "description" : "Unidirectional mapping from local HIV-related concepts to LOINC, inferred from the supplied bidirectional ConceptMap groups.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-loinc-concepts.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-loinc-concepts"
+      },
+      "name" : "NG HIV LOINC Concepts",
+      "description" : "Distinct LOINC concepts referenced by the supplied HIV ConceptMaps. Displays are omitted because authoritative LOINC names were not supplied.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ConceptMap"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ConceptMap-NgHivLOINCToSNOMEDCT.html"
+      }],
+      "reference" : {
+        "reference" : "ConceptMap/NgHivLOINCToSNOMEDCT"
+      },
+      "name" : "NG HIV LOINC to SNOMED CT",
+      "description" : "Unidirectional LOINC-to-SNOMED CT mappings present in the supplied HIV ConceptMap.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-ng-hiv-marital-status-vs.html"
       }],
       "reference" : {
@@ -5863,6 +4902,54 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-positive-tracking-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-positive-tracking-cs"
+      },
+      "name" : "NG HIV Positive Tracking",
+      "description" : "Codes used for representing HIV positive tracking.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-tracking-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-tracking-vs"
+      },
+      "name" : "NG HIV Positive Tracking Care Plan Activivity Codes",
+      "description" : "Codes used for representing activity in the Care Plan.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-precancerous-lesion-treatment-received-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-precancerous-lesion-treatment-received-cs"
+      },
+      "name" : "NG HIV Precancerous Lesion Treatment Received",
+      "description" : "A list of codes describing the precancerous lesion treatment received",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
       },
       {
@@ -5927,6 +5014,70 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-routine-indication-viral-load-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-routine-indication-viral-load-cs"
+      },
+      "name" : "NG HIV Routine Indication Viral Load",
+      "description" : "Codes used for representing routine indication for viral load.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-snomed-ct-concepts.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-snomed-ct-concepts"
+      },
+      "name" : "NG HIV SNOMED CT Concepts",
+      "description" : "Distinct valid SNOMED CT identifiers referenced by the supplied HIV ConceptMaps. Displays are omitted because authoritative SNOMED CT terms were not supplied.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-status-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-status-vs"
+      },
+      "name" : "NG HIV Status Codes",
+      "description" : "A list of codes describing the patient's HIV status.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-targeted-indication-viral-load-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-targeted-indication-viral-load-cs"
+      },
+      "name" : "NG HIV Targeted Indication Viral Load",
+      "description" : "Codes used for representing targeted indication for viral load.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
       },
       {
@@ -5954,6 +5105,38 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG HIV TB Preventive Therapy Medications",
       "description" : "TB preventive therapy medicines or regimens listed on the Nigeria Combined Pharmacy Order Form.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-test-result-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-test-result-vs"
+      },
+      "name" : "NG HIV Test Results",
+      "description" : "Codes used for representing a patient HIV test results.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-test-type-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-test-type-vs"
+      },
+      "name" : "NG HIV Test Types",
+      "description" : "Nigeria HIV Test Types",
       "exampleBoolean" : false
     },
     {
@@ -6226,6 +5409,118 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG HIV Tracking Register Tracking Modes",
       "description" : "Tracking modes printed for T19–T23.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-vl-indication-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-vl-indication-vs"
+      },
+      "name" : "NG HIV Viral Load Indication",
+      "description" : "Codes used for representing the indication type for the viral load.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-viral-load-status-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-viral-load-status-vs"
+      },
+      "name" : "NG HIV Viral Load Status",
+      "description" : "Codes used for representing patient's viral load status.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-who-stage-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-who-stage-vs"
+      },
+      "name" : "NG HIV WHO Stage",
+      "description" : "WHO Stage",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-arv-adherence-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-arv-adherence-cs"
+      },
+      "name" : "NG HIV-ARV Adherence CodeSystem",
+      "description" : "ARV Adherence",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-arv-adherence-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-arv-adherence-vs"
+      },
+      "name" : "NG HIV-ARV Adherence ValueSet",
+      "description" : "ARV Adherence",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-hiv-cervical-cancer-treatment-received-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-cervical-cancer-treatment-received-vs"
+      },
+      "name" : "NG HIV-Cervical Cancer Treatment Received",
+      "description" : "Cervical Cancer Treatment Received",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-hiv-suspicious-cancerous-treatment-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-hiv-suspicious-cancerous-treatment-cs"
+      },
+      "name" : "NG HIV-Suspicious Cancerous Treatment",
+      "description" : "A list of codes describing the suspicious Cancerous treatment",
       "exampleBoolean" : false
     },
     {
@@ -6523,13 +5818,13 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-ips-composition.html"
+        "valueUri" : "StructureDefinition-ng-observation-results-laboratory-pathology.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/ng-ips-composition"
+        "reference" : "StructureDefinition/ng-observation-results-laboratory-pathology"
       },
-      "name" : "NG IPS Composition",
-      "description" : "International Patient Summary (IPS) Composition adapted for Nigeria Core.\nConforms to IPS v2 Composition and narrows key references to local NG profiles where available.\nIncludes common IPS sections: Problems, Allergies, Medications, Immunizations, Procedures, Results, Devices, and Plan of Care.",
+      "name" : "NG Laboratory or Pathology Result Observation",
+      "description" : "A Nigeria Core Observation representing an individual laboratory or pathology result, or a panel that groups related child observations.",
       "exampleBoolean" : false
     },
     {
@@ -6743,6 +6038,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-mdcn-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-mdcn-naming-system"
+      },
+      "name" : "NG Medical and Dental Council of Nigeria NamingSystem",
+      "description" : "Candidate NamingSystem definition for the MDCN namespace.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
       },
       {
@@ -6754,6 +6065,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG Medication",
       "description" : "A Medication profile with some core elements for demonstration purposes.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-medication-statement.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-medication-statement"
+      },
+      "name" : "NG Medication Statement",
+      "description" : "Profile for recording a medication that a patient is taking, has taken, or is expected to take, based\non information reported by the patient, caregiver, practitioner, or another clinical record.",
       "exampleBoolean" : false
     },
     {
@@ -6791,6 +6118,102 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-mobile-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-mobile-naming-system"
+      },
+      "name" : "NG Mobile Number NamingSystem",
+      "description" : "Candidate NamingSystem definition for the Medical Records Number namespace.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-pregnancy-mode-of-delivery-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-pregnancy-mode-of-delivery-vs"
+      },
+      "name" : "NG Mode Of Delivery",
+      "description" : "Nigeria Codes used for representing mode of delivery.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-mtn-mno-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-mtn-mno-naming-system"
+      },
+      "name" : "NG MTN MNO NamingSystem",
+      "description" : "Candidate NamingSystem definition for the MTN namespace.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-naming-system"
+      },
+      "name" : "NG NamingSystem",
+      "description" : "Nigeria Core profile for publishing and governing namespaces used in\nFHIR Identifier.system.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-ins-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-ins-naming-system"
+      },
+      "name" : "NG National Health Insurance Number NamingSystem",
+      "description" : "Candidate NamingSystem definition for the National Health Insurance Authority (NHIA) namespace.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-nin-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-nin-naming-system"
+      },
+      "name" : "NG National Identity Number NamingSystem",
+      "description" : "Candidate NamingSystem definition for the Nigerian National Identity Number (NIN) namespace.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:extension"
       },
       {
@@ -6802,6 +6225,54 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG Next Dose Date",
       "description" : "The recommended due date for the next vaccine dose in the schedule.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-hfr-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-hfr-naming-system"
+      },
+      "name" : "NG Nigeria Health Facility Registry NamingSystem",
+      "description" : "Candidate NamingSystem definition for the HFR namespace.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-psedo-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-psedo-naming-system"
+      },
+      "name" : "NG Nigeria Pseudonym NamingSystem",
+      "description" : "Candidate NamingSystem definition for the pseudo namespace.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-nmcn-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-nmcn-naming-system"
+      },
+      "name" : "NG Nursing and Midewifery Council of Nigeria NamingSystem",
+      "description" : "Candidate NamingSystem definition for the NMCN namespace.",
       "exampleBoolean" : false
     },
     {
@@ -6855,6 +6326,38 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-patient-education-level-value-set.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-patient-education-level-value-set"
+      },
+      "name" : "NG Patient Education Level",
+      "description" : "Codes used for indicating the patient's highest qualification.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-patient-education-level-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-patient-education-level-cs"
+      },
+      "name" : "NG Patient Education Level Codes",
+      "description" : "Codes used for indicating the patient's highest qualification.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -6866,6 +6369,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG Patient Identifier Type CS",
       "description" : "This CodeSystem defines list of options for uniquely Identifting a Client",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-pcn-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-pcn-naming-system"
+      },
+      "name" : "NG Pharmacy Council of Nigeria NamingSystem",
+      "description" : "Candidate NamingSystem definition for the PCN namespace.",
       "exampleBoolean" : false
     },
     {
@@ -7051,6 +6570,54 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-observation-pregnancy-edd.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-observation-pregnancy-edd"
+      },
+      "name" : "NG Pregnancy EDD Observation",
+      "description" : "A Nigeria Core Observation representing the estimated date of delivery.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-observation-pregnancy-outcome.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-observation-pregnancy-outcome"
+      },
+      "name" : "NG Pregnancy Outcome Observation",
+      "description" : "A Nigeria Core Observation representing the outcome of a pregnancy, such as live birth, stillbirth, miscarriage, abortion, ectopic pregnancy, or molar pregnancy.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-observation-pregnancy-status.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-observation-pregnancy-status"
+      },
+      "name" : "NG Pregnancy Status Observation",
+      "description" : "A Nigeria Core Observation representing whether a patient is currently pregnant, not pregnant, or has an unknown pregnancy status.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-ng-procedure.html"
       }],
       "reference" : {
@@ -7143,6 +6710,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-observation-results-radiology.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-observation-results-radiology"
+      },
+      "name" : "NG Radiology Result Observation",
+      "description" : "A Nigeria Core Observation representing an atomic radiology result, an overall imaging conclusion, or a grouper for related radiology observations.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ActorDefinition"
       },
       {
@@ -7223,6 +6806,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-residential-type-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-residential-type-vs"
+      },
+      "name" : "NG Residential Type",
+      "description" : "Codes used for representing patient residential type.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ActorDefinition"
       },
       {
@@ -7282,6 +6881,38 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG Sibling Health Status VS",
       "description" : "This CodeSystem defines the health of the client's sibling",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-specimen.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-specimen"
+      },
+      "name" : "NG Specimen",
+      "description" : "This profile constrains the Specimen resource to represent the characteristics of a biological specimens in the context of laboratory results integrated to a patient summary.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-wakanda-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-wakanda-naming-system"
+      },
+      "name" : "NG State Medical Records Number NamingSystem",
+      "description" : "Candidate NamingSystem definition for the Hospital Record Number namespace.",
       "exampleBoolean" : false
     },
     {
@@ -7447,6 +7078,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-ng-observation-tobacco-use.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-observation-tobacco-use"
+      },
+      "name" : "NG Tobacco Smoking Status Observation",
+      "description" : "A Nigeria Core Observation representing the patient's tobacco-smoking status.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
       },
       {
@@ -7538,6 +7185,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "NG Vaccine SNOMED ValueSet",
       "description" : "All SNOMED vaccine codes (DE1–DE29).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-ng-consort-naming-system.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/ng-consort-naming-system"
+      },
+      "name" : "NG Vendor Medical Records Number NamingSystem",
+      "description" : "Candidate NamingSystem definition for the Medical Records Number namespace.",
       "exampleBoolean" : false
     },
     {
@@ -7751,38 +7414,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-flag.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-flag"
-      },
-      "name" : "Nigeria Alert Flag",
-      "description" : "Flag profile for prominent clinical, public-health,\nsafety, or administrative alerts that require display, review,\nacknowledgement, or action.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-allergy-intolerance.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-allergy-intolerance"
-      },
-      "name" : "Nigeria Allergy Intolerance",
-      "description" : "Nigeria Core profile for recording a patient's allergy or intolerance and the associated risk of an adverse reaction.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ServiceRequest"
       },
       {
@@ -7815,54 +7446,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation-alcohol-use.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation-alcohol-use"
-      },
-      "name" : "Nigeria Core Alcohol Use Observation",
-      "description" : "A Nigeria Core Observation representing the average number of alcoholic drinks consumed per day.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation"
-      },
-      "name" : "Nigeria Core Composite Observation",
-      "description" : "A composite Nigeria Core Observation used during client registration to record selected age, pregnancy, HIV-status, and birth-weight observations as components.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation-results-laboratory-pathology.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation-results-laboratory-pathology"
-      },
-      "name" : "Nigeria Core Laboratory or Pathology Result Observation",
-      "description" : "A Nigeria Core Observation representing an individual laboratory or pathology result, or a panel that groups related child observations.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -7874,86 +7457,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       "name" : "Nigeria Core Observation Codes",
       "description" : "Local codes used to identify Nigeria Core observations that do not\nhave an appropriate code in an established terminology.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation-pregnancy-edd.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation-pregnancy-edd"
-      },
-      "name" : "Nigeria Core Pregnancy Expected Delivery Date Observation",
-      "description" : "A Nigeria Core Observation representing the estimated date of delivery.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation-pregnancy-outcome.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation-pregnancy-outcome"
-      },
-      "name" : "Nigeria Core Pregnancy Outcome Observation",
-      "description" : "A Nigeria Core Observation representing the outcome of a pregnancy, such as live birth, stillbirth, miscarriage, abortion, ectopic pregnancy, or molar pregnancy.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation-pregnancy-status.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation-pregnancy-status"
-      },
-      "name" : "Nigeria Core Pregnancy Status Observation",
-      "description" : "A Nigeria Core Observation representing whether a patient is currently pregnant, not pregnant, or has an unknown pregnancy status.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation-results-radiology.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation-results-radiology"
-      },
-      "name" : "Nigeria Core Radiology Result Observation",
-      "description" : "A Nigeria Core Observation representing an atomic radiology result, an overall imaging conclusion, or a grouper for related radiology observations.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-observation-tobacco-use.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-observation-tobacco-use"
-      },
-      "name" : "Nigeria Core Tobacco Smoking Status Observation",
-      "description" : "A Nigeria Core Observation representing the patient's tobacco-smoking status.",
       "exampleBoolean" : false
     },
     {
@@ -8087,22 +7590,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-documents.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-documents"
-      },
-      "name" : "Nigeria Document Reference",
-      "description" : "Profile for indexing and exchanging\nclinical, administrative, and public-health documents \nassociated with a patient.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Organization"
       },
       {
@@ -8135,49 +7622,33 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
+        "valueString" : "ConceptMap"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-local-concepts.html"
+        "valueUri" : "ConceptMap-NgHivDiagnosisToICD11.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-hiv-local-concepts"
+        "reference" : "ConceptMap/NgHivDiagnosisToICD11"
       },
-      "name" : "Nigeria HIV Local Concepts",
-      "description" : "Local HIV, TB/HIV, demographic and program concepts referenced by the supplied HIV ConceptMaps. Codes remain in their original local CodeSystems.",
+      "name" : "Nigeria HIV Diagnoses to ICD-11 MMS",
+      "description" : "Directional mapping from explicit Nigeria HIV opportunistic-infection diagnosis concepts to ICD-11 MMS 2026-01.",
       "exampleBoolean" : false
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ConceptMap"
+        "valueString" : "CodeSystem"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ConceptMap-NgHivLocalToSNOMEDCT.html"
+        "valueUri" : "CodeSystem-ng-hiv-diagnosis-cs.html"
       }],
       "reference" : {
-        "reference" : "ConceptMap/NgHivLocalToSNOMEDCT"
+        "reference" : "CodeSystem/ng-hiv-diagnosis-cs"
       },
-      "name" : "Nigeria HIV Local Concepts to SNOMED CT",
-      "description" : "Unidirectional mapping from local HIV-related concepts to valid SNOMED CT identifiers in the supplied source.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ConceptMap"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ConceptMap-NgHivLocalToLOINC.html"
-      }],
-      "reference" : {
-        "reference" : "ConceptMap/NgHivLocalToLOINC"
-      },
-      "name" : "Nigeria HIV Local Concepts → LOINC",
-      "description" : "Unidirectional mapping from local HIV-related concepts to LOINC, inferred from the supplied bidirectional ConceptMap groups.",
+      "name" : "Nigeria HIV Diagnosis Codes",
+      "description" : "Local HIV programme diagnosis concepts used where a specific opportunistic-infection diagnosis is required.",
       "exampleBoolean" : false
     },
     {
@@ -8187,29 +7658,13 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-loinc-concepts.html"
+        "valueUri" : "ValueSet-ng-hiv-diagnosis-concepts-vs.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-hiv-loinc-concepts"
+        "reference" : "ValueSet/ng-hiv-diagnosis-concepts-vs"
       },
-      "name" : "Nigeria HIV LOINC Concepts",
-      "description" : "Distinct LOINC concepts referenced by the supplied HIV ConceptMaps. Displays are omitted because authoritative LOINC names were not supplied.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ConceptMap"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ConceptMap-NgHivLOINCToSNOMEDCT.html"
-      }],
-      "reference" : {
-        "reference" : "ConceptMap/NgHivLOINCToSNOMEDCT"
-      },
-      "name" : "Nigeria HIV LOINC to SNOMED CT",
-      "description" : "Unidirectional LOINC-to-SNOMED CT mappings present in the supplied HIV ConceptMap.",
+      "name" : "Nigeria HIV Diagnosis Concepts",
+      "description" : "Explicit Nigeria HIV local diagnoses used for ICD-11 classification mapping.",
       "exampleBoolean" : false
     },
     {
@@ -8219,13 +7674,29 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-hiv-snomed-ct-concepts.html"
+        "valueUri" : "ValueSet-ng-hiv-diagnosis-icd11-concepts-vs.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-hiv-snomed-ct-concepts"
+        "reference" : "ValueSet/ng-hiv-diagnosis-icd11-concepts-vs"
       },
-      "name" : "Nigeria HIV SNOMED CT Concepts",
-      "description" : "Distinct valid SNOMED CT identifiers referenced by the supplied HIV ConceptMaps. Displays are omitted because authoritative SNOMED CT terms were not supplied.",
+      "name" : "Nigeria HIV ICD-11 Diagnosis Concepts",
+      "description" : "ICD-11 MMS target concepts used by the Nigeria HIV diagnosis ConceptMap.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ConceptMap"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ConceptMap-NgHivLocalToWHOHiv.html"
+      }],
+      "reference" : {
+        "reference" : "ConceptMap/NgHivLocalToWHOHiv"
+      },
+      "name" : "Nigeria HIV Local Concepts to WHO SMART HIV",
+      "description" : "Directional mapping from selected Nigeria HIV local programme concepts to WHO SMART HIV 1.0.0 concepts.",
       "exampleBoolean" : false
     },
     {
@@ -8279,6 +7750,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-who-hiv-concepts-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-who-hiv-concepts-cs"
+      },
+      "name" : "Nigeria Local WHO HIV Concepts",
+      "description" : "Local Nigeria CodeSystem containing the subset of WHO SMART HIV concept codes used by the Nigeria HIV terminology mappings. Code values are preserved exactly from the supplied WHO HIV concept list. Full concepts can be found here: https://smart.who.int/hiv/CodeSystem-HIVConcepts.htmlhttps://smart.who.int/hiv/CodeSystem-HIVConcepts.html",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "MedicationRequest"
       },
       {
@@ -8291,22 +7778,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       "name" : "Nigeria Medication Request Example",
       "description" : "An active outpatient medication request for paracetamol prescribed\nto a patient during a clinical encounter in Ondo State.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-medication-request"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-medication-statement.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-medication-statement"
-      },
-      "name" : "Nigeria Medication Statement",
-      "description" : "Profile for recording a medication that a patient is taking, has taken, or is expected to take, based\non information reported by the patient, caregiver, practitioner, or another clinical record.",
-      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -8371,6 +7842,22 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       "name" : "Nigeria Referral Task Example",
       "description" : "A simple task assigning an antenatal referral request to a receiving\nhealthcare organization in Ondo State.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-task"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-who-hiv-concepts-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-who-hiv-concepts-vs"
+      },
+      "name" : "Nigeria Relevant WHO HIV Concepts",
+      "description" : "Distinct locally represented WHO SMART HIV concepts used in Nigeria HIV terminology mappings. Membership is drawn from the Nigeria Local WHO HIV Concepts CodeSystem.",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -8855,22 +8342,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-specimen.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-specimen"
-      },
-      "name" : "Specimen profile",
-      "description" : "This profile constrains the Specimen resource to represent the characteristics of a biological specimens in the context of laboratory results integrated to a patient summary.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "OperationDefinition"
       },
       {
@@ -9271,22 +8742,6 @@ The guide will evolve through stakeholder review, technical working groups, Conn
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ConceptMap"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ConceptMap-WHOHivToNgHivLocal.html"
-      }],
-      "reference" : {
-        "reference" : "ConceptMap/WHOHivToNgHivLocal"
-      },
-      "name" : "WHO HIV to Nigeria HIV Local Concepts",
-      "description" : "Experimental directional mapping from WHO SMART Guidelines HIV concepts to Nigeria HIV local programme terminology.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -9588,19 +9043,19 @@ The guide will evolve through stakeholder review, technical working groups, Conn
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "conformance.html"
+          "valueUrl" : "verifiable-digital-health-certificate.html"
         }],
-        "nameUrl" : "conformance.html",
-        "title" : "Conformance",
+        "nameUrl" : "verifiable-digital-health-certificate.html",
+        "title" : "Verifiable Digital Health Certificate",
         "generation" : "markdown"
       },
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "verifiable-digital-health-certificate.html"
+          "valueUrl" : "functional-non-functional.html"
         }],
-        "nameUrl" : "verifiable-digital-health-certificate.html",
-        "title" : "Verifiable Digital Health Certificate",
+        "nameUrl" : "functional-non-functional.html",
+        "title" : "EMR Functional and Non-Functional Requirements",
         "generation" : "markdown"
       }]
     },
