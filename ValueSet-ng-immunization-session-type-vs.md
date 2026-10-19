@@ -9,16 +9,15 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-immunization-session-type-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgImmunizationSessionTypeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.161 | |
+| Active as of 2026-10-17 | *Computable Name*:NgImmunizationSessionTypeVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.121 | |
 
  
 Type of session for immunization. Could be in a fixed facility, outreach or mobile. 
 
  **References** 
 
-* [NG Immunization Administer Vaccine Form](Questionnaire-ng-imm-administer-vaccine-form.md)
-* [NG Immunization Facility Registration Form](Questionnaire-ng-imm-facility-registration-form.md)
+* [NG Immunization Vaccine Administration Questionnaire](Questionnaire-ng-imm-vaccine-admin-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -50,14 +49,14 @@ Type of session for immunization. Could be in a fixed facility, outreach or mobi
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-immunization-session-type-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.161"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.121"
   }],
   "version" : "0.0.0",
   "name" : "NgImmunizationSessionTypeVS",
   "title" : "NG Session Type VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivArtRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgHivArtRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.3 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgHivArtRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.4 | |
 
  
 Logical model for the patient-level Nigeria National ART Register. One model instance represents a facility cohort page for a reporting month and contains repeatable client entries corresponding to register rows A1 through A35. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgHivArtRegister.csv
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivArtRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.3"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.4"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegister",
   "title" : "NG HIV National ART Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

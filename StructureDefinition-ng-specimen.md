@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-specimen | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgSpecimen |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.69 | |
+| Active as of 2026-10-17 | *Computable Name*:NgSpecimen |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.77 | |
 
  
 This profile constrains the Specimen resource to represent the characteristics of a biological specimens in the context of laboratory results integrated to a patient summary. 
@@ -43,13 +43,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-specimen.csv), [E
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-specimen",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.69"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.77"
   }],
   "version" : "0.0.0",
   "name" : "NgSpecimen",
   "title" : "NG Specimen",
   "status" : "active",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

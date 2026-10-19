@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-questionnaire | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.66 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgQuestionnaire |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.74 | |
 
  
 The base Questionnaire profile for computable program forms in the Nigeria Core FHIR Implementation Guide. program-specific Questionnaire profiles, including Immunization, HIV, TB, Malaria, MNCH, Nutrition and eCHIS Questionnaires, SHALL derive from this profile. 
 
 **Usages:**
 
-* Derived from this Profile: [NG HIV Questionnaire](StructureDefinition-ng-hiv-questionnaire.md), [NG Immunization Questionnaire](StructureDefinition-ng-immunization-questionnaire.md) and [NG TB Questionnaire](StructureDefinition-ng-tb-questionnaire.md)
+* Derived from this Profile: [NG HIV Questionnaire](StructureDefinition-ng-hiv-questionnaire.md), [NG Immunization Questionnaire](StructureDefinition-ng-imm-questionnaire.md) and [NG TB Questionnaire](StructureDefinition-ng-tb-questionnaire.md)
 * Examples for this Profile: [NgAncQuestionnaire](Questionnaire-NgAncQuestionnaire-001.md)
 * CapabilityStatements using this Profile: [Authoritative Nigeria Core Server Requirements](CapabilityStatement-NgCoreServerRequirements.md)
 
@@ -42,13 +42,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-questionnaire.csv
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.66"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.74"
   }],
   "version" : "0.0.0",
   "name" : "NgQuestionnaire",
   "title" : "NG Questionnaire",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

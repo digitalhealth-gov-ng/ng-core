@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-stock-administration-up-method | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NGStockDiscardReasonVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.189 | |
+| Draft as of 2026-10-17 | *Computable Name*:NGStockDiscardReasonVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.150 | |
 
  
 Methods used to contact or trace immunization defaulters. 
@@ -51,14 +51,14 @@ No formal definition provided for this value set
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-stock-administration-up-method",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.189"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.150"
   }],
   "version" : "0.0.0",
   "name" : "NGStockDiscardReasonVS",
   "title" : "Nigeria Defaulter Follow-up Methods",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

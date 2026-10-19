@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivDiagnosisToICD11 | *Version*:0.0.0 |
 | Active as of 2026-08-15 | *Computable Name*:NgHivDiagnosisToICD11 |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.8 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.1 | |
 
  
 Directional mapping from explicit Nigeria HIV opportunistic-infection diagnosis concepts to ICD-11 MMS 2026-01. 
@@ -26,7 +26,7 @@ Directional mapping from explicit Nigeria HIV opportunistic-infection diagnosis 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivDiagnosisToICD11",
   "identifier" : {
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.8"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.1"
   },
   "version" : "0.0.0",
   "name" : "NgHivDiagnosisToICD11",

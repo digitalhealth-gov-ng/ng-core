@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-dsd-status-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterDsdStatusCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.23 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.21 | |
 
  
 Facility- and community-based differentiated-service-delivery model codes printed in column A33 of the National ART Register. 
@@ -30,7 +30,7 @@ Facility- and community-based differentiated-service-delivery model codes printe
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-dsd-status-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.23"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.21"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterDsdStatusCS",

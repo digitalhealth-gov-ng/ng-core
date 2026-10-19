@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-viral-load-disaggregation-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivIntLabRegisterViralLoadDisaggregationVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.94 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.76 | |
 
  
 Sex and age-band disaggregation categories represented by columns A52–A67. 
@@ -49,7 +49,7 @@ Sex and age-band disaggregation categories represented by columns A52–A67.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-viral-load-disaggregation-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.94"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.76"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabRegisterViralLoadDisaggregationVS",

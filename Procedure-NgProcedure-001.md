@@ -14,7 +14,7 @@ Profile: [NG Procedure](StructureDefinition-ng-procedure.md)
 
 **code**: Cesarean section
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); period = 2025-11-04 09:00:00+0000 --> 2025-11-04 09:35:00+0000](Encounter-NgEncounter-001.md)
 
@@ -25,15 +25,15 @@ Profile: [NG Procedure](StructureDefinition-ng-procedure.md)
 | | |
 | :--- | :--- |
 | - | **Actor** |
-| * | [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md) |
+| * | [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md) |
 
-**location**: [Location Asokoro OPD](Location-NgLocation-001.md)
+**location**: [Asokoro OPD (Secondary Hospital)](Location-NgLocation-001.md)
 
 **reasonCode**: Obstructed labor
 
 **outcome**: Mother and baby stable
 
-**usedReference**: [Device: identifier = https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-device-identifier-vs#VS-002; status = active; manufacturer = Acme Medtech; serialNumber = SN-12345; type = ](Device-NgDevice-001.md)
+**usedReference**: [Device: identifier = https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-device-identifier-vs#VS-002; status = active; manufacturer = Acme Medtech; serialNumber = SN-12345; type = Pulse oximeter](Device-NgDevice-001.md)
 
 
 

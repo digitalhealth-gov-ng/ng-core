@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-specimen-collection-method-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgResultsSpecimenCollectionMethodVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.184 | |
+| Active as of 2026-10-17 | *Computable Name*:NgResultsSpecimenCollectionMethodVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.145 | |
 | **Copyright/Legal**: This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement | |
 
  
@@ -53,14 +53,14 @@ IPS Specimen collection method codes value set. This value set includes codes fr
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-specimen-collection-method-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.184"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.145"
   }],
   "version" : "0.0.0",
   "name" : "NgResultsSpecimenCollectionMethodVS",
   "title" : "Results Specimen Collection Method - IPS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

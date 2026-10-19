@@ -10,7 +10,7 @@ Last updated: 2025-11-04 08:30:00+0000
 
 Profile: [NG Patient](StructureDefinition-ng-patient.md)
 
-Kemi Adebayo Female, DoB: 1995-02-14 ( nin)
+Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)
 
 -------
 
@@ -21,7 +21,7 @@ Kemi Adebayo Female, DoB: 1995-02-14 ( nin)
 * mobile/08051234567
  |
 | Contact Detail | 15 Ajayi Street Ikeja LA |
-| : | * Funke Adebayo 
+| Mother: | * Funke Adebayo 
 * Ikeja LA 
 * [+2348059988776](tel:+2348059988776)
  |

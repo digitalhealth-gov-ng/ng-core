@@ -11,7 +11,7 @@
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CapabilityStatement/NgPHCSandboxCapability | *Version*:0.0.0 |
 | Active as of 2026-08-09 | *Computable Name*:NgPHCSandboxCapability |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.13.10 | |
-| **Usage:**Clinical Venue:  | |
+| **Usage:**Clinical Venue: Primary health care facilities | |
 
  
 Minimum computable FHIR requirements for the Nigeria Core Conformance and Sandbox Service role in primary health care facilities. 
@@ -22,11 +22,11 @@ This CapabilityStatement supports implementation, procurement, vendor onboarding
 
  [Raw OpenAPI-Swagger Definition file](NgPHCSandboxCapability.openapi.json) | [Download](NgPHCSandboxCapability.openapi.json) 
 
-## Nigeria Core PHC Conformance and Sandbox Capability
+### Nigeria Core PHC Conformance and Sandbox Capability
 
 This narrative is a developer-facing summary of the computable Nigeria Core capability requirements for this actor and facility level. The computable `CapabilityStatement` remains authoritative.
 
-### Common resource interactions and outcomes
+#### Common resource interactions and outcomes
 
 Unless this CapabilityStatement narrows a resource capability, each listed resource follows the R4 interaction outcomes below. Failed interactions SHALL return a FHIR `OperationOutcome` with an appropriate HTTP 4xx or 5xx status.
 
@@ -42,7 +42,7 @@ Unless this CapabilityStatement narrows a resource capability, each listed resou
 | `history-type` | HTTP 200 +`Bundle.type=history` | HTTP 4xx/5xx +`OperationOutcome` |
 | `search-type` | HTTP 200 +`Bundle.type=searchset`, with paging where required | HTTP 4xx/5xx +`OperationOutcome` |
 
-### Server-level Bundle interactions
+#### Server-level Bundle interactions
 
 Where declared by the computable CapabilityStatement, the following server-level Bundle interactions apply.
 
@@ -51,7 +51,7 @@ Where declared by the computable CapabilityStatement, the following server-level
 | `transaction` | HTTP 200 with`Bundle.type=transaction-response` | Transaction failure: HTTP 4xx/5xx with`OperationOutcome`; processing is atomic. |
 | `batch` | HTTP 200 with`Bundle.type=batch-response` | Each entry carries its own result and may carry an entry-level`OperationOutcome`. |
 
-### Resource capability matrix
+#### Resource capability matrix
 
 **Common searches:** `_id (token)`, `_lastUpdated (date)`, and `_profile (uri)`. Resource-specific searches are listed below. Unless narrowed by the computable statement, failed operations SHALL return an appropriate HTTP 4xx/5xx response with `OperationOutcome`.
 

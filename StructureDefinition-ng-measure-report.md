@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure-report | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgMeasureReport |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.41 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgMeasureReport |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.48 | |
 
  
 Minimal program-neutral MeasureReport profile for exchanging Nigerian individual and aggregate program-reporting results using FHIR R4B 4.3.0. 
 
 **Usages:**
 
-* Examples for this Profile: [MeasureReport/NgMeasureReport-HIV-ART-Monthly-001](MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.md), [MeasureReport/NgMeasureReport-NHMIS-001](MeasureReport-NgMeasureReport-NHMIS-001.md) and [MeasureReport/NgMeasureReport-TB-Quarterly-DOTS-Microscopy-001](MeasureReport-NgMeasureReport-TB-Quarterly-DOTS-Microscopy-001.md)
+* Examples for this Profile: [MeasureReport/NgMeasureReport-NHMIS-001](MeasureReport-NgMeasureReport-NHMIS-001.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ng.gov.digitalhealth.fhir-ig|current/StructureDefinition/StructureDefinition-ng-measure-report.json)
 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-measure-report.cs
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure-report",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.41"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.48"
   }],
   "version" : "0.0.0",
   "name" : "NgMeasureReport",
   "title" : "NG Measure Report",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

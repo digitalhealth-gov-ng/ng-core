@@ -8,20 +8,15 @@
 
 Profile: [NG Practitioner](StructureDefinition-ng-practitioner.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs`/PRSN-9C4E-7B12-OB01
+Akon Aderemi (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#PRSN-9C4E-7B12-OB01)
 
-**active**: true
+-------
 
-**name**: Akon Aderemi 
-
-**birthDate**: 1980-01-01
-
-### Qualifications
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Period** |
-| * | GP | 2010-01-01 --> (ongoing) |
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Date of Birth: | 1980-01-01 |
+| Qualification: | GP* Valid Period: 2010-01-01 --> (ongoing)
+ | | |
 
 
 

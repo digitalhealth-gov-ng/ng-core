@@ -8,7 +8,7 @@
 
 Profile: [NG Lightweight Provenance](StructureDefinition-ng-provenance.md)
 
-Provenance for [MedicationRequest: status = active; intent = order; category = Outpatient; reported[x] = false; medication[x] = ->Medication ; authoredOn = 2026-08-03 09:00:00+0100; reasonCode = ; note = Review the patient if symptoms persist after five days.](MedicationRequest-NgMedicationRequest-001.md)
+Provenance for [MedicationRequest: status = active; intent = order; category = Outpatient; reported[x] = false; medication[x] = ->Medication Amoxicillin 500 mg capsule; authoredOn = 2026-08-03 09:00:00+0100; reasonCode = Fever and mild body pain; note = Review the patient if symptoms persist after five days.](MedicationRequest-NgMedicationRequest-001.md)
 
 Summary
 
@@ -16,12 +16,13 @@ Summary
 | :--- | :--- |
 | Recorded | 2026-08-03 09:00:00+0100 |
 | Activity | create |
+| Reason | Created during an outpatient clinical encounter |
 
 **Agents**
 
 * **Type**: Author
-  * **who**: [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
-  * **On Behalf Of**: [Organization Akure Central Hospital](Organization-NgProviderOrganization-001.md)
+  * **who**: [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md)
+  * **On Behalf Of**: [Akure Central Hospital (Healthcare Provider)](Organization-NgProviderOrganization-001.md)
 
 
 

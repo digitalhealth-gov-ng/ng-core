@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLOINCToSNOMEDCT | *Version*:0.0.0 |
 | Active as of 2026-07-24 | *Computable Name*:NgHivLOINCToSNOMEDCT |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.1 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.2 | |
 
  
 Unidirectional LOINC-to-SNOMED CT mappings present in the supplied HIV ConceptMap. 
@@ -26,7 +26,7 @@ Unidirectional LOINC-to-SNOMED CT mappings present in the supplied HIV ConceptMa
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLOINCToSNOMEDCT",
   "identifier" : {
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.1"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.2"
   },
   "version" : "0.0.0",
   "name" : "NgHivLOINCToSNOMEDCT",

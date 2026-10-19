@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-cervical-status-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterCervicalStatusCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.21 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.19 | |
 
  
 Combined cervical-cancer screening workflow statuses printed in column A27 of the National ART Register. 
@@ -30,7 +30,7 @@ Combined cervical-cancer screening workflow statuses printed in column A27 of th
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-cervical-status-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.21"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.19"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterCervicalStatusCS",

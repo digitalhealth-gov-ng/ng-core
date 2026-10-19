@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-provider-organization | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgProviderOrganization |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.65 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgProviderOrganization |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.73 | |
 
  
 Organization profile for healthcare providers (hospitals, clinics) 
@@ -42,13 +42,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-provider-organiza
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-provider-organization",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.65"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.73"
   }],
   "version" : "0.0.0",
   "name" : "NgProviderOrganization",
   "title" : "NG Provider Organization",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

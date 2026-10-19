@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-oi-prophylaxis-treatment-medication-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivOiProphylaxisTreatmentMedicationVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.103 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.84 | |
 
  
 Medicines for opportunistic-infection prophylaxis or treatment listed on the Nigeria Combined Pharmacy Order Form. 
@@ -49,7 +49,7 @@ Medicines for opportunistic-infection prophylaxis or treatment listed on the Nig
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-oi-prophylaxis-treatment-medication-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.103"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.84"
   }],
   "version" : "0.0.0",
   "name" : "NgHivOiProphylaxisTreatmentMedicationVS",

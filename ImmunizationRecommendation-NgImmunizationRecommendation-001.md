@@ -8,7 +8,7 @@
 
 Profile: [NG ImmunizationRecommendation](StructureDefinition-ng-immunization-recommendation.md)
 
-**patient**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**patient**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **date**: 2025-11-06 09:00:00+0100
 

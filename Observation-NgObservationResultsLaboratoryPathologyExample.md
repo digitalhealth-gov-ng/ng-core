@@ -14,11 +14,11 @@ Profile: [NG Laboratory or Pathology Result Observation](StructureDefinition-ng-
 
 **code**: Hemoglobin [Mass/volume] in Blood
 
-**subject**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)](Patient-NgPatient-003.md)
+**subject**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)](Patient-NgPatient-003.md)
 
 **effective**: 2026-08-02 09:30:00+0100
 
-**performer**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)
+**performer**: [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md)
 
 **value**: 12.4 g/dL (Details: UCUM codeg/dL = 'g/dL')
 

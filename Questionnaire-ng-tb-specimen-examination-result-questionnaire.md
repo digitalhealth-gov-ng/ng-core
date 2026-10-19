@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-specimen-examination-result-questionnaire | *Version*:0.0.0 |
 | Active as of 2026-08-18 | *Computable Name*:NgTBSpecimenExamnRxQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.21 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.20 | |
 
  
 Questionnaire representing the NTBLCP/TB 02B Specimen Examination Result Form, Version 2, 2019. 
@@ -29,7 +29,7 @@ Questionnaire representing the NTBLCP/TB 02B Specimen Examination Result Form, V
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-specimen-examination-result-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.21"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.20"
   }],
   "version" : "0.0.0",
   "name" : "NgTBSpecimenExamnRxQuestionnaire",

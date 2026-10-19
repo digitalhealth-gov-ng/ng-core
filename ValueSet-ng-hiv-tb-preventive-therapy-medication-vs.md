@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tb-preventive-therapy-medication-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivTbPreventiveTherapyMedicationVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.138 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.100 | |
 
  
 TB preventive therapy medicines or regimens listed on the Nigeria Combined Pharmacy Order Form. 
@@ -49,7 +49,7 @@ TB preventive therapy medicines or regimens listed on the Nigeria Combined Pharm
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tb-preventive-therapy-medication-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.138"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.100"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTbPreventiveTherapyMedicationVS",

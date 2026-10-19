@@ -72,8 +72,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"32.350"}
-    h3,h4,h5,h6{--heading-prefix:"32.350"}</style>
+    <style type="text/css">h2{--heading-prefix:"32.351"}
+    h3,h4,h5,h6{--heading-prefix:"32.351"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -141,10 +141,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -155,7 +156,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -173,10 +174,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -286,7 +287,7 @@
 
 &lt;http://hl7.org/fhir/CodeSystem/ng-hiv-int-lab-register-cs&gt; a fhir:CodeSystem ;
   <a href="http://hl7.org/fhir/R4/rdf.html#tree-root">fhir:nodeRole</a> fhir:treeRoot ;
-  <a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#string">fhir:value</a> &quot;ng-hiv-int-lab-register-cs&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;ng-hiv-int-lab-register-cs&quot;] ;
   <a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: CodeSystem ng-hiv-int-lab-register-cs&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;ng-hiv-int-lab-register-cs\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcng-hiv-int-lab-register-cs\&quot;&gt; &lt;/a&gt;&lt;p&gt;This case-sensitive code system &lt;code&gt;https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-int-lab-register-cs&lt;/code&gt; defines the following codes:&lt;/p&gt;&lt;table class=\&quot;codes\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Definition&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;gene-xpert&lt;a name=\&quot;ng-hiv-int-lab-register-cs-gene-xpert\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;GeneXpert&lt;/td&gt;&lt;td&gt;Testing performed using a GeneXpert platform.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;m-pima&lt;a name=\&quot;ng-hiv-int-lab-register-cs-m-pima\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;m-PIMA&lt;/td&gt;&lt;td&gt;Testing performed using an m-PIMA platform.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;conventional-pcr&lt;a name=\&quot;ng-hiv-int-lab-register-cs-conventional-pcr\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Conventional PCR laboratory&lt;/td&gt;&lt;td&gt;Testing performed using a conventional PCR laboratory platform. The source SOP also prints 'PCR LaC'.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;1&lt;a name=\&quot;ng-hiv-int-lab-register-cs-1\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Devolved&lt;/td&gt;&lt;td&gt;Source register DSD status code 1: devolved.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;2&lt;a name=\&quot;ng-hiv-int-lab-register-cs-2\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Non-devolved&lt;/td&gt;&lt;td&gt;Source register DSD status code 2: non-devolved.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;3&lt;a name=\&quot;ng-hiv-int-lab-register-cs-3\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Not eligible for devolvement&lt;/td&gt;&lt;td&gt;Source register DSD status code 3: not eligible for devolvement.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;vl-undetectable-or-le-50&lt;a name=\&quot;ng-hiv-int-lab-register-cs-vl-undetectable-or-le-50\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Target not detected or 50 copies/mL or less&lt;/td&gt;&lt;td&gt;Source A34 category: undetectable or no more than 50 copies/mL.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;vl-suppressed-detectable&lt;a name=\&quot;ng-hiv-int-lab-register-cs-vl-suppressed-detectable\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Suppressed but detectable&lt;/td&gt;&lt;td&gt;Source A35 category: greater than 50 and no more than 1000 copies/mL.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;vl-unsuppressed&lt;a name=\&quot;ng-hiv-int-lab-register-cs-vl-unsuppressed\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Unsuppressed&lt;/td&gt;&lt;td&gt;Source A36 category: greater than 1000 copies/mL.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;routine&lt;a name=\&quot;ng-hiv-int-lab-register-cs-routine\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Routine viral-load monitoring&lt;/td&gt;&lt;td&gt;Routine viral-load monitoring.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;targeted&lt;a name=\&quot;ng-hiv-int-lab-register-cs-targeted\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Targeted viral-load monitoring&lt;/td&gt;&lt;td&gt;Viral-load testing prompted by a clinical, immunological, pregnancy, post-EAC, recent-infection or early-detection indication.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-under-1&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-under-1\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, younger than 1 year&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-1-4&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-1-4\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, 1–4 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-5-9&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-5-9\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, 5–9 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-10-14&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-10-14\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, 10–14 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-15-19&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-15-19\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, 15–19 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-20-24&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-20-24\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, 20–24 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-25-49&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-25-49\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, 25–49 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;male-50-plus&lt;a name=\&quot;ng-hiv-int-lab-register-cs-male-50-plus\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Male, 50 years or older&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-under-1&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-under-1\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, younger than 1 year&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-1-4&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-1-4\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, 1–4 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-5-9&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-5-9\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, 5–9 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-10-14&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-10-14\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, 10–14 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-15-19&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-15-19\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, 15–19 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-20-24&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-20-24\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, 20–24 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-25-49&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-25-49\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, 25–49 years&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;female-50-plus&lt;a name=\&quot;ng-hiv-int-lab-register-cs-female-50-plus\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Female, 50 years or older&lt;/td&gt;&lt;td/&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&quot;
@@ -295,7 +296,7 @@
   <a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.identifier">fhir:CodeSystem.identifier</a> [
      <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> 0 ;
      <a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">fhir:Identifier.system</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#uri">fhir:value</a> &quot;urn:ietf:rfc:3986&quot; ] ;
-     <a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">fhir:Identifier.value</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#string">fhir:value</a> &quot;urn:oid:2.16.840.1.113884.3.9944.1.16.55&quot; ]
+     <a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">fhir:Identifier.value</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#string">fhir:value</a> &quot;urn:oid:2.16.840.1.113884.3.9944.1.16.43&quot; ]
   ] ;
   <a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.version">fhir:CodeSystem.version</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#string">fhir:value</a> &quot;0.0.0&quot;] ;
   <a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.name">fhir:CodeSystem.name</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#string">fhir:value</a> &quot;NgHivIntLabRegisterCS&quot;] ;
@@ -478,7 +479,7 @@
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

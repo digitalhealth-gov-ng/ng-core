@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-observation-code | *Version*:0.0.0 |
 | Active as of 2026-08-02 | *Computable Name*:NgObservationCodeCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.92 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.78 | |
 
  
 Local codes used to identify Nigeria Core observations that do not have an appropriate code in an established terminology. 
@@ -30,7 +30,7 @@ Local codes used to identify Nigeria Core observations that do not have an appro
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-observation-code",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.92"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.78"
   }],
   "version" : "0.0.0",
   "name" : "NgObservationCodeCS",

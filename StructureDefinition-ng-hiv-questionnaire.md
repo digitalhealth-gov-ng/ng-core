@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-hiv-questionnaire | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.31 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivQuestionnaire |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.38 | |
 
  
 A Nigeria Core profile of the FHIR Questionnaire resource used to represent structured HIV program forms, assessments, counselling forms, and clinical data collection instruments. 
@@ -40,14 +40,14 @@ Other representations of profile: [CSV](StructureDefinition-ng-hiv-questionnaire
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-hiv-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.31"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.38"
   }],
   "version" : "0.0.0",
   "name" : "NgHivQuestionnaire",
   "title" : "NG HIV Questionnaire",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

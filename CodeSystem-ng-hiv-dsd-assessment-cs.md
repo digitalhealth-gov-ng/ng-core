@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-dsd-assessment-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivDSDAssessmentCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.40 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivDSDAssessmentCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.32 | |
 
  
 Code used for indicating a DSD assessment. 
@@ -30,14 +30,14 @@ Code used for indicating a DSD assessment.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-dsd-assessment-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.40"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.32"
   }],
   "version" : "0.0.0",
   "name" : "NgHivDSDAssessmentCS",
   "title" : "HIV Differentiated Service Delivery",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

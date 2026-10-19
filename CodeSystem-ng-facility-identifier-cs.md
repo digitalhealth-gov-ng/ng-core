@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-identifier-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgFacilityIdentifierCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.15 | |
+| Active as of 2026-10-17 | *Computable Name*:NgFacilityIdentifierCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.14 | |
 
  
 This CodeSystem IMMZ.A.DE1 defines placeholder codes to manage Facility identifiers in Nigeria. 
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NG Clinical Status VS](ValueSet-ng-facility-identifier-vs.md)
+* [NG Facility Identifier VS](ValueSet-ng-facility-identifier-vs.md)
 
 
 
@@ -30,14 +30,14 @@ This CodeSystem IMMZ.A.DE1 defines placeholder codes to manage Facility identifi
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-identifier-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.15"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.14"
   }],
   "version" : "0.0.0",
   "name" : "NgFacilityIdentifierCS",
   "title" : "NG Facility Identifier CS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

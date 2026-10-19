@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBFacilityContactManagementRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgTBFacilityContactManagementRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.77 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgTBFacilityContactManagementRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.11 | |
 
  
 Logical model for the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/TB 09 Facility Tuberculosis Contact Management Register. One model instance represents a facility contact-management register and contains repeatable index TB cases, each with one or more contacts followed through contact screening, TB investigation, diagnosis and treatment, eligibility for TB preventive therapy, TPT initiation, monthly drug collection and final preventive-therapy outcome. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgTBFacilityContactM
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBFacilityContactManagementRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.77"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.11"
   }],
   "version" : "0.0.0",
   "name" : "NgTBFacilityContactManagementRegister",
   "title" : "NG TB Facility Contact Management Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

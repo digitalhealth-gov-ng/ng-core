@@ -10,16 +10,16 @@ Profile: [NG MedicationDispense](StructureDefinition-ng-medication-dispense.md)
 
 **status**: Completed
 
-**medication**: [Medication ](Medication-NgMedication-002.md)
+**medication**: [Medication Paracetamol oral suspension 250 mg/5 mL](Medication-NgMedication-002.md)
 
-**subject**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)](Patient-NgPatient-003.md)
+**subject**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)](Patient-NgPatient-003.md)
 
 ### Performers
 
 | | |
 | :--- | :--- |
 | - | **Actor** |
-| * | [Practitioner Hauwa Garba ](Practitioner-NgPractitioner-003.md) |
+| * | [Hauwa Garba (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#CHEW-12347)](Practitioner-NgPractitioner-003.md) |
 
 **quantity**: 100 mL (Details: UCUM codemL = 'mL')
 

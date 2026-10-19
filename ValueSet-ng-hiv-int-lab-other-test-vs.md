@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-other-test-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivIntLabOtherTestVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.85 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.67 | |
 
  
 Other fixed laboratory investigations printed on the integrated laboratory form. 
@@ -50,7 +50,7 @@ Other fixed laboratory investigations printed on the integrated laboratory form.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-other-test-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.85"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.67"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabOtherTestVS",

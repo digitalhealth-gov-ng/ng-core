@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-radiology-component-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgResultsRadiologyComponentVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.182 | |
+| Active as of 2026-10-17 | *Computable Name*:NgResultsRadiologyComponentVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.143 | |
 | **Copyright/Legal**:* This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement.
 * This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc
  | |
@@ -55,14 +55,14 @@ Value set including SNOMED CT, LOINC and DICOM concepts for textual reports, mea
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-radiology-component-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.182"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.143"
   }],
   "version" : "0.0.0",
   "name" : "NgResultsRadiologyComponentVS",
   "title" : "Results Radiology Component - IPS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

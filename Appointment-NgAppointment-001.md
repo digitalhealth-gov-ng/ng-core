@@ -12,9 +12,9 @@ Profile: [NG Appointment](StructureDefinition-ng-appointment.md)
 
 **description**: Child immunization visit (MCV1)
 
-> **participant****actor**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)**status**: Accepted
+> **participant****actor**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)**status**: Accepted
 
-> **participant****actor**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)**status**: Accepted
+> **participant****actor**: [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md)**status**: Accepted
 
 
 

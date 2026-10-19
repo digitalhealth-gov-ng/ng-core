@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/OperationDefinition/verify-certificate | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgVerifyCertificate |
+| Draft as of 2026-10-17 | *Computable Name*:NgVerifyCertificate |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.33.4 | |
 
  
@@ -30,7 +30,7 @@ Verifies the authenticity and integrity of a certificate represented by the Docu
   "status" : "draft",
   "kind" : "operation",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

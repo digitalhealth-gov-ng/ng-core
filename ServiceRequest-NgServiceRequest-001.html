@@ -70,8 +70,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"32.503"}
-    h3,h4,h5,h6{--heading-prefix:"32.503"}</style>
+    <style type="text/css">h2{--heading-prefix:"32.512"}
+    h3,h4,h5,h6{--heading-prefix:"32.512"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -139,10 +139,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -153,7 +154,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -171,10 +172,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -260,7 +261,7 @@
 
 
 
-  <div xmlns="http://www.w3.org/1999/xhtml"><a name="NgServiceRequest-001"> </a><a name="hcNgServiceRequest-001"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-service-request.html">NG ServiceRequest</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Order</p><p><b>category</b>: <span title="Codes:">Maternal health referral</span></p><p><b>priority</b>: Urgent</p><p><b>code</b>: <span title="Codes:">Specialist obstetric assessment</span></p><p><b>subject</b>: <a href="Patient-NgPatient-002.html">Musa Abdullahi  Male, DoB: 1987-07-06 ( nin)</a></p><p><b>encounter</b>: <a href="Encounter-NgEncounter-002.html">Encounter: status = finished; class = ambulatory (ActCode#AMB); period = 2025-11-04 12:15:00+0000 --&gt; 2025-11-04 12:25:00+0000</a></p><p><b>occurrence</b>: 2026-08-03 12:00:00+0100</p><p><b>authoredOn</b>: 2026-08-03 09:30:00+0100</p><p><b>requester</b>: <a href="Practitioner-NgPractitioner-002.html">Practitioner Nkiru Okeke </a></p><p><b>performerType</b>: <span title="Codes:">Obstetric care provider</span></p><p><b>performer</b>: <a href="Organization-NgProviderOrganization-001.html">Organization Akure Central Hospital</a></p><p><b>reasonCode</b>: <span title="Codes:">Elevated blood pressure detected during antenatal care</span></p><p><b>reasonReference</b>: <a href="Observation-NgObservation-001.html">Observation Client registration observation summary</a></p><p><b>supportingInfo</b>: <a href="DocumentReference-NgDocuments-001.html">DocumentReference: status = current; docStatus = final; type = Appends; category = ; date = 2026-08-03 07:30:00+0100</a></p><p><b>note</b>: </p><blockquote><div><p>Please assess the patient for a possible hypertensive disorder of pregnancy
+  <div xmlns="http://www.w3.org/1999/xhtml"><a name="NgServiceRequest-001"> </a><a name="hcNgServiceRequest-001"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-service-request.html">NG ServiceRequest</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Order</p><p><b>category</b>: <span title="Codes:">Maternal health referral</span></p><p><b>priority</b>: Urgent</p><p><b>code</b>: <span title="Codes:">Specialist obstetric assessment</span></p><p><b>subject</b>: <a href="Patient-NgPatient-002.html">Musa Abdullahi  Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)</a></p><p><b>encounter</b>: <a href="Encounter-NgEncounter-002.html">Encounter: status = finished; class = ambulatory (ActCode#AMB); period = 2025-11-04 12:15:00+0000 --&gt; 2025-11-04 12:25:00+0000</a></p><p><b>occurrence</b>: 2026-08-03 12:00:00+0100</p><p><b>authoredOn</b>: 2026-08-03 09:30:00+0100</p><p><b>requester</b>: <a href="Practitioner-NgPractitioner-002.html">Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)</a></p><p><b>performerType</b>: <span title="Codes:">Obstetric care provider</span></p><p><b>performer</b>: <a href="Organization-NgProviderOrganization-001.html">Akure Central Hospital (Healthcare Provider)</a></p><p><b>reasonCode</b>: <span title="Codes:">Elevated blood pressure detected during antenatal care</span></p><p><b>reasonReference</b>: <a href="Observation-NgObservation-001.html">Observation Client registration observation summary</a></p><p><b>supportingInfo</b>: <a href="DocumentReference-NgDocuments-001.html">DocumentReference: status = current; docStatus = final; type = Appends; category = Immunization record; date = 2026-08-03 07:30:00+0100</a></p><p><b>note</b>: </p><blockquote><div><p>Please assess the patient for a possible hypertensive disorder of pregnancy
 and provide appropriate specialist management.</p>
 </div></blockquote></div>
 
@@ -287,7 +288,7 @@ and provide appropriate specialist management.</p>
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

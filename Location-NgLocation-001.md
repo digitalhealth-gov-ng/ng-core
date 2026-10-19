@@ -8,24 +8,18 @@
 
 Profile: [NG Location](StructureDefinition-ng-location.md)
 
-**status**: Active
+Asokoro OPD (Secondary Hospital)
 
-**name**: Asokoro OPD
+-------
 
-**type**: Secondary Hospital
-
-**telecom**: [+234-800-111-2222](tel:+234-800-111-2222)
-
-**address**: Yakubu Gowon Crescent, Asokoro Abuja Municipal Area Council FC NG 
-
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 7.516 | 9.043 |
-
-**managingOrganization**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+| | |
+| :--- | :--- |
+| Status: | Active |
+| Type: | Secondary Hospital |
+| Address: | Yakubu Gowon Crescent, Asokoro Abuja Municipal Area Council FC NG |
+| Contact Detail | [+234-800-111-2222](tel:+234-800-111-2222) |
+| Position: | 9.043, 7.516 |
+| Managed By: | [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md) |
 
 
 

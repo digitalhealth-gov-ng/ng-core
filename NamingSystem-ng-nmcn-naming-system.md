@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/NamingSystem/ng-nmcn-naming-system | *Version*:0.0.0 |
 | Draft as of 2026-08-16 | *Computable Name*:NgNMCNNumber |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.31.9 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.31.10 | |
 
  
 Namespace for NMCN used in Nigeria Core. 

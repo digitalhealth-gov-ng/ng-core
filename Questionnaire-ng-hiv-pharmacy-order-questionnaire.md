@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-pharmacy-order-questionnaire | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivPharmacyOrderQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.5 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.7 | |
 
  
 Questionnaire representing the Nigeria Combined Pharmacy Order Form revised November 2025. 
@@ -29,7 +29,7 @@ Questionnaire representing the Nigeria Combined Pharmacy Order Form revised Nove
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-pharmacy-order-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.5"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.7"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyOrderQuestionnaire",

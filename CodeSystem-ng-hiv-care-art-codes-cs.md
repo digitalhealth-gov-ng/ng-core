@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-care-art-codes-cs | *Version*:0.0.0 |
 | Active as of 2026-07-27 | *Computable Name*:NgHivCareArtCodesCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.33 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.29 | |
 
  
 Local codes transcribed from the Nigeria HIV Care/ART Card for coded answers used by the HIV care and ART Questionnaire. 
@@ -40,7 +40,7 @@ Local codes transcribed from the Nigeria HIV Care/ART Card for coded answers use
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-care-art-codes-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.33"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.29"
   }],
   "version" : "0.0.0",
   "name" : "NgHivCareArtCodesCS",

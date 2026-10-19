@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-snomed-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgVaccineSnomedVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.208 | |
+| Active as of 2026-10-17 | *Computable Name*:NgVaccineSnomedVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.169 | |
 
  
 All SNOMED vaccine codes (DE1–DE29). 
@@ -49,14 +49,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-snomed-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.208"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.169"
   }],
   "version" : "0.0.0",
   "name" : "NgVaccineSnomedVS",
   "title" : "NG Vaccine SNOMED ValueSet",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

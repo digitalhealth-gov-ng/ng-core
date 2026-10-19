@@ -10,7 +10,7 @@ Last updated: 2025-11-04 09:10:00+0000
 
 Profile: [NG Patient](StructureDefinition-ng-patient.md)
 
-Musa Abdullahi Male, DoB: 1987-07-06 ( nin)
+Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)
 
 -------
 
@@ -22,7 +22,7 @@ Musa Abdullahi Male, DoB: 1987-07-06 ( nin)
 * mobile/08031234567
  |
 | Contact Detail | No. 8 Lafia Road Kano KN |
-| : | * Zainab Abdullahi 
+| Sister: | * Zainab Abdullahi 
 * Kano KN 
 * [+2348031112233](tel:+2348031112233)
  |

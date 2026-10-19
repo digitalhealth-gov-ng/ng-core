@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-mnch-referral-bundle | *Version*:0.0.0 |
 | Active as of 2025-11-19 | *Computable Name*:NgMNCHReferralBundle |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.47 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.54 | |
 
  
 Transaction bundle for MNCH referrals between facilities and/or payers. MUST contain a Patient and a ServiceRequest (the referral order). Optional entries (Communication, Task, etc.) may support initiation, response, and tracking. 
@@ -43,7 +43,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-mnch-referral-bun
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-mnch-referral-bundle",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.47"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.54"
   }],
   "version" : "0.0.0",
   "name" : "NgMNCHReferralBundle",

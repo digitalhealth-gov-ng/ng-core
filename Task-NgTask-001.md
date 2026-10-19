@@ -16,17 +16,17 @@ Profile: [NG Task](StructureDefinition-ng-task.md)
 
 **code**: Process antenatal referral
 
-**focus**: [ServiceRequest ](ServiceRequest-NgServiceRequest-001.md)
+**focus**: [ServiceRequest Specialist obstetric assessment](ServiceRequest-NgServiceRequest-001.md)
 
-**for**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**for**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **authoredOn**: 2026-08-03 09:35:00+0100
 
 **lastModified**: 2026-08-03 09:40:00+0100
 
-**requester**: [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
+**requester**: [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md)
 
-**owner**: [Organization Akure Central Hospital](Organization-NgProviderOrganization-001.md)
+**owner**: [Akure Central Hospital (Healthcare Provider)](Organization-NgProviderOrganization-001.md)
 
 **reasonCode**: Urgent specialist assessment requested for elevated blood pressure
 
@@ -42,7 +42,7 @@ Review the referral request, confirm acceptance, and arrange specialist obstetri
 | | | |
 | :--- | :--- | :--- |
 | - | **Type** | **Value[x]** |
-| * | Referral document | [DocumentReference: status = current; docStatus = final; type = Appends; category = ; date = 2026-08-03 07:30:00+0100](DocumentReference-NgDocuments-001.md) |
+| * | Referral document | [DocumentReference: status = current; docStatus = final; type = Appends; category = Immunization record; date = 2026-08-03 07:30:00+0100](DocumentReference-NgDocuments-001.md) |
 
 
 

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-medicine-category-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetMedicineCategoryVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.113 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.89 | |
 
  
 Medicine categories permitted for a Pharmacy Daily Worksheet dispensing entry. 
@@ -49,7 +49,7 @@ Medicine categories permitted for a Pharmacy Daily Worksheet dispensing entry.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-medicine-category-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.113"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.89"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetMedicineCategoryVS",

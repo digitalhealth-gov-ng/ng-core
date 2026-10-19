@@ -72,8 +72,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"32.323"}
-    h3,h4,h5,h6{--heading-prefix:"32.323"}</style>
+    <style type="text/css">h2{--heading-prefix:"32.324"}
+    h3,h4,h5,h6{--heading-prefix:"32.324"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -141,10 +141,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -155,7 +156,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -173,10 +174,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -260,7 +261,7 @@
         
           Active
           
-            as of 2026-08-18
+            as of 2026-10-17
           
         
       </td>
@@ -278,7 +279,7 @@
 
   <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-xml" style="white-space: pre; text-wrap: nowrap;">
 &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem">CodeSystem</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;ng-bundle-identifier-cs&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;ng-bundle-identifier-cs&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">text</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
     &lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Generated Narrative: CodeSystem ng-bundle-identifier-cs&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;ng-bundle-identifier-cs&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcng-bundle-identifier-cs&quot;&gt; &lt;/a&gt;&lt;p&gt;This case-insensitive code system &lt;code&gt;https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-bundle-identifier-cs&lt;/code&gt; defines the following codes:&lt;/p&gt;&lt;table class=&quot;codes&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Definition&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0001&lt;a name=&quot;ng-bundle-identifier-cs-BND-0001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Immunization Submission Bundle&lt;/td&gt;&lt;td&gt;Bundle containing patient, encounter, and immunization resources for reporting vaccination events.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0002&lt;a name=&quot;ng-bundle-identifier-cs-BND-0002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;MNCH Referral Bundle&lt;/td&gt;&lt;td&gt;Bundle for maternal and child health referral workflows between facilities.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0003&lt;a name=&quot;ng-bundle-identifier-cs-BND-0003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Claims Transaction Bundle&lt;/td&gt;&lt;td&gt;Bundle for HMO–hospital claims submission containing Coverage and Claim entries.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0004&lt;a name=&quot;ng-bundle-identifier-cs-BND-0004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Pharmacy Dispense Bundle&lt;/td&gt;&lt;td&gt;Bundle for dispensing medication under ePharmacy workflows.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0005&lt;a name=&quot;ng-bundle-identifier-cs-BND-0005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Lab Result Bundle&lt;/td&gt;&lt;td&gt;Bundle containing DiagnosticReport and Observation results transmitted from analyzer or LIMS.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0006&lt;a name=&quot;ng-bundle-identifier-cs-BND-0006&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Device Task Execution Bundle&lt;/td&gt;&lt;td&gt;Bundle used for recording medical device metrics and related task execution details.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0007&lt;a name=&quot;ng-bundle-identifier-cs-BND-0007&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;AEFI Reporting Bundle&lt;/td&gt;&lt;td&gt;Bundle for Adverse Event Following Immunization (AEFI) reports with patient, encounter, and observation details.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0008&lt;a name=&quot;ng-bundle-identifier-cs-BND-0008&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Defaulter Tracing Bundle&lt;/td&gt;&lt;td&gt;Bundle for tracking and updating missed immunization or follow-up cases.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0009&lt;a name=&quot;ng-bundle-identifier-cs-BND-0009&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;CarePlan Synchronization Bundle&lt;/td&gt;&lt;td&gt;Bundle for synchronizing patient care plans across connected systems.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BND-0010&lt;a name=&quot;ng-bundle-identifier-cs-BND-0010&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Document Exchange Bundle&lt;/td&gt;&lt;td&gt;Bundle representing a signed clinical document or summary shared between organizations.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;IPS-BND-0001&lt;a name=&quot;ng-bundle-identifier-cs-IPS-BND-0001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Document Exchange for IPS bundle&lt;/td&gt;&lt;td&gt;Bundle representing an IPS composition an its referenced resources&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;<a name="end-xhtml"></a>
@@ -294,7 +295,7 @@
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.title">title</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NG Bundle Identifier Codes&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;active&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.experimental">experimental</a> <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-08-18T16:47:52+01:00&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-10-17T23:04:28+01:00&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.publisher">publisher</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NDHI&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.contact">contact</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NDHI&quot;/&gt;
@@ -405,7 +406,7 @@
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

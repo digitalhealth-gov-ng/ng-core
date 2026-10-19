@@ -18,15 +18,15 @@ Profile: [NG Condition](StructureDefinition-ng-condition.md)
 
 **code**: Hypertension
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); period = 2025-11-04 09:00:00+0000 --> 2025-11-04 09:35:00+0000](Encounter-NgEncounter-001.md)
 
 **onset**: 2025-09-01
 
-**recorder**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)
+**recorder**: [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md)
 
-**asserter**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**asserter**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 
 

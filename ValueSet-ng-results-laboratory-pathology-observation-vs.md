@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-laboratory-pathology-observation-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgResultsLaboratoryPathologyObservationVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.181 | |
+| Active as of 2026-10-17 | *Computable Name*:NgResultsLaboratoryPathologyObservationVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.142 | |
 | **Copyright/Legal**: This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc | |
 
  
@@ -50,14 +50,14 @@ Value Set Definition: LOINC {STATUS in {ACTIVE}, CLASSTYPE in {Laboratory class 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-laboratory-pathology-observation-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.181"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.142"
   }],
   "version" : "0.0.0",
   "name" : "NgResultsLaboratoryPathologyObservationVS",
   "title" : "Results Laboratory/Pathology Observation - IPS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

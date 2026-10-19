@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-intervention-tools-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivEacInterventionToolsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.71 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.58 | |
 
  
 Tools used to support ART adherence during Enhanced Adherence Counselling. 
@@ -49,7 +49,7 @@ Tools used to support ART adherence during Enhanced Adherence Counselling.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-intervention-tools-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.71"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.58"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacInterventionToolsVS",

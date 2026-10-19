@@ -14,11 +14,11 @@ Profile: [NG Alcohol Use Observation](StructureDefinition-ng-observation-alcohol
 
 **code**: Alcoholic drinks per day
 
-**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **effective**: 2026-08-02
 
-**performer**: [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
+**performer**: [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md)
 
 **value**: 1 drink/day
 

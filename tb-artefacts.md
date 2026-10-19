@@ -94,7 +94,7 @@ These artefacts define aggregate TB reporting logic and support submission of pr
 
 | | | |
 | :--- | :--- | :--- |
-| [NG TB Quarterly DOTS and Microscopy Centre Measure](Measure-NgMeasure-TB-Quarterly-DOTS-Microscopy.md) | Defines the aggregate reporting contract for the NTBLCP/TB 18 Quarterly Report on Newly Established DOTS and Microscopy Centres, including reporting population, newly established centres, cumulative centre counts, and population coverage measures. | Aggregate reporting systems**SHALL**use the published Measure canonical and preserve the defined group and stratifier codes when producing corresponding MeasureReport instances. |
+| NG TB Quarterly DOTS and Microscopy Centre Measure | Defines the aggregate reporting contract for the NTBLCP/TB 18 Quarterly Report on Newly Established DOTS and Microscopy Centres, including reporting population, newly established centres, cumulative centre counts, and population coverage measures. | Aggregate reporting systems**SHALL**use the published Measure canonical and preserve the defined group and stratifier codes when producing corresponding MeasureReport instances. |
 
 ### Exchange Documents
 

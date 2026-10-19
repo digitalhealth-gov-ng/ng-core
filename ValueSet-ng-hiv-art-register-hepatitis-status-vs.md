@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-hepatitis-status-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterHepatitisStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.42 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.39 | |
 
  
 Hepatitis screening and treatment statuses permitted in column A28 of the National ART Register. 
@@ -49,7 +49,7 @@ Hepatitis screening and treatment statuses permitted in column A28 of the Nation
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-hepatitis-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.42"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.39"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterHepatitisStatusVS",

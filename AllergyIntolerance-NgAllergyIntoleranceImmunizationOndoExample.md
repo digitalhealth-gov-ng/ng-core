@@ -20,7 +20,7 @@ Profile: [NG Allergy Intolerance](StructureDefinition-ng-allergy-intolerance.md)
 
 **code**: Neomycin allergy
 
-**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); period = 2025-11-04 12:15:00+0000 --> 2025-11-04 12:25:00+0000](Encounter-NgEncounter-002.md)
 
@@ -28,9 +28,9 @@ Profile: [NG Allergy Intolerance](StructureDefinition-ng-allergy-intolerance.md)
 
 **recordedDate**: 2026-08-03
 
-**recorder**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)
+**recorder**: [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md)
 
-**asserter**: [RelatedPerson Ibrahim Abdullahi ](RelatedPerson-NgRelatedPerson-001.md)
+**asserter**: [Ibrahim Abdullahi - brother](RelatedPerson-NgRelatedPerson-001.md)
 
 **lastOccurrence**: 2025-06-10
 

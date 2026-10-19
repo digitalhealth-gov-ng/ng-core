@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-attempt-stage-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingAttemptStageCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.76 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.61 | |
 
  
 The four numbered tracking attempts and the final attempt at the end of the tracking period represented by columns T19–T23. 
@@ -30,7 +30,7 @@ The four numbered tracking attempts and the final attempt at the end of the trac
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-attempt-stage-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.76"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.61"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingAttemptStageCS",

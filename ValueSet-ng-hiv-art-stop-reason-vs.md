@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-stop-reason-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-27 | *Computable Name*:NgHivArtStopReasonVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.47 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.44 | |
 
  
 Reasons for stopping or interrupting ART used on the Nigeria HIV Care/ART Card. 
@@ -49,7 +49,7 @@ Reasons for stopping or interrupting ART used on the Nigeria HIV Care/ART Card.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-stop-reason-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.47"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.44"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtStopReasonVS",

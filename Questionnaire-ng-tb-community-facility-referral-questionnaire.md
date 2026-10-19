@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-community-facility-referral-questionnaire | *Version*:0.0.0 |
 | Active as of 2026-08-18 | *Computable Name*:NgTBCommunityFacilityReferralQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.15 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.14 | |
 
  
 Questionnaire representing the NTBLCP/TB 12 Tuberculosis Referral Form for Community and Facility. 
@@ -29,7 +29,7 @@ Questionnaire representing the NTBLCP/TB 12 Tuberculosis Referral Form for Commu
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-community-facility-referral-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.15"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.14"
   }],
   "version" : "0.0.0",
   "name" : "NgTBCommunityFacilityReferralQuestionnaire",

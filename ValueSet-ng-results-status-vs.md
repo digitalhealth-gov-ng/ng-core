@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-status-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgResultsStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.186 | |
+| Active as of 2026-10-17 | *Computable Name*:NgResultsStatusVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.147 | |
 | **Copyright/Legal**: Produced by HL7 under the terms of HL7® Governance and Operations Manual relating to Intellectual Property (Section 16), specifically its copyright, trademark and patent provisions. | |
 
  
@@ -53,14 +53,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.186"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.147"
   }],
   "version" : "0.0.0",
   "name" : "NgResultsStatusVS",
   "title" : "Results Status Codes - IPS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

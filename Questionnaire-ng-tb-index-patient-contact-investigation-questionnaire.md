@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire | *Version*:0.0.0 |
 | Active as of 2026-08-18 | *Computable Name*:NgTBIndexPatientContactInvestigationQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.16 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.15 | |
 
  
 Questionnaire representing the NTBLCP/TB 10 TB Index Patient Contact Investigation Form. 
@@ -29,7 +29,7 @@ Questionnaire representing the NTBLCP/TB 10 TB Index Patient Contact Investigati
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.16"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.15"
   }],
   "version" : "0.0.0",
   "name" : "NgTBIndexPatientContactInvestigationQuestionnaire",

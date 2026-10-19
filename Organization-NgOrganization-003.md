@@ -8,19 +8,18 @@
 
 Profile: [NG Organization](StructureDefinition-ng-organization.md)
 
-**NG Owner of Facility**: Public Health Institution Location
+Gwagwalada Model PHC (Primary Health Care Centre (Level 2)) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#CLM-2025-0001)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs`/CLM-2025-0001
+-------
 
-**active**: true
-
-**type**: Primary Health Care Centre (Level 2)
-
-**name**: Gwagwalada Model PHC
-
-**telecom**: [+234-812-000-4455](tel:+234-812-000-4455)
-
-**address**: Opposite Central Market Gwagwalada FC 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Primary Health Care Centre (Level 2) |
+| Contact Detail | * [+234-812-000-4455](tel:+234-812-000-4455)
+* Opposite Central Market Gwagwalada FC 
+ |
+| [NG Owner of Facility](StructureDefinition-ng-organization-owner.md) | Public Health Institution Location |
 
 
 

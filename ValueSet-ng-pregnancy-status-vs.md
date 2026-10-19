@@ -1,16 +1,16 @@
-# NG Clinical Status VS - Nigeria Core - FHIR Implementation Guide v0.0.0
+# NG Pregnancy Status VS - Nigeria Core - FHIR Implementation Guide v0.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **NG Clinical Status VS**
+* **NG Pregnancy Status VS**
 
-## ValueSet: NG Clinical Status VS 
+## ValueSet: NG Pregnancy Status VS 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-pregnancy-status-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgPregnancyStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.176 | |
+| Active as of 2026-10-17 | *Computable Name*:NgPregnancyStatusVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.136 | |
 
  
 The outcome of the Pregnancy. Pregnancy status codes value set. 
@@ -21,6 +21,7 @@ The outcome of the Pregnancy. Pregnancy status codes value set.
 * [NG Composite Observation](StructureDefinition-ng-observation.md)
 * [NG Pregnancy Status Observation](StructureDefinition-ng-observation-pregnancy-status.md)
 * [NG HIV Care and Treatment Transfer Form Questionnaire](Questionnaire-ng-hiv-transfer-form-questionnaire.md)
+* [NG Immunization Client Registration Questionnaire](Questionnaire-ng-imm-client-reg-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -52,14 +53,14 @@ The outcome of the Pregnancy. Pregnancy status codes value set.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-pregnancy-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.176"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.136"
   }],
   "version" : "0.0.0",
   "name" : "NgPregnancyStatusVS",
-  "title" : "NG Clinical Status VS",
+  "title" : "NG Pregnancy Status VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

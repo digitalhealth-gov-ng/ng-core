@@ -8,20 +8,15 @@
 
 Profile: [NG Practitioner](StructureDefinition-ng-practitioner.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs`/PRSN-9C4E-7B12-OB01
+Blessing Sister (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#PRSN-9C4E-7B12-OB01)
 
-**active**: true
+-------
 
-**name**: Blessing Sister 
-
-**birthDate**: 1981-01-01
-
-### Qualifications
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Period** |
-| * | Nurse | 2016-01-01 --> (ongoing) |
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Date of Birth: | 1981-01-01 |
+| Qualification: | Nurse* Valid Period: 2016-01-01 --> (ongoing)
+ | | |
 
 
 

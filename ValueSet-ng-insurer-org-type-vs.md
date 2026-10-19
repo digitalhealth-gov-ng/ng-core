@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-insurer-org-type-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgInsurerOrgTypeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.162 | |
+| Active as of 2026-10-17 | *Computable Name*:NgInsurerOrgTypeVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.122 | |
 
  
 Organization types for insurance payers/HMOs 
@@ -49,14 +49,14 @@ Organization types for insurance payers/HMOs
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-insurer-org-type-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.162"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.122"
   }],
   "version" : "0.0.0",
   "name" : "NgInsurerOrgTypeVS",
   "title" : "NG Insurer Organization Types",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

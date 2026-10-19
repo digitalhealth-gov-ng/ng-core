@@ -8,22 +8,18 @@
 
 Profile: [NG Practitioner](StructureDefinition-ng-practitioner.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs`/CHEW-12347
+Hauwa Garba (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#CHEW-12347)
 
-**active**: true
+-------
 
-**name**: Hauwa Garba 
-
-**telecom**: [+2348123456677](tel:+2348123456677), [hauwa.garba@example.org](mailto:hauwa.garba@example.org)
-
-**birthDate**: 1995-11-09
-
-### Qualifications
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Period** |
-| * | Community Health Extension Worker | 2020-03-01 --> (ongoing) |
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Date of Birth: | 1995-11-09 |
+| Contact Detail | * [+2348123456677](tel:+2348123456677)
+* [hauwa.garba@example.org](mailto:hauwa.garba@example.org)
+ | | |
+| Qualification: | Community Health Extension Worker* Valid Period: 2020-03-01 --> (ongoing)
+ | | |
 
 
 

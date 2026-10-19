@@ -8,7 +8,7 @@
 
 | |
 | :--- |
-| Draft as of 2026-08-18 |
+| Draft as of 2026-10-17 |
 
 [Raw json](ActorDefinition-NgCoreTerminologyService.json) | [Download](ActorDefinition-NgCoreTerminologyService.json)
 

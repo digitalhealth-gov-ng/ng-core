@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/NamingSystem/ng-naming-system-example | *Version*:0.0.0 |
 | Draft as of 2026-08-16 | *Computable Name*:NgExamplePersonIdentifier |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.31.7 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.31.8 | |
 
  
 Fictional identifier namespace used solely to demonstrate alternate NamingSystem unique identifiers. 

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivPharmacyDailyWorksheet | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgHivPharmacyDailyWorksheet |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.6 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgHivPharmacyDailyWorksheet |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.7 | |
 
  
 Logical model for the revised Nigeria HIV Pharmacy Daily Worksheet. One instance represents one pharmacist worksheet for one dispensing date and contains repeatable patient-level dispensing entries corresponding to printed fields W1 through W73. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgHivPharmacyDailyWo
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivPharmacyDailyWorksheet",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.6"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.7"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyDailyWorksheet",
   "title" : "NG HIV Pharmacy Daily Worksheet",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

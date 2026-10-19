@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-provider-org-type-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgProviderOrgTypeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.178 | |
+| Active as of 2026-10-17 | *Computable Name*:NgProviderOrgTypeVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.138 | |
 
  
 Organization types for healthcare providers 
@@ -49,14 +49,14 @@ Organization types for healthcare providers
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-provider-org-type-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.178"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.138"
   }],
   "version" : "0.0.0",
   "name" : "NgProviderOrgTypeVS",
   "title" : "NG Provider Organization Types",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

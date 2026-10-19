@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-lgas-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgLgasCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.88 | |
+| Active as of 2026-10-17 | *Computable Name*:NgLgasCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.74 | |
 
  
 This CodeSystem defines LGA codes and names mapped to their respective States in Nigeria. 
@@ -30,14 +30,14 @@ This CodeSystem defines LGA codes and names mapped to their respective States in
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-lgas-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.88"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.74"
   }],
   "version" : "0.0.0",
   "name" : "NgLgasCS",
   "title" : "NG LGAs in Nigeria CS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

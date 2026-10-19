@@ -72,8 +72,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"32.333"}
-    h3,h4,h5,h6{--heading-prefix:"32.333"}</style>
+    <style type="text/css">h2{--heading-prefix:"32.334"}
+    h3,h4,h5,h6{--heading-prefix:"32.334"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -141,10 +141,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -155,7 +156,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -173,10 +174,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -260,7 +261,7 @@
         
           Active
           
-            as of 2026-08-18
+            as of 2026-10-17
           
         
       </td>
@@ -278,7 +279,7 @@
 
   <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-xml" style="white-space: pre; text-wrap: nowrap;">
 &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem">CodeSystem</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;ng-facility-type-cs&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;ng-facility-type-cs&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">text</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
     &lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Generated Narrative: CodeSystem ng-facility-type-cs&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;ng-facility-type-cs&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcng-facility-type-cs&quot;&gt; &lt;/a&gt;&lt;p&gt;This case-sensitive code system &lt;code&gt;https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs&lt;/code&gt; defines the following codes:&lt;/p&gt;&lt;table class=&quot;codes&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Definition&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;outreach&lt;a name=&quot;ng-facility-type-cs-outreach&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Outreach Post&lt;/td&gt;&lt;td&gt;A temporary or mobile health service site established to deliver essential healthcare to underserved or remote populations.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;phc-center-l1&lt;a name=&quot;ng-facility-type-cs-phc-center-l1&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;PHC Center Level 1&lt;/td&gt;&lt;td&gt;A basic primary healthcare facility providing preventive and promotive services, often staffed by community health workers.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;phc-center-l2&lt;a name=&quot;ng-facility-type-cs-phc-center-l2&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;PHC Center Level 2&lt;/td&gt;&lt;td&gt;A primary healthcare facility with limited diagnostic and treatment services, typically staffed by nurses, CHEWs, or junior medical personnel.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;phc-center-l3&lt;a name=&quot;ng-facility-type-cs-phc-center-l3&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;PHC Center Level 3&lt;/td&gt;&lt;td&gt;An advanced primary healthcare facility offering comprehensive outpatient care, minor/light procedures, and referral support, often with a resident medical officer.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;hospital&lt;a name=&quot;ng-facility-type-cs-hospital&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Secondary Hospital&lt;/td&gt;&lt;td&gt;A referral facility providing specialized care, inpatient services, and emergency response, staffed by medical officers and specialists.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;tertiary&lt;a name=&quot;ng-facility-type-cs-tertiary&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Tertiary Facility&lt;/td&gt;&lt;td&gt;A highly specialized hospital offering advanced diagnostic, therapeutic, and surgical care, often affiliated with teaching or research institutions.&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;<a name="end-xhtml"></a>
@@ -287,14 +288,14 @@
        <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.identifier">identifier</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
-    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.16.840.1.113884.3.9944.1.16.16&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.16.840.1.113884.3.9944.1.16.15&quot;/&gt;
   &lt;/<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.identifier">identifier</a>&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.0.0&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NgFacilityTypeCS&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.title">title</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NG Facility Type CS&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;active&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.experimental">experimental</a> <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-08-18T16:47:52+01:00&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-10-17T23:04:28+01:00&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.publisher">publisher</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NDHI&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.contact">contact</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NDHI&quot;/&gt;
@@ -375,7 +376,7 @@
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLocalToSNOMEDCT | *Version*:0.0.0 |
 | Active as of 2026-07-24 | *Computable Name*:NgHivLocalToSNOMEDCT |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.3 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.4 | |
 
  
 Unidirectional mapping from local HIV-related concepts to valid SNOMED CT identifiers in the supplied source. 
@@ -26,7 +26,7 @@ Unidirectional mapping from local HIV-related concepts to valid SNOMED CT identi
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLocalToSNOMEDCT",
   "identifier" : {
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.3"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.4"
   },
   "version" : "0.0.0",
   "name" : "NgHivLocalToSNOMEDCT",

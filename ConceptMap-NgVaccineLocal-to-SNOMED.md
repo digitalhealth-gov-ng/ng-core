@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgVaccineLocal-to-SNOMED | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:Local_Snomed |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.5 | |
+| Active as of 2026-10-17 | *Computable Name*:Local_Snomed |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.7 | |
 
  
 Maps local dose-labelled DE codes to SNOMED CT vaccine concepts (antigen/product level). 
@@ -26,14 +26,14 @@ Maps local dose-labelled DE codes to SNOMED CT vaccine concepts (antigen/product
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgVaccineLocal-to-SNOMED",
   "identifier" : {
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.5"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.7"
   },
   "version" : "0.0.0",
   "name" : "Local_Snomed",
   "title" : "NG Local Vaccine Codes → SNOMED CT",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",
@@ -53,7 +53,7 @@ Maps local dose-labelled DE codes to SNOMED CT vaccine concepts (antigen/product
   "sourceUri" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-local-vs",
   "targetUri" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-snomed-vs",
   "group" : [{
-    "source" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local",
+    "source" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs",
     "target" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-to-snomed-cs",
     "element" : [{
       "code" : "IMMZ.Z.DE2",

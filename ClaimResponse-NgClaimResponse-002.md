@@ -14,11 +14,11 @@ Profile: [NG ClaimResponse](StructureDefinition-ng-claim-response.md)
 
 **use**: Claim
 
-**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **created**: 2025-11-04 12:50:00+0000
 
-**insurer**: [Organization Truth Health Maintenance Organization](Organization-Organization-Truth-HMO.md)
+**insurer**: [Truth Health Maintenance Organization (Insurance Company) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-eligibility-request-id-cs#HMO-TRUTH-2025)](Organization-Organization-Truth-HMO.md)
 
 **request**: [Claim: identifier = https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-identifier-cs#CLM-2025-0001; status = active; type = Pharmacy; use = claim; created = 2025-11-04 12:30:00+0000; priority = Normal](Claim-NgClaim-001.md)
 

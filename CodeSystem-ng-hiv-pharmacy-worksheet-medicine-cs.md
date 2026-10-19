@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-medicine-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetMedicineCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.64 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.50 | |
 
  
 Local codes for the fixed medicine columns W24–W71 on the revised November 2025 Pharmacy Daily Worksheet. The code is the printed worksheet column identifier, allowing exact reconstruction of the paper worksheet. 
@@ -30,7 +30,7 @@ Local codes for the fixed medicine columns W24–W71 on the revised November 202
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-medicine-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.64"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.50"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetMedicineCS",

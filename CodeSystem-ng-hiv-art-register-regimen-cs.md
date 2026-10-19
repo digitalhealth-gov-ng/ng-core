@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-regimen-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterRegimenCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.25 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.23 | |
 
  
 Adult and paediatric first-, second- and third-line ART regimen codes printed on the November 2025 National ART Register. 
@@ -30,7 +30,7 @@ Adult and paediatric first-, second- and third-line ART regimen codes printed on
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-regimen-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.25"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.23"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterRegimenCS",

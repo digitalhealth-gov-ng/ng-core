@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-device-identifier-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgDeviceIdentifierCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.11 | |
+| Active as of 2026-10-17 | *Computable Name*:NgDeviceIdentifierCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.10 | |
 
  
 Simplified CodeSystem of 50 placeholder identifiers for electromechanical medical devices (vital signs, analyzers, imaging/DICOM, bedside, handheld, IoT). 
@@ -30,14 +30,14 @@ Simplified CodeSystem of 50 placeholder identifiers for electromechanical medica
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-device-identifier-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.11"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.10"
   }],
   "version" : "0.0.0",
   "name" : "NgDeviceIdentifierCS",
   "title" : "NG Electromechanical Medical Device Identifier CS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

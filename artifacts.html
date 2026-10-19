@@ -139,10 +139,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -153,7 +154,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -171,10 +172,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -234,34 +235,37 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          <a href="#4">Knowledge Artifacts: Measure</a>
       </li>
       <li>
-         <a href="#5">Structures: Logical Models</a>
+         <a href="#5">Knowledge Artifacts: Libraries</a>
       </li>
       <li>
-         <a href="#6">Structures: Questionnaires</a>
+         <a href="#6">Structures: Logical Models</a>
       </li>
       <li>
-         <a href="#7">Structures: Resource Profiles</a>
+         <a href="#7">Structures: Questionnaires</a>
       </li>
       <li>
-         <a href="#8">Structures: Data Type Profiles</a>
+         <a href="#8">Structures: Resource Profiles</a>
       </li>
       <li>
-         <a href="#9">Structures: Extension Definitions</a>
+         <a href="#9">Structures: Data Type Profiles</a>
       </li>
       <li>
-         <a href="#10">Terminology: Value Sets</a>
+         <a href="#10">Structures: Extension Definitions</a>
       </li>
       <li>
-         <a href="#11">Terminology: Code Systems</a>
+         <a href="#11">Terminology: Value Sets</a>
       </li>
       <li>
-         <a href="#12">Terminology: Naming Systems</a>
+         <a href="#12">Terminology: Code Systems</a>
       </li>
       <li>
-         <a href="#13">Terminology: Concept Maps</a>
+         <a href="#13">Terminology: Naming Systems</a>
       </li>
       <li>
-         <a href="#14">Example: Example Instances</a>
+         <a href="#14">Terminology: Concept Maps</a>
+      </li>
+      <li>
+         <a href="#15">Example: Example Instances</a>
       </li>
    </ul>
 </div>
@@ -538,32 +542,6 @@ the DocumentReference on which the operation is invoked.</p>
       <tbody>
          <tr>
             <td style="column-width:30%">
-               <a href="Measure-NgMeasure-HIV-ART-Monthly.html"
-                  title="Measure/NgMeasure-HIV-ART-Monthly">NG HIV ART Monthly Summary Measure</a>
-            </td>
-            <td>
-<p>Defines the 24 indicators and reporting dimensions for the Nigeria National ART Monthly Summary Form revised November 2025.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Measure-NgMeasure-TB-Quarterly-DOTS-Microscopy.html"
-                  title="Measure/NgMeasure-TB-Quarterly-DOTS-Microscopy">NG TB Quarterly DOTS and Microscopy Centre Measure</a>
-            </td>
-            <td>
-<p>Defines the aggregate reporting variables in the NTBLCP/TB 18 Quarterly
-Report on Newly Established DOTS and Microscopy Centres.</p>
-
-<p>The Measure represents reporting population, newly established DOTS and
-AFB microscopy centres, cumulative centre counts at the beginning and end
-of the quarter, and population-to-centre coverage ratios.</p>
-
-<p>Detailed centre listings in Blocks 1 and 2 are reduced to aggregate counts
-and stratified by centre type for MeasureReport reporting.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="Measure-NgMeasure-NHMIS-001.html"
                   title="Measure/NgMeasure-NHMIS-001">NHMIS Monthly Outpatient Attendance Measure</a>
             </td>
@@ -576,6 +554,48 @@ reporting period.</p>
       </tbody>
    </table>
    <a name="5"> </a>
+   <h3>Knowledge Artifacts: Libraries </h3>
+    <p>These define logic, asset collections and other libraries as part of content in this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Library-NgHivArtReportLogic.html"
+                  title="Library/NgHivArtReportLogic">Nigeria NHMIS Monthly CQL Demonstration Library</a>
+            </td>
+            <td>
+<p>Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Library-NgImmReportLogic.html" title="Library/NgImmReportLogic">Nigeria NHMIS Monthly CQL Demonstration Library</a>
+            </td>
+            <td>
+<p>Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Library-NgNHMISMonthlyLogic.html"
+                  title="Library/NgNHMISMonthlyLogic">Nigeria NHMIS Monthly CQL Demonstration Library</a>
+            </td>
+            <td>
+<p>Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Library-NgTbReportLogic.html" title="Library/NgTbReportLogic">Nigeria NHMIS Monthly CQL Demonstration Library</a>
+            </td>
+            <td>
+<p>Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="6"> </a>
    <h3>Structures: Logical Models </h3>
     <p>These define data models that represent the domain covered by this implementation guide in more business-friendly terms than the underlying FHIR resources.</p>
 <table class="grid">
@@ -741,7 +761,7 @@ shipping, receipt, transport-condition and acknowledgement information.</p>
          </tr>
       </tbody>
    </table>
-   <a name="6"> </a>
+   <a name="7"> </a>
    <h3>Structures: Questionnaires </h3>
     <p>These define forms used by systems conforming to this implementation guide to capture or expose data to end users.</p>
 <table class="grid">
@@ -823,70 +843,68 @@ processing details, test results and laboratory workflow sign-off.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Questionnaire-ng-imm-administer-vaccine-form.html"
-                  title="Questionnaire/ng-imm-administer-vaccine-form">NG Immunization Administer Vaccine Form</a>
+               <a href="Questionnaire-ng-imm-client-update-questionnaire.html"
+                  title="Questionnaire/ng-imm-client-update-questionnaire">NG Immunization Client History Update Questionnaire</a>
             </td>
             <td>
-<p>Questionnaire for recording the administration of an immunization.</p>
+<p>NPHCDA IMMZ.C1 / IMMZ.C6 client history update covering primary-series status, HIV status, vaccine dose history, Vitamin A, LLIN, and reporting details.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Questionnaire-ng-imm-client-registration-form.html"
-                  title="Questionnaire/ng-imm-client-registration-form">NG Immunization Client Registration Form</a>
+               <a href="Questionnaire-ng-imm-client-reg-questionnaire.html"
+                  title="Questionnaire/ng-imm-client-reg-questionnaire">NG Immunization Client Registration Questionnaire</a>
             </td>
             <td>
-<p>Questionnaire for registering a client for immunization services.</p>
+<p>Computable client-registration and client-update Questionnaire based on NPHCDA
+IMMZ.C data elements, supporting multiple identifiers, demographics, birth data,
+residential address, repeatable caregivers and siblings, HIV status and pregnancy status.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Questionnaire-ng-imm-defaulter-tracking-form.html"
-                  title="Questionnaire/ng-imm-defaulter-tracking-form">NG Immunization Defaulter Tracking Form</a>
+               <a href="Questionnaire-ng-defaulter-tracker-questionnaire.html"
+                  title="Questionnaire/ng-defaulter-tracker-questionnaire">NG Immunization Defaulter Tracking Questionnaire</a>
             </td>
             <td>
-<p>Questionnaire for identifying and following up clients who have missed
-scheduled immunization doses.</p>
+<p>NPHCDA IMMZ.F defaulter tracking form for client demographics, caregiver contact, and missed vaccination appointments.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Questionnaire-ng-imm-facility-registration-form.html"
-                  title="Questionnaire/ng-imm-facility-registration-form">NG Immunization Facility Registration Form</a>
+               <a href="Questionnaire-ng-imm-facility-reg-questionnaire.html"
+                  title="Questionnaire/ng-imm-facility-reg-questionnaire">NG Immunization Facility Registration Questionnaire</a>
             </td>
             <td>
-<p>Questionnaire for registering a health facility that provides
-immunization services.</p>
+<p>Computable immunization facility registration Questionnaire based on the NPHCDA
+IMMZ.A core data elements (IMMZ.A.DE1-DE26), including an additional unnumbered
+street/settlement component. It captures facility identification, organisational
+attributes, contacts, administrative geography and coordinates.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Questionnaire-ng-imm-generate-report-form.html"
-                  title="Questionnaire/ng-imm-generate-report-form">NG Immunization Generate Report Form</a>
+               <a href="Questionnaire-ng-imm-manage-aefi-questionnaire.html"
+                  title="Questionnaire/ng-imm-manage-aefi-questionnaire">NG Immunization Manage AEFI Questionnaire</a>
             </td>
             <td>
-<p>Questionnaire for selecting parameters used to generate an immunization
-program report.</p>
+<p>Computable Nigeria Core IMMZ.J adverse-events-following-immunization (AEFI)
+questionnaire, including reaction onset, findings, severity, outcome, dose
+series, source-defined target-disease options, next-dose date, and immunization
+certificate metadata. Based on J-ManageAEFI.xlsx.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Questionnaire-ng-imm-manage-aefi-form.html"
-                  title="Questionnaire/ng-imm-manage-aefi-form">NG Immunization Manage AEFI Form</a>
+               <a href="Questionnaire-ng-imm-vaccine-admin-questionnaire.html"
+                  title="Questionnaire/ng-imm-vaccine-admin-questionnaire">NG Immunization Vaccine Administration Questionnaire</a>
             </td>
             <td>
-<p>Questionnaire for recording and managing an adverse event following
-immunization.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Questionnaire-ng-imm-updating-client-record-form.html"
-                  title="Questionnaire/ng-imm-updating-client-record-form">NG Immunization Updating Client Record Form</a>
-            </td>
-            <td>
-<p>Questionnaire for updating demographic, contact and relevant clinical
-information in an immunization client record.</p>
+<p>Computable IMMZ.D vaccine-administration questionnaire capturing facility and
+session context, vaccine selection, contraindication screening, administration
+timestamp, service location, batch number, expiry, site, route, dose quantity,
+and administering health worker identifier, based on the national core data
+collection workbook.</p>
 </td>
          </tr>
          <tr>
@@ -1018,7 +1036,7 @@ basic clinical assessment during an ANC visit.</p>
          </tr>
       </tbody>
    </table>
-   <a name="7"> </a>
+   <a name="8"> </a>
    <h3>Structures: Resource Profiles </h3>
     <p>These define constraints on FHIR resources for systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -1298,12 +1316,14 @@ data collection instruments.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-ng-immunization-questionnaire.html"
-                  title="StructureDefinition/ng-immunization-questionnaire">NG Immunization Questionnaire</a>
+               <a href="StructureDefinition-ng-imm-questionnaire.html"
+                  title="StructureDefinition/ng-imm-questionnaire">NG Immunization Questionnaire</a>
             </td>
             <td>
-<p>Base Questionnaire profile for immunization program forms in the
-Nigeria Core FHIR Implementation Guide.</p>
+<p>A Nigeria Core profile of the FHIR Questionnaire resource used to represent
+structured immunization programme forms, including vaccination facility
+registration, client registration, vaccine administration, defaulter tracking,
+AEFI investigation, and routine reporting instruments.</p>
 </td>
          </tr>
          <tr>
@@ -1598,7 +1618,7 @@ data collection instruments.</p>
          </tr>
       </tbody>
    </table>
-   <a name="8"> </a>
+   <a name="9"> </a>
    <h3>Structures: Data Type Profiles </h3>
     <p>These define constraints on FHIR data types for systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -1625,7 +1645,7 @@ It relies on the Translation extension.</p>
          </tr>
       </tbody>
    </table>
-   <a name="9"> </a>
+   <a name="10"> </a>
    <h3>Structures: Extension Definitions </h3>
     <p>These define constraints on FHIR data types for systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -1678,7 +1698,7 @@ It relies on the Translation extension.</p>
          </tr>
       </tbody>
    </table>
-   <a name="10"> </a>
+   <a name="11"> </a>
    <h3>Terminology: Value Sets </h3>
     <p>These define sets of codes used by systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -1751,29 +1771,11 @@ It relies on the Translation extension.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="ValueSet-ng-facility-identifier-vs.html"
-                  title="ValueSet/ng-facility-identifier-vs">NG Clinical Status VS</a>
+               <a href="ValueSet-ng-imm-clinical-status-vs.html"
+                  title="ValueSet/ng-imm-clinical-status-vs">NG Clinical Status VS</a>
             </td>
             <td>
 <p>The outcome of the reaction</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-ng-immunization-clinical-status-vs.html"
-                  title="ValueSet/ng-immunization-clinical-status-vs">NG Clinical Status VS</a>
-            </td>
-            <td>
-<p>The outcome of the reaction</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-ng-pregnancy-status-vs.html"
-                  title="ValueSet/ng-pregnancy-status-vs">NG Clinical Status VS</a>
-            </td>
-            <td>
-<p>The outcome of the Pregnancy. Pregnancy status codes value set.</p>
 </td>
          </tr>
          <tr>
@@ -1792,6 +1794,15 @@ It relies on the Translation extension.</p>
             </td>
             <td>
 <p>ValueSet selecting the 50 hypothetical electromechanical medical device identifiers (leaf concepts only) from NgDeviceIdentifierCS. Excludes category/group nodes.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-ng-facility-identifier-vs.html"
+                  title="ValueSet/ng-facility-identifier-vs">NG Facility Identifier VS</a>
+            </td>
+            <td>
+<p>Placeholder for list of identifiers that will be used for testing only</p>
 </td>
          </tr>
          <tr>
@@ -2675,6 +2686,15 @@ It relies on the Translation extension.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="ValueSet-ng-pregnancy-status-vs.html"
+                  title="ValueSet/ng-pregnancy-status-vs">NG Pregnancy Status VS</a>
+            </td>
+            <td>
+<p>The outcome of the Pregnancy. Pregnancy status codes value set.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="ValueSet-ng-provenance-activity-vs.html"
                   title="ValueSet/ng-provenance-activity-vs">NG Provenance Activity Codes</a>
             </td>
@@ -3239,7 +3259,7 @@ LOINC {STATUS in {ACTIVE}, CLASS in LP29684-5 ("RAD")}</p>
          </tr>
       </tbody>
    </table>
-   <a name="11"> </a>
+   <a name="12"> </a>
    <h3>Terminology: Code Systems </h3>
     <p>These define new code systems used by systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -3862,6 +3882,15 @@ category, ingredient combination and preprinted strength.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="CodeSystem-ng-imm-route-admin-cs.html"
+                  title="CodeSystem/ng-imm-route-admin-cs">NG IMMZ.D.DE12 Route of delivery of the vaccine into the body</a>
+            </td>
+            <td>
+<p>Locally defined route of administration.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="CodeSystem-ng-vaccine-icd-cs.html"
                   title="CodeSystem/ng-vaccine-icd-cs">NG IMMZ.D.DE4 ICD11 Vaccine Library</a>
             </td>
@@ -3880,8 +3909,8 @@ category, ingredient combination and preprinted strength.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="CodeSystem-ng-vaccine-local.html"
-                  title="CodeSystem/ng-vaccine-local">NG IMMZ.D.DE4 Vaccine Local Codes (Dose-labelled)</a>
+               <a href="CodeSystem-ng-vaccine-local-cs.html"
+                  title="CodeSystem/ng-vaccine-local-cs">NG IMMZ.D.DE4 Vaccine Local Codes (Dose-labelled)</a>
             </td>
             <td>
 <p>Locally defined vaccine codes used for data capture and UI labels. Doses are local; external systems map at antigen/product level.</p>
@@ -3989,17 +4018,6 @@ category, ingredient combination and preprinted strength.</p>
             </td>
             <td>
 <p>This CodeSystem defines ward codes and names mapped to their respective States in Nigeria.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="CodeSystem-ng-tb-quarterly-centre-report-cs.html"
-                  title="CodeSystem/ng-tb-quarterly-centre-report-cs">NG TB Quarterly DOTS and Microscopy Centre Reporting Codes</a>
-            </td>
-            <td>
-<p>Codes used to represent the reporting variables and centre-type
-stratification in the NTBLCP/TB 18 Quarterly Report on Newly Established
-DOTS and Microscopy Centres.</p>
 </td>
          </tr>
          <tr>
@@ -4148,7 +4166,7 @@ have an appropriate code in an established terminology.</p>
          </tr>
       </tbody>
    </table>
-   <a name="12"> </a>
+   <a name="13"> </a>
    <h3>Terminology: Naming Systems </h3>
     <p>These define identifier and/or code system identities used by systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -4264,7 +4282,7 @@ have an appropriate code in an established terminology.</p>
          </tr>
       </tbody>
    </table>
-   <a name="13"> </a>
+   <a name="14"> </a>
    <h3>Terminology: Concept Maps </h3>
     <p>These define transformations to convert between codes by systems conforming with this implementation guide.</p>
 <table class="grid">
@@ -4335,7 +4353,7 @@ have an appropriate code in an established terminology.</p>
          </tr>
       </tbody>
    </table>
-   <a name="14"> </a>
+   <a name="15"> </a>
    <h3>Example: Example Instances </h3>
     <p>These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like.</p>
 <table class="grid">
@@ -4883,15 +4901,6 @@ with a confirmed allergy to neomycin.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.html"
-                  title="MeasureReport/NgMeasureReport-HIV-ART-Monthly-001">NG HIV ART Monthly Summary MeasureReport - July 2026 Example</a>
-            </td>
-            <td>
-<p>Synthetic facility-level example in which every stratifier declared by the Nigeria HIV ART Monthly Summary Measure is represented in the corresponding MeasureReport group.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="QuestionnaireResponse-NgHivCareArtQuestionnaireResponseInitialArt.html"
                   title="QuestionnaireResponse/NgHivCareArtQuestionnaireResponseInitialArt">NG HIV Care and ART QuestionnaireResponse - Initial ART</a>
             </td>
@@ -4964,6 +4973,92 @@ with a confirmed allergy to neomycin.</p>
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="QuestionnaireResponse-ng-imm-client-update-questionnaire-response.html"
+                  title="QuestionnaireResponse/ng-imm-client-update-questionnaire-response">NG Immunization Client History Update QuestionnaireResponse Example</a>
+            </td>
+            <td>
+<p>Fictional historical client vaccination record update, with national HIV/status terminology, entered dose dates and reporting officer details.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="QuestionnaireResponse-NgImmClientRegQuestionnaireResponse.html"
+                  title="QuestionnaireResponse/NgImmClientRegQuestionnaireResponse">NG Immunization Client Registration QuestionnaireResponse Example</a>
+            </td>
+            <td>
+<p>Fictional completed IMMZ.C client registration demonstrating two identifiers, family contacts, siblings, administrative geography and Nigeria Core terminology.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="QuestionnaireResponse-ng-defaulter-tracker-questionnaire-response.html"
+                  title="QuestionnaireResponse/ng-defaulter-tracker-questionnaire-response">NG Immunization Defaulter Tracking QuestionnaireResponse Example</a>
+            </td>
+            <td>
+<p>Fictional IMMZ.F defaulter tracking response for a child who missed a scheduled immunization appointment, with multiple missed doses, caregiver contact and documented reason.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="QuestionnaireResponse-NgImmFacilityRegQuestionnaireResponse.html"
+                  title="QuestionnaireResponse/NgImmFacilityRegQuestionnaireResponse">NG Immunization Facility Registration QuestionnaireResponse Example</a>
+            </td>
+            <td>
+<p>Fictional completed facility registration response using Nigeria Core terminology and the IMMZ.A questionnaire.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="QuestionnaireResponse-ng-imm-manage-aefi-questionnaire-response.html"
+                  title="QuestionnaireResponse/ng-imm-manage-aefi-questionnaire-response">NG Immunization Manage AEFI QuestionnaireResponse Example</a>
+            </td>
+            <td>
+<p>Fictional mild post-vaccination reaction with recovery, associated pentavalent dose-series context, disease targets, follow-up date and demonstrative certificate metadata.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="QuestionnaireResponse-ng-imm-vaccine-admin-questionnaire-response.html"
+                  title="QuestionnaireResponse/ng-imm-vaccine-admin-questionnaire-response">NG Immunization Vaccine Administration QuestionnaireResponse Example</a>
+            </td>
+            <td>
+<p>Fictional IMMZ.D form recording a Pentavalent 1 dose at a fixed public PHC session, with batch, administration site, route, dose and administering worker.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-NgPatient-Hiv-001.html" title="Patient/NgPatient-Hiv-001">NG Patient Example - HIV Care (Adult)</a>
+            </td>
+            <td>
+<p>Fictional adult attending HIV care; the HIV diagnosis should be represented separately with a clinical resource such as Condition.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-NgPatient-Hiv-002.html" title="Patient/NgPatient-Hiv-002">NG Patient Example - HIV Care (Pseudonymized)</a>
+            </td>
+            <td>
+<p>Fictional pseudonymized HIV programme client for authorised, privacy-aware exchange; clinical HIV information belongs in separate resources.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-NgPatient-Imm-002.html" title="Patient/NgPatient-Imm-002">NG Patient Example - Immunization (Adolescent)</a>
+            </td>
+            <td>
+<p>Fictional adolescent registered for an HPV immunization visit.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-NgPatient-Imm-001.html" title="Patient/NgPatient-Imm-001">NG Patient Example - Immunization (Infant)</a>
+            </td>
+            <td>
+<p>Fictional infant enrolled for routine childhood immunization; caregiver contact supplied.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="QuestionnaireResponse-NgTBComsFacilityRefQxResponseExample.html"
                   title="QuestionnaireResponse/NgTBComsFacilityRefQxResponseExample">NG TB Community and Facility Referral QuestionnaireResponse Example</a>
             </td>
@@ -5005,17 +5100,6 @@ with a confirmed allergy to neomycin.</p>
             </td>
             <td>
 <p>Fictional TPT-card response for a household contact receiving isoniazid preventive therapy with repeated drug collections.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="MeasureReport-NgMeasureReport-TB-Quarterly-DOTS-Microscopy-001.html"
-                  title="MeasureReport/NgMeasureReport-TB-Quarterly-DOTS-Microscopy-001">NG TB Quarterly DOTS and Microscopy Centre MeasureReport Example</a>
-            </td>
-            <td>
-<p>Synthetic Quarter 2, 2026 example of the NTBLCP/TB 18 quarterly report.
-The example demonstrates aggregate counts, centre-type stratification,
-cumulative centre totals and population-to-centre ratios.</p>
 </td>
          </tr>
          <tr>
@@ -5320,7 +5404,7 @@ encounter in Ondo State.</p>
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-claim-response | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgClaimResponse |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.13 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgClaimResponse |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.20 | |
 
  
 A profile representing responses from insurers regarding submitted claims. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-claim-response.cs
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-claim-response",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.13"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.20"
   }],
   "version" : "0.0.0",
   "name" : "NgClaimResponse",
   "title" : "NG ClaimResponse",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -18,7 +18,7 @@ Profile: [NG Composite Observation](StructureDefinition-ng-observation.md)
 
 **effective**: 2026-08-02 10:00:00+0100
 
-**performer**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)
+**performer**: [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md)
 
 > **component****code**: Age in years**value**: 28 year (Details: UCUM codea = 'a')
 

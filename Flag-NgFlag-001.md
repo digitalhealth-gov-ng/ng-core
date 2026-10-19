@@ -14,13 +14,13 @@ Profile: [NG Alert Flag](StructureDefinition-ng-flag.md)
 
 **code**: Pentavalent vaccine dose 3 is overdue
 
-**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **period**: 2026-08-03 08:30:00+0100 --> (ongoing)
 
 **encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); period = 2025-11-04 12:15:00+0000 --> 2025-11-04 12:25:00+0000](Encounter-NgEncounter-002.md)
 
-**author**: [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
+**author**: [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md)
 
 
 

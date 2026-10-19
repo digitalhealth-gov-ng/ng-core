@@ -34,13 +34,9 @@ A simple NHMIS aggregate measure defining the total number of outpatient attenda
 * Knowledge Artifact Metadata: Measure Metadata
 * Knowledge Artifact Metadata: Version Number
   * ?: 0.0.0
-* Knowledge Artifact Metadata: Measure Scoring
-  * ?: Cohort
 * Knowledge Artifact Metadata: Measure Population Criteria
 * Knowledge Artifact Metadata: Summary
   * ?: Total number of patients who received outpatient services during the reporting period.
-* Knowledge Artifact Metadata: Initial Population
-  * ?: **Description**:All completed outpatient encounters occurring at the reporting facility during the monthly reporting period.
 * Knowledge Artifact Metadata: Generated using version 0.4.6 of the sample-content-ig Liquid templates
 
 
@@ -85,29 +81,8 @@ A simple NHMIS aggregate measure defining the total number of outpatient attenda
     "start" : "2026-01-01",
     "end" : "2026-12-31"
   },
-  "scoring" : {
-    "coding" : [{
-      "system" : "http://terminology.hl7.org/CodeSystem/measure-scoring",
-      "code" : "cohort",
-      "display" : "Cohort"
-    }]
-  },
   "group" : [{
-    "description" : "Total number of patients who received outpatient services during the\nreporting period.",
-    "population" : [{
-      "code" : {
-        "coding" : [{
-          "system" : "http://terminology.hl7.org/CodeSystem/measure-population",
-          "code" : "initial-population",
-          "display" : "Initial Population"
-        }]
-      },
-      "description" : "All completed outpatient encounters occurring at the reporting facility\nduring the monthly reporting period.",
-      "criteria" : {
-        "language" : "text/fhirpath",
-        "expression" : "true"
-      }
-    }]
+    "description" : "Total number of patients who received outpatient services during the\nreporting period."
   }]
 }
 

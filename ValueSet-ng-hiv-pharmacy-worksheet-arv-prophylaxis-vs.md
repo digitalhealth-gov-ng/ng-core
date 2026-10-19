@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-arv-prophylaxis-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetArvProphylaxisVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.111 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.87 | |
 
  
 ARV prophylaxis regimens permitted in W17. 
@@ -49,7 +49,7 @@ ARV prophylaxis regimens permitted in W17.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-arv-prophylaxis-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.111"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.87"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetArvProphylaxisVS",

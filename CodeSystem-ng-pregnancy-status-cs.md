@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pregnancy-status-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgPregnancyStatusCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.97 | |
+| Active as of 2026-10-17 | *Computable Name*:NgPregnancyStatusCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.83 | |
 
  
 This CodeSystem defines list of options for Pregnancy status of a Client 
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NG Clinical Status VS](ValueSet-ng-pregnancy-status-vs.md)
+* [NG Pregnancy Status VS](ValueSet-ng-pregnancy-status-vs.md)
 
 
 
@@ -30,14 +30,14 @@ This CodeSystem defines list of options for Pregnancy status of a Client
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pregnancy-status-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.97"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.83"
   }],
   "version" : "0.0.0",
   "name" : "NgPregnancyStatusCS",
   "title" : "NG Client Pregnancy Status CS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

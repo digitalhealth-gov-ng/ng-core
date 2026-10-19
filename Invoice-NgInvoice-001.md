@@ -12,7 +12,7 @@ Profile: [NG Invoice](StructureDefinition-ng-invoice.md)
 
 **type**: Pharmacy dispensing invoice
 
-**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **date**: 2026-08-03 08:30:00+0100
 
@@ -21,9 +21,9 @@ Profile: [NG Invoice](StructureDefinition-ng-invoice.md)
 | | | |
 | :--- | :--- | :--- |
 | - | **Role** | **Actor** |
-| * | Dispensing pharmacist | [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md) |
+| * | Dispensing pharmacist | [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md) |
 
-**issuer**: [Organization Kano Central Hospital Pharmacy](Organization-NgOrganization-002.md)
+**issuer**: [Kano Central Hospital Pharmacy (Hospital Department) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-12347)](Organization-NgOrganization-002.md)
 
 > **lineItem****sequence**: 1**chargeItem**: Amoxicillin 500 mg capsules, 21 capsules
 > **priceComponent****type**: base price

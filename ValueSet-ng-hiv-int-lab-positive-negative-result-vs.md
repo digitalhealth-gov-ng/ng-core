@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-positive-negative-result-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivIntLabPositiveNegativeResultVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.86 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.68 | |
 
  
 Positive and negative qualitative laboratory results used by the integrated laboratory form. 
@@ -50,7 +50,7 @@ Positive and negative qualitative laboratory results used by the integrated labo
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-positive-negative-result-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.86"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.68"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabPositiveNegativeResultVS",

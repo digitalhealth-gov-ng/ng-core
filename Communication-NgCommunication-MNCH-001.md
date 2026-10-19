@@ -10,16 +10,16 @@ Profile: [NG Communication](StructureDefinition-ng-communication.md)
 
 **status**: Completed
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **sent**: 2025-11-12 09:05:00+0100
 
 **recipient**: 
 
-* [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
-* [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
+* [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
+* [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md)
 
-**sender**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)
+**sender**: [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md)
 
 ### Payloads
 

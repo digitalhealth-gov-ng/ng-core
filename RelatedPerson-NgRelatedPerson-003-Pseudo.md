@@ -8,15 +8,15 @@
 
 Profile: [NG RelatedPerson](StructureDefinition-ng-related-person.md)
 
-**patient**: [Female-01 Client Female, DoB: 1995-02-01 ( Pseudonymized Identifier: NgPseudoNumber#PSN-8A7F-2C19-KE95)](Patient-NgPatient-001-Pseudo.md)
+Alias-01 Relative - brother
 
-**relationship**: brother
+-------
 
-**name**: Alias-01 Relative 
-
-**gender**: Male
-
-**birthDate**: 1990-01-01
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Gender: | Male | Date of Birth: | 1990-01-01 |
+| Patient: | [Female-01 Client Female, DoB: 1995-02-01 ( Pseudonymized Identifier: NgPseudoNumber#PSN-8A7F-2C19-KE95)](Patient-NgPatient-001-Pseudo.md) | | |
+| Relationship: | brother | | |
 
 
 

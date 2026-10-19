@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-eac-register-virologic-failure-cause-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-29 | *Computable Name*:NgHivEacRegisterVirologicFailureCauseCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.46 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.36 | |
 
  
 Codes printed in the Enhanced Adherence Counselling Monitoring Register for recording the suspected cause or causes of virologic failure after EAC. 
@@ -30,7 +30,7 @@ Codes printed in the Enhanced Adherence Counselling Monitoring Register for reco
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-eac-register-virologic-failure-cause-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.46"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.36"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacRegisterVirologicFailureCauseCS",

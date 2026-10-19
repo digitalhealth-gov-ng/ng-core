@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-education-level-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgPatientEducationLevelCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.94 | |
+| Active as of 2026-10-17 | *Computable Name*:NgPatientEducationLevelCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.80 | |
 
  
 Codes used for indicating the patient's highest qualification. 
@@ -30,14 +30,14 @@ Codes used for indicating the patient's highest qualification.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-education-level-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.94"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.80"
   }],
   "version" : "0.0.0",
   "name" : "NgPatientEducationLevelCS",
   "title" : "NG Patient Education Level Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

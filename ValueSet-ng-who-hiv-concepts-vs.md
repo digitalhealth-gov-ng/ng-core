@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-who-hiv-concepts-vs | *Version*:0.0.0 |
 | Active as of 2026-08-15 | *Computable Name*:NgWhoHivConceptsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.210 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.171 | |
 
  
 Distinct locally represented WHO SMART HIV concepts used in Nigeria HIV terminology mappings. Membership is drawn from the Nigeria Local WHO HIV Concepts CodeSystem. 
@@ -49,7 +49,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-who-hiv-concepts-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.210"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.171"
   }],
   "version" : "0.0.0",
   "name" : "NgWhoHivConceptsVS",

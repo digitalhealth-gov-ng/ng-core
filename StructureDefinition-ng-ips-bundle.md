@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle | *Version*:0.0.0 |
 | Draft as of 2024-06-19 | *Computable Name*:NgIPSBundle |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.38 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.45 | |
 
  
 This profile represents the constraints applied to the Bundle resource by the International Patient Summary (IPS) FHIR Implementation Guide. 
@@ -43,7 +43,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-ips-bundle.csv), 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.38"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.45"
   }],
   "version" : "0.0.0",
   "name" : "NgIPSBundle",

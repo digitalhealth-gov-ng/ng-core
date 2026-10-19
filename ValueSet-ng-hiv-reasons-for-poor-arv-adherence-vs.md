@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-reasons-for-poor-arv-adherence-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivReasonsForPoorARVAdherenceVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.132 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivReasonsForPoorARVAdherenceVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.95 | |
 
  
 Codes used for representing the reasons for poor ARV adherence. 
@@ -49,14 +49,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-reasons-for-poor-arv-adherence-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.132"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.95"
   }],
   "version" : "0.0.0",
   "name" : "NgHivReasonsForPoorARVAdherenceVS",
   "title" : "Reasons For Poor ARV Adherence",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

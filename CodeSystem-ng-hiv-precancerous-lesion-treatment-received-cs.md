@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-precancerous-lesion-treatment-received-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivPrecancerousLesionTreatmentReceivedCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.67 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivPrecancerousLesionTreatmentReceivedCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.53 | |
 
  
 A list of codes describing the precancerous lesion treatment received 
@@ -30,14 +30,14 @@ A list of codes describing the precancerous lesion treatment received
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-precancerous-lesion-treatment-received-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.67"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.53"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPrecancerousLesionTreatmentReceivedCS",
   "title" : "NG HIV Precancerous Lesion Treatment Received",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -14,11 +14,11 @@ Profile: [NG CarePlan](StructureDefinition-ng-care-plan.md)
 
 **category**: MNCH
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **period**: 2025-11-11 --> 2025-12-31
 
-**goal**: [Goal: lifecycleStatus = active; achievementStatus = Improving; category = ; priority = High Priority; description = ; start[x] = 2025-11-11](Goal-NgGoal-001.md)
+**goal**: [Goal: lifecycleStatus = active; achievementStatus = Improving; category = Chronic disease management; priority = High Priority; description = Control systolic blood pressure; start[x] = 2025-11-11](Goal-NgGoal-001.md)
 
 
 

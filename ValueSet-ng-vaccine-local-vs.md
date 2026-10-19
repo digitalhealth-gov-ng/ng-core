@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-local-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgVaccineLocalVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.206 | |
+| Active as of 2026-10-17 | *Computable Name*:NgVaccineLocalVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.167 | |
 
  
 All local vaccine codes (DE1–DE29). 
@@ -18,9 +18,8 @@ All local vaccine codes (DE1–DE29).
  **References** 
 
 * [NG Immunization](StructureDefinition-ng-immunization.md)
-* [NG Immunization Administer Vaccine Form](Questionnaire-ng-imm-administer-vaccine-form.md)
-* [NG Immunization Defaulter Tracking Form](Questionnaire-ng-imm-defaulter-tracking-form.md)
-* [NG Immunization Manage AEFI Form](Questionnaire-ng-imm-manage-aefi-form.md)
+* [NG Immunization Defaulter Tracking Questionnaire](Questionnaire-ng-defaulter-tracker-questionnaire.md)
+* [NG Immunization Vaccine Administration Questionnaire](Questionnaire-ng-imm-vaccine-admin-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -52,14 +51,14 @@ All local vaccine codes (DE1–DE29).
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-local-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.206"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.167"
   }],
   "version" : "0.0.0",
   "name" : "NgVaccineLocalVS",
   "title" : "NG Vaccine Local ValueSet",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",
@@ -78,7 +77,7 @@ All local vaccine codes (DE1–DE29).
   }],
   "compose" : {
     "include" : [{
-      "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local"
+      "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs"
     }]
   }
 }

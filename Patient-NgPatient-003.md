@@ -10,7 +10,7 @@ Last updated: 2025-11-04 11:45:00+0000
 
 Profile: [NG Patient](StructureDefinition-ng-patient.md)
 
-Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)
+Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)
 
 -------
 
@@ -19,7 +19,7 @@ Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)
 | Active: | true |
 | Other Id: | mobile/08123456789 |
 | Contact Detail | Plot 7, Mabushi Abuja FC |
-| : | * Aisha Bala 
+| MOTHER: | * Aisha Bala 
 * Abuja FC 
 * [+2348122223344](tel:+2348122223344)
  |

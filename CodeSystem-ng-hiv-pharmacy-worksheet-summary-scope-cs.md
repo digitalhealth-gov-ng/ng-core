@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-summary-scope-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetSummaryScopeCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.65 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.51 | |
 
  
 The three summary rows printed at the bottom of the worksheet. 
@@ -30,7 +30,7 @@ The three summary rows printed at the bottom of the worksheet.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-summary-scope-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.65"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.51"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetSummaryScopeCS",

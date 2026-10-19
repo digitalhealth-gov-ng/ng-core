@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-monthly-summary-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivArtMonthlySummaryCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.20 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.18 | |
 
  
 Indicator, stratifier-dimension and local disaggregation codes for the Nigeria ART Monthly Summary Form revised November 2025. 
@@ -42,7 +42,7 @@ Indicator, stratifier-dimension and local disaggregation codes for the Nigeria A
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-monthly-summary-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.20"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.18"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtMonthlySummaryCS",

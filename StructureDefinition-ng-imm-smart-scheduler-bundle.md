@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-smart-scheduler-bundle | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgImmSmartSchedulerBundle |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.32 | |
+| Active as of 2026-10-17 | *Computable Name*:NgImmSmartSchedulerBundle |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.40 | |
 
  
 A minimal transaction bundle to schedule an immunization visit with optional recommendations. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-imm-smart-schedul
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-smart-scheduler-bundle",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.32"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.40"
   }],
   "version" : "0.0.0",
   "name" : "NgImmSmartSchedulerBundle",
   "title" : "Bundle NG Immunization SMART Scheduler",
   "status" : "active",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

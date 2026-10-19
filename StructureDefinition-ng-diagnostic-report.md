@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-diagnostic-report | *Version*:0.0.0 |
 | Active as of 2024-06-19 | *Computable Name*:NgDiagnosticReport |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.24 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.31 | |
 
  
 This profile constrains the DiagnosticReport resource to represent diagnostic test and procedure reports in a patient summary. 
@@ -45,7 +45,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-diagnostic-report
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-diagnostic-report",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.24"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.31"
   }],
   "version" : "0.0.0",
   "name" : "NgDiagnosticReport",

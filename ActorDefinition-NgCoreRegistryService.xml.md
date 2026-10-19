@@ -8,7 +8,7 @@
 
 | |
 | :--- |
-| Draft as of 2026-08-18 |
+| Draft as of 2026-10-17 |
 
 [Raw xml](ActorDefinition-NgCoreRegistryService.xml) | [Download](ActorDefinition-NgCoreRegistryService.xml)
 

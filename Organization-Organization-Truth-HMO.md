@@ -8,19 +8,19 @@
 
 Profile: [NG Insurer Organization](StructureDefinition-ng-insurer-organization.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-eligibility-request-id-cs`/HMO-TRUTH-2025
+Truth Health Maintenance Organization (Insurance Company) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-eligibility-request-id-cs#HMO-TRUTH-2025)
 
-**active**: true
+-------
 
-**type**: Insurance Company
-
-**name**: Truth Health Maintenance Organization
-
-**alias**: Truth HMO
-
-**telecom**: ph: 0700-TRUTH-HMO, [https://truth-hmo.ng](https://truth-hmo.ng)
-
-**address**: HMO Plaza Port Harcourt RI 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Insurance Company |
+| Alias: | Truth HMO |
+| Contact Detail | * ph: 0700-TRUTH-HMO
+* [https://truth-hmo.ng](https://truth-hmo.ng)
+* HMO Plaza Port Harcourt RI 
+ |
 
 
 

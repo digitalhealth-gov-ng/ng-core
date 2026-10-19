@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-cryptococcal-status-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterCryptococcalStatusCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.22 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.20 | |
 
  
 Cryptococcal screening and treatment-state codes printed in column A25 of the National ART Register. 
@@ -30,7 +30,7 @@ Cryptococcal screening and treatment-state codes printed in column A25 of the Na
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-cryptococcal-status-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.22"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.20"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterCryptococcalStatusCS",

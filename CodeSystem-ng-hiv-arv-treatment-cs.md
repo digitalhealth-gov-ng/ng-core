@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-arv-treatment-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivARVTreatmentCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.32 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivARVTreatmentCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.28 | |
 
  
 A list of codes describing the ARV Drugs. 
@@ -30,14 +30,14 @@ A list of codes describing the ARV Drugs.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-arv-treatment-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.32"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.28"
   }],
   "version" : "0.0.0",
   "name" : "NgHivARVTreatmentCS",
   "title" : "HIV ARV Drugs CodeSystem",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

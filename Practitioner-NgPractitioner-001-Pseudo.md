@@ -8,20 +8,15 @@
 
 Profile: [NG Practitioner](StructureDefinition-ng-practitioner.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs`/PRSN-9C4E-7B12-OB01
+Alias-01 Clinician (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#PRSN-9C4E-7B12-OB01)
 
-**active**: true
+-------
 
-**name**: Alias-01 Clinician 
-
-**birthDate**: 1982-01-01
-
-### Qualifications
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Period** |
-| * | Obstetrics & Gynaecology | 2016-01-01 --> (ongoing) |
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Date of Birth: | 1982-01-01 |
+| Qualification: | Obstetrics & Gynaecology* Valid Period: 2016-01-01 --> (ongoing)
+ | | |
 
 
 

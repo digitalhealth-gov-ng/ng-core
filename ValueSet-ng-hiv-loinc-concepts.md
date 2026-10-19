@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-loinc-concepts | *Version*:0.0.0 |
 | Active as of 2026-07-24 | *Computable Name*:NgHivLOINCConceptsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.100 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.82 | |
 
  
 Distinct LOINC concepts referenced by the supplied HIV ConceptMaps. Displays are omitted because authoritative LOINC names were not supplied. 
@@ -49,7 +49,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-loinc-concepts",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.100"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.82"
   }],
   "version" : "0.0.0",
   "name" : "NgHivLOINCConceptsVS",

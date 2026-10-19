@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-int-lab-register-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivIntLabRegisterCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.55 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.43 | |
 
  
 Local codes required to represent the Integrated Laboratory Monitoring Register revised November 2025. The source workbook does not provide a complete EID-entry-point legend or a POC error-code catalogue; those values are therefore represented using existing terminology or free text in the logical model. 
@@ -34,7 +34,7 @@ Local codes required to represent the Integrated Laboratory Monitoring Register 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-int-lab-register-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.55"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.43"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabRegisterCS",

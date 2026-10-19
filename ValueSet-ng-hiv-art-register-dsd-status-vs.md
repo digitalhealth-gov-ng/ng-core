@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-dsd-status-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterDsdStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.41 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.38 | |
 
  
 Differentiated-service-delivery statuses permitted in column A33 of the National ART Register. 
@@ -49,7 +49,7 @@ Differentiated-service-delivery statuses permitted in column A33 of the National
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-dsd-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.41"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.38"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterDsdStatusVS",

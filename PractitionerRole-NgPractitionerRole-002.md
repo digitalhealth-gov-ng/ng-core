@@ -8,13 +8,18 @@
 
 Profile: [NG PractitionerRole](StructureDefinition-ng-practitioner-role.md)
 
-**period**: 2022-06-01 --> (ongoing)
+Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231): Pharmacist, Claims Submission Officer at Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)
 
-**practitioner**: [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
+-------
 
-**organization**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
-
-**code**: Pharmacist, Claims Submission Officer
+| | |
+| :--- | :--- |
+| Valid Period: | 2022-06-01 --> (ongoing) |
+| Practitioner: | [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md) |
+| Organization: | [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md) |
+| Role: | * Pharmacist
+* Claims Submission Officer
+ |
 
 
 

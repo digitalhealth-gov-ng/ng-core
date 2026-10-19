@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-default-reason-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingDefaultReasonCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.77 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.62 | |
 
  
 Reasons recorded when successful contact establishes why the client missed the appointment. 
@@ -30,7 +30,7 @@ Reasons recorded when successful contact establishes why the client missed the a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-default-reason-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.77"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.62"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingDefaultReasonCS",

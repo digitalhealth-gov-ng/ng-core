@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBSpecimenShipmentRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgTBSpecimenShipmentRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.80 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgTBSpecimenShipmentRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.14 | |
 
  
 Logical model for the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/TB 03 Specimen Shipment Form, Version 2, 2019. One model instance represents one specimen shipment from a facility or treatment unit to a laboratory and contains repeatable specimen entries together with shipping, receipt, transport-condition and acknowledgement information. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgTBSpecimenShipment
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBSpecimenShipmentRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.80"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.14"
   }],
   "version" : "0.0.0",
   "name" : "NgTBSpecimenShipmentRegister",
   "title" : "NG TB Specimen Shipment Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-drtb-patient-discharge-questionnaire | *Version*:0.0.0 |
 | Active as of 2026-08-18 | *Computable Name*:NgDRTBPatientDischargeQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.14 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.3 | |
 
  
 Questionnaire representing the NTBLCP/DR-TB 06 DR-TB In-Patient Discharge Form, 2019. 
@@ -29,7 +29,7 @@ Questionnaire representing the NTBLCP/DR-TB 06 DR-TB In-Patient Discharge Form, 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-drtb-patient-discharge-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.14"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.3"
   }],
   "version" : "0.0.0",
   "name" : "NgDRTBPatientDischargeQuestionnaire",

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-reason-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingReasonCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.83 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.68 | |
 
  
 Reason-for-tracking codes printed for T16. 
@@ -30,7 +30,7 @@ Reason-for-tracking codes printed for T16.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-reason-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.83"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.68"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingReasonCS",

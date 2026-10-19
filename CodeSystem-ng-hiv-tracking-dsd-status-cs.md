@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-dsd-status-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingDsdStatusCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.80 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.65 | |
 
  
 High-level differentiated-service-delivery status codes printed in T15. The source register spells devolved as 'Devloved'; this artefact uses the intended spelling while preserving code D. 
@@ -30,7 +30,7 @@ High-level differentiated-service-delivery status codes printed in T15. The sour
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-dsd-status-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.80"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.65"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingDsdStatusCS",

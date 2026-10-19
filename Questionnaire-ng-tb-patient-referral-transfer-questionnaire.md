@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-patient-referral-transfer-questionnaire | *Version*:0.0.0 |
 | Active as of 2026-08-18 | *Computable Name*:NgTBPatientReferralTransferQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.17 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.16 | |
 
  
 Questionnaire representing the NTBLCP/DR-TB 02 TB Patient Referral/Transfer Form. 
@@ -29,7 +29,7 @@ Questionnaire representing the NTBLCP/DR-TB 02 TB Patient Referral/Transfer Form
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-patient-referral-transfer-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.17"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.16"
   }],
   "version" : "0.0.0",
   "name" : "NgTBPatientReferralTransferQuestionnaire",

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgMeasure |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.42 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgMeasure |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.49 | |
 
  
 Minimal program-neutral Measure profile for defining Nigerian health indicators, quality measures and aggregate service-delivery measures using FHIR R4B 4.3.0. 
@@ -18,7 +18,7 @@ Minimal program-neutral Measure profile for defining Nigerian health indicators,
 **Usages:**
 
 * Refer to this Profile: [NG Measure Report](StructureDefinition-ng-measure-report.md)
-* Examples for this Profile: [NgHivArtMonthlySummaryMeasure](Measure-NgMeasure-HIV-ART-Monthly.md), [NHMISMonthlyOutpatientAttendance](Measure-NgMeasure-NHMIS-001.md) and [NgTBQuarterlyDotsMicroscopyCentreMeasure](Measure-NgMeasure-TB-Quarterly-DOTS-Microscopy.md)
+* Examples for this Profile: [NHMISMonthlyOutpatientAttendance](Measure-NgMeasure-NHMIS-001.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ng.gov.digitalhealth.fhir-ig|current/StructureDefinition/StructureDefinition-ng-measure.json)
 
@@ -41,13 +41,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-measure.csv), [Ex
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.42"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.49"
   }],
   "version" : "0.0.0",
   "name" : "NgMeasure",
   "title" : "NG Measure",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",
@@ -144,11 +144,6 @@ Other representations of profile: [CSV](StructureDefinition-ng-measure.csv), [Ex
       "max" : "1"
     },
     {
-      "id" : "Measure.purpose",
-      "path" : "Measure.purpose",
-      "max" : "0"
-    },
-    {
       "id" : "Measure.usage",
       "path" : "Measure.usage",
       "max" : "0"
@@ -166,7 +161,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-measure.csv), [Ex
     {
       "id" : "Measure.topic",
       "path" : "Measure.topic",
-      "max" : "0"
+      "max" : "1"
     },
     {
       "id" : "Measure.author",
@@ -197,7 +192,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-measure.csv), [Ex
     {
       "id" : "Measure.library",
       "path" : "Measure.library",
-      "max" : "0"
+      "max" : "1"
     },
     {
       "id" : "Measure.compositeScoring",

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-dsd-status-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingDsdStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.147 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.108 | |
 
  
 DSD statuses permitted in T15. 
@@ -49,7 +49,7 @@ DSD statuses permitted in T15.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-dsd-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.147"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.108"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingDsdStatusVS",

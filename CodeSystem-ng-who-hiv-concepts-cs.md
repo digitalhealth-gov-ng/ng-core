@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-who-hiv-concepts-cs | *Version*:0.0.0 |
 | Active as of 2026-08-15 | *Computable Name*:NgWhoHivConceptsCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.114 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.97 | |
 
  
 Local Nigeria CodeSystem containing the subset of WHO SMART HIV concept codes used by the Nigeria HIV terminology mappings. Code values are preserved exactly from the supplied WHO HIV concept list. Full concepts can be found here: https://smart.who.int/hiv/CodeSystem-HIVConcepts.htmlhttps://smart.who.int/hiv/CodeSystem-HIVConcepts.html 
@@ -30,7 +30,7 @@ Local Nigeria CodeSystem containing the subset of WHO SMART HIV concept codes us
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-who-hiv-concepts-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.114"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.97"
   }],
   "version" : "0.0.0",
   "name" : "NgWhoHivConceptsCS",

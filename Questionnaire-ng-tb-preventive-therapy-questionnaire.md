@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-preventive-therapy-questionnaire | *Version*:0.0.0 |
 | Active as of 2026-08-18 | *Computable Name*:NgTBPreventiveTherapyQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.19 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.18 | |
 
  
 Questionnaire representing the NTBLCP/TB 11 TB Preventive Therapy Card. 
@@ -29,7 +29,7 @@ Questionnaire representing the NTBLCP/TB 11 TB Preventive Therapy Card.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-preventive-therapy-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.19"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.18"
   }],
   "version" : "0.0.0",
   "name" : "NgTBPreventiveTherapyQuestionnaire",

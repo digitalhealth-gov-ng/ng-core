@@ -8,15 +8,18 @@
 
 Profile: [NG Insurer Organization](StructureDefinition-ng-insurer-organization.md)
 
-**active**: true
+Ondo Community Health Insurance (Insurance Company)
 
-**type**: Insurance Company
+-------
 
-**name**: Ondo Community Health Insurance
-
-**telecom**: [+2348030000000](tel:+2348030000000), [info@ondohealthassurance.example](mailto:info@ondohealthassurance.example)
-
-**address**: 10 Igbatoro Road Akure south ON Nigeria 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Insurance Company |
+| Contact Detail | * [+2348030000000](tel:+2348030000000)
+* [info@ondohealthassurance.example](mailto:info@ondohealthassurance.example)
+* 10 Igbatoro Road Akure south ON Nigeria 
+ |
 
 
 

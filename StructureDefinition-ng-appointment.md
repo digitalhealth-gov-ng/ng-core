@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-appointment | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgAppointment |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.11 | |
+| Active as of 2026-10-17 | *Computable Name*:NgAppointment |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.18 | |
 
  
 Appointment profile for Nigeria Core (e.g., immunization, ePharmacy counseling, referrals). 
@@ -41,13 +41,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-appointment.csv),
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-appointment",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.11"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.18"
   }],
   "version" : "0.0.0",
   "name" : "NgAppointment",
   "title" : "NG Appointment",
   "status" : "active",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

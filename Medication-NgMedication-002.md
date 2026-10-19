@@ -8,7 +8,7 @@
 
 Profile: [NG Medication](StructureDefinition-ng-medication.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local`/IMMZ.Z.DE5
+**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs`/IMMZ.Z.DE5
 
 **code**: Paracetamol oral suspension 250 mg/5 mL
 
@@ -40,7 +40,7 @@ Profile: [NG Medication](StructureDefinition-ng-medication.md)
     "profile" : ["https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-medication"]
   },
   "identifier" : [{
-    "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local",
+    "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs",
     "value" : "IMMZ.Z.DE5"
   }],
   "code" : {

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-educational-status-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-27 | *Computable Name*:NgHivEducationalStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.74 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.60 | |
 
  
 Educational-status codes used on the Nigeria HIV Care/ART Card. 
@@ -49,7 +49,7 @@ Educational-status codes used on the Nigeria HIV Care/ART Card.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-educational-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.74"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.60"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEducationalStatusVS",

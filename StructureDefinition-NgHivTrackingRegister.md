@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivTrackingRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgHivTrackingRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.7 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgHivTrackingRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.8 | |
 
  
 Logical model for the Nigeria HIV Tracking Register. One instance represents one facility monthly tracking page and contains repeatable client entries for current ART clients who missed a scheduled clinic appointment. The printed register instructs facilities to enter eligible clients within 24 hours of default. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgHivTrackingRegiste
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivTrackingRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.7"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.8"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingRegister",
   "title" : "NG HIV Tracking Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

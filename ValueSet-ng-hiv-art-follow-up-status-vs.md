@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-follow-up-status-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivARTFollowUpStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.25 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivARTFollowUpStatusVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.22 | |
 
  
 FollowUp Status 
@@ -49,14 +49,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-follow-up-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.25"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.22"
   }],
   "version" : "0.0.0",
   "name" : "NgHivARTFollowUpStatusVS",
   "title" : "NG HIV Follow Up Status ValueSet",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -10,16 +10,16 @@ Profile: [NG MedicationDispense](StructureDefinition-ng-medication-dispense.md)
 
 **status**: Completed
 
-**medication**: [Medication ](Medication-NgMedication-001.md)
+**medication**: [Medication Amoxicillin 500 mg capsule](Medication-NgMedication-001.md)
 
-**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 ### Performers
 
 | | |
 | :--- | :--- |
 | - | **Actor** |
-| * | [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md) |
+| * | [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md) |
 
 **quantity**: 30 1 (Details: UCUM code1 = '1')
 

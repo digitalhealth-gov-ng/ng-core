@@ -12,14 +12,14 @@ Profile: [NG MedicationDispense](StructureDefinition-ng-medication-dispense.md)
 
 **medication**: Insulin (short-acting) 100 IU/mL vial
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 ### Performers
 
 | | |
 | :--- | :--- |
 | - | **Actor** |
-| * | [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md) |
+| * | [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md) |
 
 **quantity**: 10 mL (Details: UCUM codemL = 'mL')
 

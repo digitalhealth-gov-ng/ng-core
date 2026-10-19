@@ -8,19 +8,19 @@
 
 Profile: [NG Organization](StructureDefinition-ng-organization.md)
 
-**NG Owner of Facility**: Private Health Institution Location
+Kano Central Hospital Pharmacy (Hospital Department) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-12347)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs`/HCF-12347
+-------
 
-**active**: true
-
-**type**: Hospital Department
-
-**name**: Kano Central Hospital Pharmacy
-
-**telecom**: [+234-803-555-7788](tel:+234-803-555-7788), [pharmacy@kanocentral.example.ng](mailto:pharmacy@kanocentral.example.ng)
-
-**address**: No. 7 Kiru Road Kabo KN 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Hospital Department |
+| Contact Detail | * [+234-803-555-7788](tel:+234-803-555-7788)
+* [pharmacy@kanocentral.example.ng](mailto:pharmacy@kanocentral.example.ng)
+* No. 7 Kiru Road Kabo KN 
+ |
+| [NG Owner of Facility](StructureDefinition-ng-organization-owner.md) | Private Health Institution Location |
 
 
 

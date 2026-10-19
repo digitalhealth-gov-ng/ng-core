@@ -12,14 +12,14 @@ Profile: [NG Encounter](StructureDefinition-ng-encounter.md)
 
 **class**: [ActCode: AMB](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 ### Participants
 
 | | |
 | :--- | :--- |
 | - | **Individual** |
-| * | [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md) |
+| * | [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md) |
 
 **period**: 2025-11-04 09:00:00+0000 --> 2025-11-04 09:35:00+0000
 
@@ -28,9 +28,9 @@ Profile: [NG Encounter](StructureDefinition-ng-encounter.md)
 | | |
 | :--- | :--- |
 | - | **Location** |
-| * | [Location Pharmacy Counter](Location-NgLocation-002.md) |
+| * | [Pharmacy Counter (Secondary Hospital)](Location-NgLocation-002.md) |
 
-**serviceProvider**: [Organization Gwagwalada Model PHC](Organization-NgOrganization-003.md)
+**serviceProvider**: [Gwagwalada Model PHC (Primary Health Care Centre (Level 2)) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#CLM-2025-0001)](Organization-NgOrganization-003.md)
 
 
 

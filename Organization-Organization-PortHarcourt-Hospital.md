@@ -8,19 +8,18 @@
 
 Profile: [NG Provider Organization](StructureDefinition-ng-provider-organization.md)
 
-**NG Owner of Facility**: Faith-based Institution Locations such as churches, musques, and traditional homes
+Port Harcourt Emergency Hospital (Healthcare Provider) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-RI-0045)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs`/HCF-RI-0045
+-------
 
-**active**: true
-
-**type**: Healthcare Provider
-
-**name**: Port Harcourt Emergency Hospital
-
-**telecom**: ph: 084-234-5678
-
-**address**: Emergency Services Wing Port Harcourt RI 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Healthcare Provider |
+| Contact Detail | * ph: 084-234-5678
+* Emergency Services Wing Port Harcourt RI 
+ |
+| [NG Owner of Facility](StructureDefinition-ng-organization-owner.md) | Faith-based Institution Locations such as churches, musques, and traditional homes |
 
 
 

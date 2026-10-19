@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-states-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgStatesVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.188 | |
+| Active as of 2026-10-17 | *Computable Name*:NgStatesVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.149 | |
 
  
 The state where a person or a facility is. 
@@ -32,7 +32,9 @@ The state where a person or a facility is.
 * [NG DR-TB Patient Discharge Questionnaire](Questionnaire-ng-drtb-patient-discharge-questionnaire.md)
 * [NG HIV Combined Pharmacy Order Form Questionnaire](Questionnaire-ng-hiv-pharmacy-order-questionnaire.md)
 * [NG HIV Care and Treatment Transfer Form Questionnaire](Questionnaire-ng-hiv-transfer-form-questionnaire.md)
-* [NG Immunization Facility Registration Form](Questionnaire-ng-imm-facility-registration-form.md)
+* [NG Immunization Client Registration Questionnaire](Questionnaire-ng-imm-client-reg-questionnaire.md)
+* [NG Immunization Client History Update Questionnaire](Questionnaire-ng-imm-client-update-questionnaire.md)
+* [NG Immunization Facility Registration Questionnaire](Questionnaire-ng-imm-facility-reg-questionnaire.md)
 * [NG TB Patient Referral/Transfer Questionnaire](Questionnaire-ng-tb-patient-referral-transfer-questionnaire.md)
 * [NG TB Specimen Examination Request Questionnaire](Questionnaire-ng-tb-specimen-examination-request-questionnaire.md)
 * [NG TB Treatment Interruption Tracking Questionnaire](Questionnaire-ng-tb-treatment-interruption-tracking-questionnaire.md)
@@ -67,14 +69,14 @@ The state where a person or a facility is.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-states-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.188"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.149"
   }],
   "version" : "0.0.0",
   "name" : "NgStatesVS",
   "title" : "NG States VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

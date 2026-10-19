@@ -88,7 +88,7 @@ These artefacts define aggregate reporting logic and demonstrate submission of p
 
 | | | |
 | :--- | :--- | :--- |
-| [Example HIV ART Monthly Summary MeasureReport](MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.md) | Provides a conformant aggregate result instance for the reporting period and measure. | Submitted aggregate results**SHALL**conform to the published[NgMeasureReport](StructureDefinition-ng-measure-report.md)artefact, reference[NgMeasure](StructureDefinition-ng-measure.md), and include the reporting period, subject or reporter, status, type, and required groups or populations. |
+| Example HIV ART Monthly Summary MeasureReport | Provides a conformant aggregate result instance for the reporting period and measure. | Submitted aggregate results**SHALL**conform to the published NgMeasureReport artefact, reference NgMeasure, and include the reporting period, subject or reporter, status, type, and required groups or populations. |
 
 ### HIV Terminologies
 

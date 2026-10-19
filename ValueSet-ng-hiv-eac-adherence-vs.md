@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-adherence-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivEacAdherenceVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.67 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.54 | |
 
  
 Adherence ratings recorded during an Enhanced Adherence Counselling session. 
@@ -50,7 +50,7 @@ Adherence ratings recorded during an Enhanced Adherence Counselling session.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-adherence-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.67"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.54"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacAdherenceVS",

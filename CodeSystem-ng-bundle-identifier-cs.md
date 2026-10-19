@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-bundle-identifier-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgBundleIdentifierCS |
+| Active as of 2026-10-17 | *Computable Name*:NgBundleIdentifierCS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.5 | |
 
  
@@ -37,7 +37,7 @@ Local CodeSystem defining standard bundle identifiers.
   "title" : "NG Bundle Identifier Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

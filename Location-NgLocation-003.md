@@ -8,22 +8,17 @@
 
 Profile: [NG Location](StructureDefinition-ng-location.md)
 
-**status**: Active
+Immunization Room (PHC Center Level 2)
 
-**name**: Immunization Room
+-------
 
-**type**: PHC Center Level 2
-
-**address**: Opposite Central Market Gwagwalada FC NG 
-
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 7.081 | 8.939 |
-
-**managingOrganization**: [Organization Gwagwalada Model PHC](Organization-NgOrganization-003.md)
+| | |
+| :--- | :--- |
+| Status: | Active |
+| Type: | PHC Center Level 2 |
+| Address: | Opposite Central Market Gwagwalada FC NG |
+| Position: | 8.939, 7.081 |
+| Managed By: | [Gwagwalada Model PHC (Primary Health Care Centre (Level 2)) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#CLM-2025-0001)](Organization-NgOrganization-003.md) |
 
 
 

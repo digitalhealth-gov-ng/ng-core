@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-provenance-activity-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgProvenanceActivityCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.98 | |
+| Active as of 2026-10-17 | *Computable Name*:NgProvenanceActivityCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.84 | |
 
  
 Local CodeSystem defining provenance activity codes for data lifecycle operations such as anonymization, de-identification, labeling, creation, and deletion. 
@@ -30,14 +30,14 @@ Local CodeSystem defining provenance activity codes for data lifecycle operation
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-provenance-activity-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.98"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.84"
   }],
   "version" : "0.0.0",
   "name" : "NgProvenanceActivityCS",
   "title" : "NG Provenance Activity Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

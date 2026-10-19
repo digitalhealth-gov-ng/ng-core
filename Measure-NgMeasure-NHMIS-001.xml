@@ -123,13 +123,6 @@ reporting period.</p>
 </tr>
 
 
-<tr>
-
-<th scope="row" class="row-header">Measure Scoring</th>
-
-<td class="content-container"><span title="Codes:{http://terminology.hl7.org/CodeSystem/measure-scoring cohort}">Cohort</span></td>
-</tr>
-
 
 
 
@@ -163,27 +156,6 @@ reporting period.</td>
 
   
   
-  
-    <tr>
-      
-        
-<th scope="row" class="row-header">Initial Population</th>
-
-      
-      <td class="content-container">
-        
-        
-          <em>Description</em>:
-          <p style="white-space: pre-line" class="tab-one">All completed outpatient encounters occurring at the reporting facility
-during the monthly reporting period.</p>
-        
-        
-          
-        
-      </td>
-    </tr>
-  
-
   
   
 
@@ -239,28 +211,7 @@ during the monthly reporting period.</p>
     <start value="2026-01-01"/>
     <end value="2026-12-31"/>
   </effectivePeriod>
-  <scoring>
-    <coding>
-      <system value="http://terminology.hl7.org/CodeSystem/measure-scoring"/>
-      <code value="cohort"/>
-      <display value="Cohort"/>
-    </coding>
-  </scoring>
   <group>
     <description value="Total number of patients who received outpatient services during the&#xA;reporting period."/>
-    <population>
-      <code>
-        <coding>
-          <system value="http://terminology.hl7.org/CodeSystem/measure-population"/>
-          <code value="initial-population"/>
-          <display value="Initial Population"/>
-        </coding>
-      </code>
-      <description value="All completed outpatient encounters occurring at the reporting facility&#xA;during the monthly reporting period."/>
-      <criteria>
-        <language value="text/fhirpath"/>
-        <expression value="true"/>
-      </criteria>
-    </population>
   </group>
 </Measure>

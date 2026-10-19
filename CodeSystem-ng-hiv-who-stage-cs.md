@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-who-stage-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivWHOStageCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.85 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivWHOStageCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.70 | |
 
  
 Code used for representing the patient's WHO stage. 
@@ -30,14 +30,14 @@ Code used for representing the patient's WHO stage.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-who-stage-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.85"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.70"
   }],
   "version" : "0.0.0",
   "name" : "NgHivWHOStageCS",
   "title" : "WHO Stage Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

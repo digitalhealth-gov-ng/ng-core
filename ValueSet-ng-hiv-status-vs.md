@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-status-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.137 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivStatusVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.99 | |
 
  
 A list of codes describing the patient's HIV status. 
@@ -18,6 +18,8 @@ A list of codes describing the patient's HIV status.
  **References** 
 
 * [NG Composite Observation](StructureDefinition-ng-observation.md)
+* [NG Immunization Client Registration Questionnaire](Questionnaire-ng-imm-client-reg-questionnaire.md)
+* [NG Immunization Client History Update Questionnaire](Questionnaire-ng-imm-client-update-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -49,14 +51,14 @@ A list of codes describing the patient's HIV status.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.137"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.99"
   }],
   "version" : "0.0.0",
   "name" : "NgHivStatusVS",
   "title" : "NG HIV Status Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

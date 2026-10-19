@@ -8,23 +8,20 @@
 
 Profile: [NG HealthcareService](StructureDefinition-ng-healthcare-service.md)
 
-**active**: true
+Asokoro District Hospital ANC Clinic (Antenatal care) by Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)
 
-**providedBy**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+-------
 
-**category**: Maternal health
-
-**type**: Antenatal care
-
-**location**: [Location Asokoro OPD](Location-NgLocation-001.md)
-
-**name**: Asokoro District Hospital ANC Clinic
-
-**telecom**: [+234-800-123-4567](tel:+234-800-123-4567)
-
-**appointmentRequired**: true
-
-> **availableTime****daysOfWeek**: Monday, Wednesday**availableStartTime**: 08:00:00**availableEndTime**: 16:00:00
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Appointment Required: | true |
+| Provided By: | [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md) | | |
+| Category: | Maternal health | | |
+| Type: | Antenatal care | | |
+| Location: | [Asokoro OPD (Secondary Hospital)](Location-NgLocation-001.md) | | |
+| Contact Detail | [+234-800-123-4567](tel:+234-800-123-4567) | | |
+| Availability: | * Monday, Wednesday: 08:00:00 - 16:00:00
+ | | |
 
 
 

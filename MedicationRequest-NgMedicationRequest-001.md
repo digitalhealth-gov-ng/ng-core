@@ -16,15 +16,15 @@ Profile: [NG MedicationRequest](StructureDefinition-ng-medication-request.md)
 
 **reported**: false
 
-**medication**: [Medication ](Medication-NgMedication-001.md)
+**medication**: [Medication Amoxicillin 500 mg capsule](Medication-NgMedication-001.md)
 
-**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); period = 2025-11-04 12:15:00+0000 --> 2025-11-04 12:25:00+0000](Encounter-NgEncounter-002.md)
 
 **authoredOn**: 2026-08-03 09:00:00+0100
 
-**requester**: [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
+**requester**: [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md)
 
 **reasonCode**: Fever and mild body pain
 

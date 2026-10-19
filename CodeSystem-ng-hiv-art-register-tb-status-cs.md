@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-tb-status-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterTbStatusCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.26 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.24 | |
 
  
 Combined TB screening, diagnostic and treatment status codes printed on column A20 of the National ART Register. 
@@ -30,7 +30,7 @@ Combined TB screening, diagnostic and treatment status codes printed on column A
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-tb-status-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.26"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.24"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterTbStatusCS",

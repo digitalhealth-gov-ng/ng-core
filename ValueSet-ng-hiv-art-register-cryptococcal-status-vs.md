@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-cryptococcal-status-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterCryptococcalStatusVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.40 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.37 | |
 
  
 Cryptococcal statuses permitted in column A25 of the National ART Register. 
@@ -49,7 +49,7 @@ Cryptococcal statuses permitted in column A25 of the National ART Register.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-cryptococcal-status-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.40"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.37"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterCryptococcalStatusVS",

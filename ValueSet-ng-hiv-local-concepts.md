@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-local-concepts | *Version*:0.0.0 |
 | Active as of 2026-07-24 | *Computable Name*:NgHivLocalConceptsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.99 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.81 | |
 
  
 Local HIV, TB/HIV, demographic and program concepts referenced by the supplied HIV ConceptMaps. Codes remain in their original local CodeSystems. 
@@ -49,7 +49,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-local-concepts",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.99"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.81"
   }],
   "version" : "0.0.0",
   "name" : "NgHivLocalConceptsVS",

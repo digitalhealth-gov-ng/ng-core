@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-regimen-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterRegimenVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.44 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.41 | |
 
  
 ART regimen codes permitted in columns A30 and A32 of the National ART Register. 
@@ -52,7 +52,7 @@ ART regimen codes permitted in columns A30 and A32 of the National ART Register.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-regimen-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.44"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.41"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterRegimenVS",

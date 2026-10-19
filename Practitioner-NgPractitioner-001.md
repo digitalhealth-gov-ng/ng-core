@@ -8,22 +8,18 @@
 
 Profile: [NG Practitioner](StructureDefinition-ng-practitioner.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs`/MDCN-45231
+Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)
 
-**active**: true
+-------
 
-**name**: Kehinde Adebayo 
-
-**telecom**: [+2348030001122](tel:+2348030001122), [kehinde.adebayo@example.org](mailto:kehinde.adebayo@example.org)
-
-**birthDate**: 1982-01-15
-
-### Qualifications
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Period** |
-| * | Obstetrics & Gynaecology | 2016-01-01 --> (ongoing) |
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Date of Birth: | 1982-01-15 |
+| Contact Detail | * [+2348030001122](tel:+2348030001122)
+* [kehinde.adebayo@example.org](mailto:kehinde.adebayo@example.org)
+ | | |
+| Qualification: | Obstetrics & Gynaecology* Valid Period: 2016-01-01 --> (ongoing)
+ | | |
 
 
 

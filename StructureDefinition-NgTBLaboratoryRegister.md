@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBLaboratoryRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgTBLaboratoryRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.78 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgTBLaboratoryRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.12 | |
 
  
 Logical model for the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/TB 04 TB Laboratory Register for Xpert MTB/RIF assay, AFB microscopy and other TB diagnostic tests. One model instance represents a laboratory register and contains repeatable laboratory entries corresponding to individual patient/specimen rows in the source register. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgTBLaboratoryRegist
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBLaboratoryRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.78"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.12"
   }],
   "version" : "0.0.0",
   "name" : "NgTBLaboratoryRegister",
   "title" : "NG TB Laboratory Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

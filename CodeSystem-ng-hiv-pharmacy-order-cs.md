@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-order-cs | *Version*:0.0.0 |
 | Active as of 2026-07-28 | *Computable Name*:NgHivPharmacyOrderCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.60 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.46 | |
 
  
 Local coded medicine products transcribed from the Nigeria Combined Pharmacy Order Form revised November 2025. The codes distinguish products by program category, ingredient combination and preprinted strength. 
@@ -34,7 +34,7 @@ Local coded medicine products transcribed from the Nigeria Combined Pharmacy Ord
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-order-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.60"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.46"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyOrderCS",

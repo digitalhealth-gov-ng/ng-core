@@ -8,22 +8,18 @@
 
 Profile: [NG Practitioner](StructureDefinition-ng-practitioner.md)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs`/PCN-45231
+Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)
 
-**active**: true
+-------
 
-**name**: Nkiru Okeke 
-
-**telecom**: [+2348057788990](tel:+2348057788990), [nkiru.okeke@pharm.example.ng](mailto:nkiru.okeke@pharm.example.ng)
-
-**birthDate**: 1990-06-24
-
-### Qualifications
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Period** |
-| * | Registered Pharmacist | 2018-07-01 --> (ongoing) |
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Date of Birth: | 1990-06-24 |
+| Contact Detail | * [+2348057788990](tel:+2348057788990)
+* [nkiru.okeke@pharm.example.ng](mailto:nkiru.okeke@pharm.example.ng)
+ | | |
+| Qualification: | Registered Pharmacist* Valid Period: 2018-07-01 --> (ongoing)
+ | | |
 
 
 

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tb-preventive-therapy-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-27 | *Computable Name*:NgHivTbPreventiveTherapyVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.139 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.101 | |
 
  
 TB preventive-therapy regimen codes used on the Nigeria HIV Care/ART Card. 
@@ -50,7 +50,7 @@ TB preventive-therapy regimen codes used on the Nigeria HIV Care/ART Card.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tb-preventive-therapy-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.139"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.101"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTbPreventiveTherapyVS",

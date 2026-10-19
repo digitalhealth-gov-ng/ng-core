@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-arv-prophylaxis-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetArvProphylaxisCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.61 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.47 | |
 
  
 ARV prophylaxis codes printed in W17 for HIV-exposed infants. 
@@ -30,7 +30,7 @@ ARV prophylaxis codes printed in W17 for HIV-exposed infants.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-arv-prophylaxis-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.61"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.47"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetArvProphylaxisCS",

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgFacilityTypeCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.16 | |
+| Active as of 2026-10-17 | *Computable Name*:NgFacilityTypeCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.15 | |
 
  
 A standardized classification system used to describe the type or level of health facility within a healthcare delivery system, based on the scope of services provided, staffing, infrastructure, and administrative role. 
@@ -30,14 +30,14 @@ A standardized classification system used to describe the type or level of healt
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.16"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.15"
   }],
   "version" : "0.0.0",
   "name" : "NgFacilityTypeCS",
   "title" : "NG Facility Type CS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

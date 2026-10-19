@@ -8,15 +8,15 @@
 
 Profile: [NG RelatedPerson](StructureDefinition-ng-related-person.md)
 
-**patient**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)](Patient-NgPatient-003.md)
+Maryam Abdullahi - sister
 
-**relationship**: sister
+-------
 
-**name**: Maryam Abdullahi 
-
-**gender**: Female
-
-**birthDate**: 2018-03-02
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Gender: | Female | Date of Birth: | 2018-03-02 |
+| Patient: | [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)](Patient-NgPatient-003.md) | | |
+| Relationship: | sister | | |
 
 
 

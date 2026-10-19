@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-intervention-services-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivEacInterventionServicesVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.70 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.57 | |
 
  
 Services delivered to address barriers identified during Enhanced Adherence Counselling. 
@@ -49,7 +49,7 @@ Services delivered to address barriers identified during Enhanced Adherence Coun
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-intervention-services-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.70"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.57"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacInterventionServicesVS",

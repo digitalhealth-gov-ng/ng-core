@@ -12,14 +12,14 @@ Profile: [NG Encounter](StructureDefinition-ng-encounter.md)
 
 **class**: [ActCode: AMB](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
-**subject**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)](Patient-NgPatient-003.md)
+**subject**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)](Patient-NgPatient-003.md)
 
 ### Participants
 
 | | |
 | :--- | :--- |
 | - | **Individual** |
-| * | [Practitioner Hauwa Garba ](Practitioner-NgPractitioner-003.md) |
+| * | [Hauwa Garba (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#CHEW-12347)](Practitioner-NgPractitioner-003.md) |
 
 **period**: 2025-11-04 10:05:00+0000 --> 2025-11-04 10:20:00+0000
 
@@ -28,9 +28,9 @@ Profile: [NG Encounter](StructureDefinition-ng-encounter.md)
 | | |
 | :--- | :--- |
 | - | **Location** |
-| * | [Location Pharmacy Counter](Location-NgLocation-002.md) |
+| * | [Pharmacy Counter (Secondary Hospital)](Location-NgLocation-002.md) |
 
-**serviceProvider**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+**serviceProvider**: [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
 
 
 

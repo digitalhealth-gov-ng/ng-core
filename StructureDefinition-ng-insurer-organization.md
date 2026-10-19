@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-insurer-organization | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgInsurerOrganization |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.36 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgInsurerOrganization |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.43 | |
 
  
 Organization profile for insurance payers/HMOs 
@@ -42,13 +42,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-insurer-organizat
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-insurer-organization",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.36"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.43"
   }],
   "version" : "0.0.0",
   "name" : "NgInsurerOrganization",
   "title" : "NG Insurer Organization",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

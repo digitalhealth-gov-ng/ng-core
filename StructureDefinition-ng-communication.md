@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-communication | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgCommunication |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.15 | |
+| Active as of 2026-10-17 | *Computable Name*:NgCommunication |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.22 | |
 
  
 Communication artifact for clinical messaging. Optimized to minimize QA noise while keeping key elements Must Support. 
@@ -41,13 +41,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-communication.csv
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-communication",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.15"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.22"
   }],
   "version" : "0.0.0",
   "name" : "NgCommunication",
   "title" : "NG Communication",
   "status" : "active",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

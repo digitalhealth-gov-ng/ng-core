@@ -8,24 +8,18 @@
 
 Profile: [NG Location](StructureDefinition-ng-location.md)
 
-**status**: Active
+Pharmacy Counter (Secondary Hospital)
 
-**name**: Pharmacy Counter
+-------
 
-**type**: Secondary Hospital
-
-**telecom**: [+234-803-555-7788](tel:+234-803-555-7788)
-
-**address**: No. 8 Lafia Road Kano Municipal KN NG 
-
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 8.5 | 12 |
-
-**managingOrganization**: [Organization Kano Central Hospital Pharmacy](Organization-NgOrganization-002.md)
+| | |
+| :--- | :--- |
+| Status: | Active |
+| Type: | Secondary Hospital |
+| Address: | No. 8 Lafia Road Kano Municipal KN NG |
+| Contact Detail | [+234-803-555-7788](tel:+234-803-555-7788) |
+| Position: | 12, 8.5 |
+| Managed By: | [Kano Central Hospital Pharmacy (Hospital Department) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-12347)](Organization-NgOrganization-002.md) |
 
 
 

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivEacRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgHivEacRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.4 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgHivEacRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.5 | |
 
  
 Logical model for the patient-level Nigeria Enhanced Adherence Counselling Monitoring Register. One model instance represents one facility monthly cohort page and contains repeatable client entries corresponding to printed columns A1 through A24. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgHivEacRegister.csv
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivEacRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.4"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.5"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacRegister",
   "title" : "NG HIV Enhanced Adherence Counselling Monitoring Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

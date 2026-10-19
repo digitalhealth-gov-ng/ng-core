@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-tpt-outcome-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterTptOutcomeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.46 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.43 | |
 
  
 TB preventive-therapy outcomes permitted in column A22 of the National ART Register. 
@@ -49,7 +49,7 @@ TB preventive-therapy outcomes permitted in column A22 of the National ART Regis
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-register-tpt-outcome-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.46"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.43"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterTptOutcomeVS",

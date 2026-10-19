@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-monitoring-type-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivIntLabRegisterMonitoringTypeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.91 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.73 | |
 
  
 Routine or targeted viral-load monitoring represented by A43 and A44. 
@@ -49,7 +49,7 @@ Routine or targeted viral-load monitoring represented by A43 and A44.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-monitoring-type-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.91"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.73"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabRegisterMonitoringTypeVS",

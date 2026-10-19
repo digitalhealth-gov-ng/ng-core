@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-clinical-status-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgClinicalStatusCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.10 | |
+| Active as of 2026-10-17 | *Computable Name*:NgClinicalStatusCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.9 | |
 
  
 A classification system that represents the current clinical status of an individual who experienced an Adverse Event Following Immunization (AEFI), based on medical observation, investigation, or follow-up assessment. 
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* [NG Clinical Status VS](ValueSet-ng-immunization-clinical-status-vs.md)
+* [NG Clinical Status VS](ValueSet-ng-imm-clinical-status-vs.md)
 
 
 
@@ -30,14 +30,14 @@ A classification system that represents the current clinical status of an indivi
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-clinical-status-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.10"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.9"
   }],
   "version" : "0.0.0",
   "name" : "NgClinicalStatusCS",
   "title" : "NG Adverse Event CS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

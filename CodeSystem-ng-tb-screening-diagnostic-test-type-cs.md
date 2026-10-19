@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-tb-screening-diagnostic-test-type-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgTBScreeningDiagnosticTestTypeCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.102 | |
+| Active as of 2026-10-17 | *Computable Name*:NgTBScreeningDiagnosticTestTypeCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.88 | |
 
  
 A list of codes describing the types of diagnostic tests that can be peformed on the specimen taken during TB screening. 
@@ -30,14 +30,14 @@ A list of codes describing the types of diagnostic tests that can be peformed on
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-tb-screening-diagnostic-test-type-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.102"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.88"
   }],
   "version" : "0.0.0",
   "name" : "NgTBScreeningDiagnosticTestTypeCS",
   "title" : "TB Screening Diagnostic Test Type Codes CodeSystem",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

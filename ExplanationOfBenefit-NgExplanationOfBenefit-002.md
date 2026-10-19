@@ -14,13 +14,13 @@ Profile: [NG ExplanationOfBenefit](StructureDefinition-ng-explanation-of-benefit
 
 **use**: Claim
 
-**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **created**: 2025-11-04 12:51:00+0000
 
-**insurer**: [Organization Truth Health Maintenance Organization](Organization-Organization-Truth-HMO.md)
+**insurer**: [Truth Health Maintenance Organization (Insurance Company) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-eligibility-request-id-cs#HMO-TRUTH-2025)](Organization-Organization-Truth-HMO.md)
 
-**provider**: [Organization Port Harcourt Emergency Hospital](Organization-Organization-PortHarcourt-Hospital.md)
+**provider**: [Port Harcourt Emergency Hospital (Healthcare Provider) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-RI-0045)](Organization-Organization-PortHarcourt-Hospital.md)
 
 **claim**: [Claim: identifier = https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-identifier-cs#CLM-2025-0001; status = active; type = Pharmacy; use = claim; created = 2025-11-04 12:30:00+0000; priority = Normal](Claim-NgClaim-001.md)
 

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-dsd-model-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetDsdModelVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.112 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.88 | |
 
  
 DSD models permitted in W9–W10. 
@@ -49,7 +49,7 @@ DSD models permitted in W9–W10.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-dsd-model-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.112"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.88"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetDsdModelVS",

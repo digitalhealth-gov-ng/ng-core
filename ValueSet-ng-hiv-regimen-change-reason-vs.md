@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-regimen-change-reason-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-27 | *Computable Name*:NgHivRegimenChangeReasonVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.134 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.97 | |
 
  
 Reasons for ART regimen substitution or switch used on the Nigeria HIV Care/ART Card. 
@@ -49,7 +49,7 @@ Reasons for ART regimen substitution or switch used on the Nigeria HIV Care/ART 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-regimen-change-reason-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.134"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.97"
   }],
   "version" : "0.0.0",
   "name" : "NgHivRegimenChangeReasonVS",

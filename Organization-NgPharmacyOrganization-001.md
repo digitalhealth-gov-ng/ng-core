@@ -8,15 +8,18 @@
 
 Profile: [NG Pharmacy Organization](StructureDefinition-ng-pharmacy-organization.md)
 
-**active**: true
+Sunrise Community Group (Community Group)
 
-**type**: Community Group
+-------
 
-**name**: Sunrise Community Group
-
-**telecom**: [+2348030000000](tel:+2348030000000), [info@sunrisepharmacy.example](mailto:info@sunrisepharmacy.example)
-
-**address**: 15 Hospital Road Akure South ON Nigeria 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Community Group |
+| Contact Detail | * [+2348030000000](tel:+2348030000000)
+* [info@sunrisepharmacy.example](mailto:info@sunrisepharmacy.example)
+* 15 Hospital Road Akure South ON Nigeria 
+ |
 
 
 

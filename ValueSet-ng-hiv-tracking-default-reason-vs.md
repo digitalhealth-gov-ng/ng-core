@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-default-reason-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingDefaultReasonVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.144 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.105 | |
 
  
 Reasons for defaulting permitted in the tracking-attempt blocks. 
@@ -49,7 +49,7 @@ Reasons for defaulting permitted in the tracking-attempt blocks.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-default-reason-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.144"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.105"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingDefaultReasonVS",

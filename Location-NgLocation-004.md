@@ -8,22 +8,17 @@
 
 Profile: [NG Location](StructureDefinition-ng-location.md)
 
-**status**: Active
+Gurdi Outreach Site (Outreach Post)
 
-**name**: Gurdi Outreach Site
+-------
 
-**type**: Outreach Post
-
-**address**: Primary School Field, Gurdi Ward Gurdi FC NG 
-
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 6.95 | 8.47 |
-
-**managingOrganization**: [Organization Kano Central Hospital Pharmacy](Organization-NgOrganization-002.md)
+| | |
+| :--- | :--- |
+| Status: | Active |
+| Type: | Outreach Post |
+| Address: | Primary School Field, Gurdi Ward Gurdi FC NG |
+| Position: | 8.47, 6.95 |
+| Managed By: | [Kano Central Hospital Pharmacy (Hospital Department) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-12347)](Organization-NgOrganization-002.md) |
 
 
 

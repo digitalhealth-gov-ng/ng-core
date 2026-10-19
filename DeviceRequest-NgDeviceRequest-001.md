@@ -12,15 +12,15 @@ Profile: [NG DeviceRequest](StructureDefinition-ng-device-request.md)
 
 **intent**: Order
 
-**code**: [Device: identifier = https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-device-identifier-vs#VS-002; status = active; manufacturer = Acme Medtech; serialNumber = SN-12345; type = ](Device-NgDevice-001.md)
+**code**: [Device: identifier = https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-device-identifier-vs#VS-002; status = active; manufacturer = Acme Medtech; serialNumber = SN-12345; type = Pulse oximeter](Device-NgDevice-001.md)
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **occurrence**: 2025-11-12 09:00:00+0000
 
-**requester**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)
+**requester**: [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md)
 
-**performer**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+**performer**: [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
 
 **reasonCode**: Inspired oxygen concentration
 

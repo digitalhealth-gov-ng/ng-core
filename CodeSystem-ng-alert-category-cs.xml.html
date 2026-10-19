@@ -72,8 +72,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"32.388"}
-    h3,h4,h5,h6{--heading-prefix:"32.388"}</style>
+    <style type="text/css">h2{--heading-prefix:"32.389"}
+    h3,h4,h5,h6{--heading-prefix:"32.389"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -141,10 +141,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -155,7 +156,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -173,10 +174,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -278,7 +279,7 @@
 
   <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-xml" style="white-space: pre; text-wrap: nowrap;">
 &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem">CodeSystem</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;ng-alert-category-cs&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;ng-alert-category-cs&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">text</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
     &lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Generated Narrative: CodeSystem ng-alert-category-cs&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;ng-alert-category-cs&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcng-alert-category-cs&quot;&gt; &lt;/a&gt;&lt;p&gt;This case-sensitive code system &lt;code&gt;https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-alert-category-cs&lt;/code&gt; defines the following codes:&lt;/p&gt;&lt;table class=&quot;codes&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Definition&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;clinical&lt;a name=&quot;ng-alert-category-cs-clinical&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Clinical&lt;/td&gt;&lt;td&gt;A general clinical alert that does not fall into a more specific clinical category.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;allergy&lt;a name=&quot;ng-alert-category-cs-allergy&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Allergy&lt;/td&gt;&lt;td&gt;An alert concerning a known or suspected allergy or intolerance.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;medication&lt;a name=&quot;ng-alert-category-cs-medication&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Medication&lt;/td&gt;&lt;td&gt;An alert concerning medication prescribing, dispensing, administration, duplication, or interaction.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;immunization&lt;a name=&quot;ng-alert-category-cs-immunization&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Immunization&lt;/td&gt;&lt;td&gt;An alert concerning vaccination eligibility, contraindication, due status, administration, or follow-up.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;laboratory&lt;a name=&quot;ng-alert-category-cs-laboratory&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Laboratory&lt;/td&gt;&lt;td&gt;An alert concerning an abnormal, critical, pending, or otherwise significant laboratory result.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;infection-control&lt;a name=&quot;ng-alert-category-cs-infection-control&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Infection control&lt;/td&gt;&lt;td&gt;An alert concerning infection prevention, isolation, exposure, or transmission risk.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;safeguarding&lt;a name=&quot;ng-alert-category-cs-safeguarding&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Safeguarding&lt;/td&gt;&lt;td&gt;An alert concerning protection, abuse, neglect, exploitation, or another safeguarding risk.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;public-health&lt;a name=&quot;ng-alert-category-cs-public-health&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Public health&lt;/td&gt;&lt;td&gt;An alert concerning a notifiable condition, outbreak, surveillance event, or public-health action.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;administrative&lt;a name=&quot;ng-alert-category-cs-administrative&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Administrative&lt;/td&gt;&lt;td&gt;An alert concerning an administrative, operational, eligibility, consent, or service-delivery issue.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;data-quality&lt;a name=&quot;ng-alert-category-cs-data-quality&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Data quality&lt;/td&gt;&lt;td&gt;An alert concerning record completeness, identity, duplication, integrity, or another data-quality issue.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;other&lt;a name=&quot;ng-alert-category-cs-other&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Other&lt;/td&gt;&lt;td&gt;An alert category not represented by another code in this code system.&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;<a name="end-xhtml"></a>
@@ -406,7 +407,7 @@
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

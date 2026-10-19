@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-diagnosis-icd11-concepts-vs | *Version*:0.0.0 |
 | Active as of 2026-08-15 | *Computable Name*:NgHivDiagnosisICD11ConceptsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.216 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.52 | |
 
  
 ICD-11 MMS target concepts used by the Nigeria HIV diagnosis ConceptMap. 
@@ -49,7 +49,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-diagnosis-icd11-concepts-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.216"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.52"
   }],
   "version" : "0.0.0",
   "name" : "NgHivDiagnosisICD11ConceptsVS",

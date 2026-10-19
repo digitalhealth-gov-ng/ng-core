@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-monthly-crag-age-group-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-29 | *Computable Name*:NgHivArtMonthlyCragAgeGroupVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.33 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.30 | |
 
  
 Age groups printed for the serum CrAg section. 
@@ -49,7 +49,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-monthly-crag-age-group-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.33"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.30"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtMonthlyCragAgeGroupVS",

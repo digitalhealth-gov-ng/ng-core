@@ -18,7 +18,7 @@ Profile: [NG Goal](StructureDefinition-ng-goal.md)
 
 **description**: Control systolic blood pressure
 
-**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**subject**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **start**: 2025-11-11
 

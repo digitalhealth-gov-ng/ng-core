@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-referral-reason-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivReferralReasonVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.133 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivReferralReasonVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.96 | |
 
  
 Codes used for representing the reason for referral. 
@@ -49,14 +49,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-referral-reason-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.133"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.96"
   }],
   "version" : "0.0.0",
   "name" : "NgHivReferralReasonVS",
   "title" : "Referral Reason",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

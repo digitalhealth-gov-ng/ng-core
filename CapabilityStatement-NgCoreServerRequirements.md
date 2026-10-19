@@ -11,7 +11,7 @@
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CapabilityStatement/NgCoreServerRequirements | *Version*:0.0.0 |
 | Active as of 2026-08-09 | *Computable Name*:NgCoreServerRequirements |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.13.1 | |
-| **Usage:**Clinical Venue: , Clinical Venue: , Clinical Venue:  | |
+| **Usage:**Clinical Venue: Primary health care facilities, Clinical Venue: General Hospital facilities, Clinical Venue: Tertiary referral facilities | |
 
  
 Authoritative computable FHIR R4 server requirements defining the Nigeria Core national server capability baseline. 
@@ -22,30 +22,30 @@ This CapabilityStatement supports implementation, procurement, vendor onboarding
 
  [Raw OpenAPI-Swagger Definition file](NgCoreServerRequirements.openapi.json) | [Download](NgCoreServerRequirements.openapi.json) 
 
-## Nigeria Core Server Requirements
+### Nigeria Core Server Requirements
 
 This is the human-readable rendering of the computable Nigeria Core `CapabilityStatement`. The computable elements remain authoritative. A conformant Nigeria Core Responder SHALL expose only capabilities actually implemented by the deployment in its runtime `/metadata`.
 
-### Scope and actors
+#### Scope and actors
 
 The Nigeria Core actors are **Nigeria Core Requestor**, **Nigeria Core Responder**, **Nigeria Core Registry Service**, **Nigeria Core Terminology Service**, and **Nigeria Core Conformance and Sandbox Service**. This CapabilityStatement defines the common server requirements of a Nigeria Core Responder. Specialised registry, terminology, program, regulator, HIE, Shared Health Record, and sandbox services may publish narrower or additional CapabilityStatements.
 
-### Facility applicability
+#### Facility applicability
 
 The baseline applies across **primary**, **secondary**, and **tertiary** health care facilities, and to supporting national, state, program, regulator, payer, pharmacy, laboratory, imaging, registry, HIE, and public-health platforms where the listed resources are implemented.
 
-### Reference Policy
+#### Reference Policy
 
 **Reference Policy:** Servers SHALL support literal FHIR references and logical identifier-based references. Same-server and same-Bundle relationships SHOULD use `Reference.reference`. Cross-platform relationships MAY additionally use `Reference.identifier` with stable national, program, regulator-issued, or local identifiers. External absolute URLs are not assumed to be resolvable unless required by an exchange agreement or a more specific CapabilityStatement.
 
-### Formats and PATCH
+#### Formats and PATCH
 
 * FHIR JSON: `json`
 * FHIR XML: `xml`
 * JSON Patch: `application/json-patch+json`
 * XML Patch: `application/xml-patch+xml`
 
-### Common resource interactions and outcomes
+#### Common resource interactions and outcomes
 
 Unless a more specific CapabilityStatement narrows a resource capability, each listed resource declares the following R4 interactions. Failed interactions SHALL return a FHIR `OperationOutcome` with an appropriate HTTP 4xx or 5xx status.
 
@@ -61,14 +61,14 @@ Unless a more specific CapabilityStatement narrows a resource capability, each l
 | `history-type` | HTTP 200 + Bundle(type=history) | HTTP 4xx/5xx + OperationOutcome |
 | `search-type` | HTTP 200 + Bundle(type=searchset), with paging where required | HTTP 4xx/5xx + OperationOutcome |
 
-### Server-level Bundle interactions
+#### Server-level Bundle interactions
 
 | | | |
 | :--- | :--- | :--- |
 | `transaction` | HTTP 200 with`Bundle.type=transaction-response` | Transaction failure: HTTP 4xx/5xx with`OperationOutcome`; processing is atomic. |
 | `batch` | HTTP 200 with`Bundle.type=batch-response` | Each entry carries its own result and may carry an entry-level`OperationOutcome`. |
 
-### Common search parameters
+#### Common search parameters
 
 These searches are declared once at the REST level and apply across the resource set. Resource-specific searches are listed in the resource matrix below.
 
@@ -78,7 +78,7 @@ These searches are declared once at the REST level and apply across the resource
 | `_lastUpdated` | `date` | Supports incremental synchronisation using`meta.lastUpdated`. |
 | `_profile` | `uri` | Search by profile assertion in`Resource.meta.profile`. |
 
-### Resource capability matrix
+#### Resource capability matrix
 
 Every resource below also supports the common interactions shown above, literal and logical reference policies, versioned update behaviour, conditional create/read/update/delete as declared in the computable CapabilityStatement, and `$validate`.
 
@@ -124,11 +124,11 @@ Every resource below also supports the common interactions shown above, literal 
 | `OperationDefinition` | Base FHIR resource | `url (uri)``code (token)``status (token)` | `$validate`— HTTP 200 with`OperationOutcome`validation result |
 | `CapabilityStatement` | Base FHIR resource | `url (uri)``name (string)``status (token)` | `$validate`— HTTP 200 with`OperationOutcome`validation result`$implements`— HTTP 200 with OperationOutcome containing no issue of severity error or fatal when the requested capabilities are implementedDefinition:`http://hl7.org/fhir/OperationDefinition/CapabilityStatement-implements` |
 
-### OperationOutcome
+#### OperationOutcome
 
 A FHIR `OperationOutcome` communicates issues identified during an interaction or operation. Each `issue` SHALL contain `severity` and `code`. Servers SHOULD provide `details`, `diagnostics`, and `expression` where useful to developers.
 
-#### Severity and successful outcomes
+##### Severity and successful outcomes
 
 FHIR R4 defines four `issue.severity` values. **Success is an interaction outcome, not an OperationOutcome severity.**
 
@@ -145,7 +145,7 @@ FHIR R4 defines four `issue.severity` values. **Success is an interaction outcom
   * Successful interaction or operation;**not a FHIR severity code**.: Informational issue unrelated to success or failure.
   * Represent using the applicable HTTP`2xx`status and the response defined for the interaction or`OperationDefinition`.: No corrective action is normally required.
 
-#### Common issue types
+##### Common issue types
 
 `OperationOutcome.issue.code` SHALL use a FHIR R4 `IssueType`. Commonly applicable codes are summarised below; implementations MAY use any appropriate code from the required FHIR R4 IssueType value set.
 
@@ -173,19 +173,19 @@ FHIR R4 defines four `issue.severity` values. **Success is an interaction outcom
 
 Developers SHOULD make issues actionable: use `details` for a specific description, `diagnostics` for technical information, and `expression` to identify the affected element or parameter using FHIRPath.
 
-### Search behaviour
+#### Search behaviour
 
 Search success returns HTTP 200 with `Bundle.type=searchset`. Servers SHALL use paging when required and SHALL enforce authorisation, purpose limitation, and appropriate result limits for broad or population-level searches. Servers SHALL NOT apply undocumented hidden filters. Search failures SHALL return an appropriate HTTP 4xx/5xx response with `OperationOutcome`.
 
-### Operations and OperationDefinition
+#### Operations and OperationDefinition
 
 The operation names listed above are computable through `CapabilityStatement.rest.resource.operation`. The referenced `OperationDefinition` is authoritative for operation scope, input parameters, output parameters, cardinalities, and data types. Successful operation execution returns the resource or `Parameters`/`OperationOutcome` defined by that OperationDefinition. Failure to execute an operation SHALL return an appropriate HTTP 4xx/5xx response with `OperationOutcome`.
 
-### Security and deletion
+#### Security and deletion
 
 Production systems SHALL authenticate and authorise access according to Nigeria Core security policy and applicable governance. Sandbox and Connectathon deployments MAY use simplified authentication where approved and SHALL use synthetic, anonymised, pseudonymised, or otherwise authorised test data. Declaring `delete` does not require unsafe physical erasure. A server MAY reject deletion of protected clinical, registry, claims, program, provenance, or audit-relevant information and SHALL explain the rejection using `OperationOutcome`.
 
-### Runtime conformance
+#### Runtime conformance
 
 The runtime CapabilityStatement returned by `GET [base]/metadata` SHALL describe the capabilities actually enabled on the deployment. A server claiming this national requirements statement SHOULD include the canonical for `NgCoreServerRequirements` in `CapabilityStatement.instantiates`.
 

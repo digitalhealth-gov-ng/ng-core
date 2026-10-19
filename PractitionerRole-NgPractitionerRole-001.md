@@ -8,13 +8,16 @@
 
 Profile: [NG PractitionerRole](StructureDefinition-ng-practitioner-role.md)
 
-**period**: 2024-01-01 --> (ongoing)
+Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231): Obstetrician / ANC Clinician at Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)
 
-**practitioner**: [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md)
+-------
 
-**organization**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
-
-**code**: Obstetrician / ANC Clinician
+| | |
+| :--- | :--- |
+| Valid Period: | 2024-01-01 --> (ongoing) |
+| Practitioner: | [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md) |
+| Organization: | [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md) |
+| Role: | Obstetrician / ANC Clinician |
 
 
 

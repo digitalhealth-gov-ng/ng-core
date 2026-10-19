@@ -10,7 +10,7 @@ Last updated: 2025-10-21 09:59:00+0100
 
 Profile: [NG Patient](StructureDefinition-ng-patient.md)
 
-Eko Okon Female, DoB: 1992-06-18 ( mobile)
+Eko Okon Female, DoB: 1992-06-18 ( mobile: NgMobileNumber#08070001234)
 
 -------
 

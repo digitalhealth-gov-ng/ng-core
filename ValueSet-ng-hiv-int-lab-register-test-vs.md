@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-test-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivIntLabRegisterTestVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.92 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.74 | |
 
  
 Test types represented by printed columns A16–A21. 
@@ -49,7 +49,7 @@ Test types represented by printed columns A16–A21.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-test-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.92"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.74"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabRegisterTestVS",

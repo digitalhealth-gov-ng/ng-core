@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBPresumptiveRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgTBPresumptiveRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.79 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgTBPresumptiveRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.13 | |
 
  
 Logical model for the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/TB 01 Presumptive TB Register for drug-susceptible and drug-resistant tuberculosis. One model instance represents one facility register reporting period and contains repeatable client entries covering registration, presumptive-TB classification, referral source, specimen processing, diagnostic investigations, HIV activities, investigation outcome and linkage to TB treatment. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgTBPresumptiveRegis
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBPresumptiveRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.79"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.13"
   }],
   "version" : "0.0.0",
   "name" : "NgTBPresumptiveRegister",
   "title" : "NG TB Presumptive Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

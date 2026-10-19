@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-tpt-outcome-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivArtRegisterTptOutcomeCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.27 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.25 | |
 
  
 TB preventive-therapy outcome codes printed in column A22 of the National ART Register. 
@@ -30,7 +30,7 @@ TB preventive-therapy outcome codes printed in column A22 of the National ART Re
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-art-register-tpt-outcome-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.27"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.25"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtRegisterTptOutcomeCS",

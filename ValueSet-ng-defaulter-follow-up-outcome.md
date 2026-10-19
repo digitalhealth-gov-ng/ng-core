@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-defaulter-follow-up-outcome | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NGDefaulterFollowUpOutcomeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.15 | |
+| Draft as of 2026-10-17 | *Computable Name*:NGDefaulterFollowUpOutcomeVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.14 | |
 
  
 Outcomes of immunization defaulter follow-up activities. 
@@ -51,14 +51,14 @@ No formal definition provided for this value set
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-defaulter-follow-up-outcome",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.15"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.14"
   }],
   "version" : "0.0.0",
   "name" : "NGDefaulterFollowUpOutcomeVS",
   "title" : "Nigeria Defaulter Follow-up Outcomes",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

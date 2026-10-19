@@ -10,13 +10,13 @@ Profile: [NG Claim Coverage](StructureDefinition-ng-coverage.md)
 
 **status**: Active
 
-**subscriber**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subscriber**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
-**beneficiary**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**beneficiary**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **period**: 2025-01-01 --> 2025-12-31
 
-**payor**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+**payor**: [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
 
 
 

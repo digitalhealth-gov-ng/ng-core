@@ -8,15 +8,15 @@
 
 Profile: [NG RelatedPerson](StructureDefinition-ng-related-person.md)
 
-**patient**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)](Patient-NgPatient-003.md)
+Ibrahim Abdullahi - brother
 
-**relationship**: brother
+-------
 
-**name**: Ibrahim Abdullahi 
-
-**gender**: Male
-
-**birthDate**: 2015-07-12
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Gender: | Male | Date of Birth: | 2015-07-12 |
+| Patient: | [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)](Patient-NgPatient-003.md) | | |
+| Relationship: | brother | | |
 
 
 

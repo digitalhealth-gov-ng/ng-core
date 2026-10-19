@@ -139,10 +139,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -153,7 +154,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -171,10 +172,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -251,7 +252,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>These profiles provide the common identity, provider, organizational, and service-delivery context used by immunization artefacts.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -287,7 +288,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>These profiles represent the principal clinical and service-delivery information required for immunization workflows.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -337,7 +338,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h3 id="questionnaire-profile">Questionnaire Profile</h3>
 
 <p>All immunization programme forms conform to the
-<a href="StructureDefinition-ng-immunization-questionnaire.html">NG Immunization Questionnaire Profile</a>.
+<a href="StructureDefinition-ng-imm-questionnaire.html">NG Immunization Questionnaire Profile</a>.
 The profile establishes the minimum metadata, item structure, stable link identifiers,
 terminology bindings and publication requirements used across immunization forms.</p>
 
@@ -345,7 +346,7 @@ terminology bindings and publication requirements used across immunization forms
 
 <p>The following computable Questionnaires support immunization programme workflows:</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Questionnaire</th>
@@ -354,32 +355,28 @@ terminology bindings and publication requirements used across immunization forms
   </thead>
   <tbody>
     <tr>
-      <td><a href="Questionnaire-ng-imm-facility-registration-form.html">Facility Registration Form</a></td>
+      <td><a href="Questionnaire-ng-imm-facility-reg-questionnaire.html">Facility Registration Form</a></td>
       <td>Registers organizations and locations providing immunization services.</td>
     </tr>
     <tr>
-      <td><a href="Questionnaire-ng-imm-client-registration-form.html">Client Registration Form</a></td>
+      <td><a href="Questionnaire-ng-imm-client-reg-questionnaire.html">Client Registration Form</a></td>
       <td>Captures client demographics, identifiers, caregiver details and residence information.</td>
     </tr>
     <tr>
-      <td><a href="Questionnaire-ng-imm-updating-client-record-form.html">Updating Client Record Form</a></td>
+      <td><a href="Questionnaire-ng-imm-client-update-questionnaire.html">Updating Client Record Form</a></td>
       <td>Updates client demographic, contact and relevant clinical information.</td>
     </tr>
     <tr>
-      <td><a href="Questionnaire-ng-imm-administer-vaccine-form.html">Administer Vaccine Form</a></td>
+      <td><a href="Questionnaire-ng-imm-vaccine-admin-questionnaire.html">Administer Vaccine Form</a></td>
       <td>Records vaccine administration, dose, batch, vaccinator, facility and next-dose information.</td>
     </tr>
     <tr>
-      <td><a href="Questionnaire-ng-imm-manage-aefi-form.html">Manage AEFI Form</a></td>
+      <td><a href="Questionnaire-ng-imm-manage-aefi-questionnaire.html">Manage AEFI Form</a></td>
       <td>Records and manages adverse events following immunization.</td>
     </tr>
     <tr>
-      <td><a href="Questionnaire-ng-imm-defaulter-tracking-form.html">Defaulter Tracking Form</a></td>
+      <td><a href="Questionnaire-ng-defaulter-tracker-questionnaire.html">Defaulter Tracking Form</a></td>
       <td>Supports identification, tracing and follow-up of clients who missed scheduled doses.</td>
-    </tr>
-    <tr>
-      <td><a href="Questionnaire-ng-imm-generate-report-form.html">Generate Report Form</a></td>
-      <td>Captures the parameters required to generate immunization programme reports.</td>
     </tr>
   </tbody>
 </table>
@@ -395,11 +392,30 @@ terminology bindings and publication requirements used across immunization forms
   <li>Extraction of Questionnaire responses into clinical or administrative resources <strong>SHOULD</strong> follow the mappings published with the Questionnaire.</li>
 </ul>
 
+<h4 id="questionnaires-1">Questionnaires</h4>
+
+<p>The following computable Reports support immunization programme workflows:</p>
+
+<table class="grid">
+  <thead>
+    <tr>
+      <th>Report</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Immunization Report</td>
+      <td>Captures the parameters required to generate immunization programme reports.</td>
+    </tr>
+  </tbody>
+</table>
+
 <h3 id="extension-definitions">Extension Definitions</h3>
 
 <p>Extensions listed here are part of the immunization conformance surface. Implementers <strong>SHALL</strong> use the published extension URL and value type and <strong>SHALL NOT</strong> redefine the same meaning under a different local URL.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Extension</th>
@@ -426,7 +442,7 @@ terminology bindings and publication requirements used across immunization forms
 
 <p>The following ValueSets define controlled terminology for immunization-specific data elements. Required and extensible bindings <strong>SHALL</strong> be applied as defined by the consuming profile.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>ValueSet</th>
@@ -439,7 +455,7 @@ terminology bindings and publication requirements used across immunization forms
       <td>Nationally recognized vaccines, vaccine products, antigens, or vaccine groupings.</td>
     </tr>
     <tr>
-      <td><a href="ValueSet-ng-immunization-clinical-status-vs.html">NgImmunizationClinicalStatusVS</a></td>
+      <td><a href="ValueSet-ng-imm-clinical-status-vs.html">NgImmunizationClinicalStatusVS</a></td>
       <td>Clinical or workflow status applicable to an immunization event or assessment.</td>
     </tr>
     <tr>
@@ -457,7 +473,7 @@ terminology bindings and publication requirements used across immunization forms
 
 <p>Administrative ValueSets support identity, facility, geography, ownership, relationship, and client-identification requirements.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>ValueSet</th>
@@ -504,7 +520,7 @@ terminology bindings and publication requirements used across immunization forms
 
 <p>ConceptMaps support translation between local vaccine terminology and external classifications. A translation <strong>SHALL NOT</strong> be treated as equivalent unless the relationship stated in the <code class="language-plaintext highlighter-rouge">ConceptMap</code> supports equivalence.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>ConceptMap</th>
@@ -551,7 +567,7 @@ terminology bindings and publication requirements used across immunization forms
 
 <p>These profiles support document-based exchange and the communication of medication or vaccination history.</p>
 
-<table>
+<table class="grid">
   <thead>
     <tr>
       <th>Artefact</th>
@@ -607,7 +623,7 @@ terminology bindings and publication requirements used across immunization forms
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

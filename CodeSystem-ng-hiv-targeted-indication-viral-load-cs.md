@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-targeted-indication-viral-load-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivTargetedIndicationViralLoadCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.75 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivTargetedIndicationViralLoadCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.60 | |
 
  
 Codes used for representing targeted indication for viral load. 
@@ -30,14 +30,14 @@ Codes used for representing targeted indication for viral load.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-targeted-indication-viral-load-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.75"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.60"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTargetedIndicationViralLoadCS",
   "title" : "NG HIV Targeted Indication Viral Load",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

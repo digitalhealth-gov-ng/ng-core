@@ -17,16 +17,15 @@
       <sch:assert test="count(f:subject[x]) &lt;= 0">subject[x]: maximum cardinality of 'subject[x]' is 0</sch:assert>
       <sch:assert test="count(f:publisher) &gt;= 1">publisher: minimum cardinality of 'publisher' is 1</sch:assert>
       <sch:assert test="count(f:jurisdiction) &lt;= 1">jurisdiction: maximum cardinality of 'jurisdiction' is 1</sch:assert>
-      <sch:assert test="count(f:purpose) &lt;= 0">purpose: maximum cardinality of 'purpose' is 0</sch:assert>
       <sch:assert test="count(f:usage) &lt;= 0">usage: maximum cardinality of 'usage' is 0</sch:assert>
       <sch:assert test="count(f:copyright) &lt;= 0">copyright: maximum cardinality of 'copyright' is 0</sch:assert>
-      <sch:assert test="count(f:topic) &lt;= 0">topic: maximum cardinality of 'topic' is 0</sch:assert>
+      <sch:assert test="count(f:topic) &lt;= 1">topic: maximum cardinality of 'topic' is 1</sch:assert>
       <sch:assert test="count(f:author) &lt;= 1">author: maximum cardinality of 'author' is 1</sch:assert>
       <sch:assert test="count(f:editor) &lt;= 0">editor: maximum cardinality of 'editor' is 0</sch:assert>
       <sch:assert test="count(f:reviewer) &lt;= 1">reviewer: maximum cardinality of 'reviewer' is 1</sch:assert>
       <sch:assert test="count(f:endorser) &lt;= 1">endorser: maximum cardinality of 'endorser' is 1</sch:assert>
       <sch:assert test="count(f:relatedArtifact) &lt;= 0">relatedArtifact: maximum cardinality of 'relatedArtifact' is 0</sch:assert>
-      <sch:assert test="count(f:library) &lt;= 0">library: maximum cardinality of 'library' is 0</sch:assert>
+      <sch:assert test="count(f:library) &lt;= 1">library: maximum cardinality of 'library' is 1</sch:assert>
       <sch:assert test="count(f:compositeScoring) &lt;= 0">compositeScoring: maximum cardinality of 'compositeScoring' is 0</sch:assert>
       <sch:assert test="count(f:type) &lt;= 0">type: maximum cardinality of 'type' is 0</sch:assert>
       <sch:assert test="count(f:riskAdjustment) &lt;= 0">riskAdjustment: maximum cardinality of 'riskAdjustment' is 0</sch:assert>

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-pregnancy-place-of-delivery-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgPregnancyPlaceOfDeliveryVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.175 | |
+| Active as of 2026-10-17 | *Computable Name*:NgPregnancyPlaceOfDeliveryVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.135 | |
 
  
 Codes used for representing place of delivery. 
@@ -49,14 +49,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-pregnancy-place-of-delivery-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.175"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.135"
   }],
   "version" : "0.0.0",
   "name" : "NgPregnancyPlaceOfDeliveryVS",
   "title" : "Place Of Delivery",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

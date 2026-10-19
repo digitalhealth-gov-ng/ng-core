@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-medicine-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetMedicineVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.114 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.90 | |
 
  
 All fixed medicine products represented by columns W24–W71. 
@@ -49,7 +49,7 @@ All fixed medicine products represented by columns W24–W71.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-pharmacy-worksheet-medicine-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.114"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.90"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetMedicineVS",

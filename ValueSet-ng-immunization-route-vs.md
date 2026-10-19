@@ -9,19 +9,17 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-immunization-route-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NGImmunizationRouteVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.160 | |
+| Active as of 2026-10-17 | *Computable Name*:NGImmunizationRouteVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.120 | |
 
  
 Vaccine Route 
 
  **References** 
 
-This value set is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
+* [NG Immunization Vaccine Administration Questionnaire](Questionnaire-ng-imm-vaccine-admin-questionnaire.md)
 
 ### Logical Definition (CLD)
-
-No formal definition provided for this value set
 
  
 
@@ -51,14 +49,14 @@ No formal definition provided for this value set
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-immunization-route-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.160"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.120"
   }],
   "version" : "0.0.0",
   "name" : "NGImmunizationRouteVS",
   "title" : "NG-Imm Vaccine Route VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",
@@ -74,7 +72,12 @@ No formal definition provided for this value set
       "code" : "NG",
       "display" : "Nigeria"
     }]
-  }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-imm-route-admin-cs"
+    }]
+  }
 }
 
 ```

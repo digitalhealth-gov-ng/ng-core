@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-monthly-crag-result-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-29 | *Computable Name*:NgHivArtMonthlyCragResultVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.34 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.31 | |
 
  
 Serum CrAg result categories used under ART20. 
@@ -49,7 +49,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-art-monthly-crag-result-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.34"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.31"
   }],
   "version" : "0.0.0",
   "name" : "NgHivArtMonthlyCragResultVS",

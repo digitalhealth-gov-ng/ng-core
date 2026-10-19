@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-pregnancies-coutcome-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgPregnanciesOutcomeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.172 | |
+| Active as of 2026-10-17 | *Computable Name*:NgPregnanciesOutcomeVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.132 | |
 | **Copyright/Legal**: This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc | |
 
  
@@ -53,14 +53,14 @@ IPS Pregnancies Outcome
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-pregnancies-coutcome-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.172"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.132"
   }],
   "version" : "0.0.0",
   "name" : "NgPregnanciesOutcomeVS",
   "title" : "Pregnancy Outcome - IPS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

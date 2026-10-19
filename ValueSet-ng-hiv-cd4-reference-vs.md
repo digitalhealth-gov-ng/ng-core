@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-cd4-reference-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-27 | *Computable Name*:NgHivCd4ReferenceVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.55 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.49 | |
 
  
 CD4 threshold categories used on the Nigeria HIV Care/ART Card. 
@@ -50,7 +50,7 @@ CD4 threshold categories used on the Nigeria HIV Care/ART Card.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-cd4-reference-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.55"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.49"
   }],
   "version" : "0.0.0",
   "name" : "NgHivCd4ReferenceVS",

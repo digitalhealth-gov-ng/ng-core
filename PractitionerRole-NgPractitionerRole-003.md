@@ -8,13 +8,18 @@
 
 Profile: [NG PractitionerRole](StructureDefinition-ng-practitioner-role.md)
 
-**period**: 2023-03-15 --> (ongoing)
+Hauwa Garba (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#CHEW-12347): Device Operator (CHEW), Community Health Extension Worker at Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)
 
-**practitioner**: [Practitioner Hauwa Garba ](Practitioner-NgPractitioner-003.md)
+-------
 
-**organization**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
-
-**code**: Device Operator (CHEW), Community Health Extension Worker
+| | |
+| :--- | :--- |
+| Valid Period: | 2023-03-15 --> (ongoing) |
+| Practitioner: | [Hauwa Garba (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#CHEW-12347)](Practitioner-NgPractitioner-003.md) |
+| Organization: | [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md) |
+| Role: | * Device Operator (CHEW)
+* Community Health Extension Worker
+ |
 
 
 

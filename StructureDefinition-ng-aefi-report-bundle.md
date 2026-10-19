@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-aefi-report-bundle | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgAefiReportBundle |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.9 | |
+| Active as of 2026-10-17 | *Computable Name*:NgAefiReportBundle |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.16 | |
 
  
 Minimal transaction bundle to report an AEFI with Patient, Immunization, AdverseEvent, and supporting data. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-aefi-report-bundl
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-aefi-report-bundle",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.9"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.16"
   }],
   "version" : "0.0.0",
   "name" : "NgAefiReportBundle",
   "title" : "Bundle NG AEFI Report",
   "status" : "active",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

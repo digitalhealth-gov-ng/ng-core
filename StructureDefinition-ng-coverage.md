@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-coverage | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgCoverage |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.21 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgCoverage |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.28 | |
 
  
 A profile capturing a patient's insurance coverage details. 
@@ -41,13 +41,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-coverage.csv), [E
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-coverage",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.21"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.28"
   }],
   "version" : "0.0.0",
   "name" : "NgCoverage",
   "title" : "NG Claim Coverage",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

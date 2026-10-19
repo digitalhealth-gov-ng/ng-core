@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-viral-load-category-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivIntLabRegisterViralLoadCategoryVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.93 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.75 | |
 
  
 HIV viral-load result categories represented by columns A34–A36. 
@@ -49,7 +49,7 @@ HIV viral-load result categories represented by columns A34–A36.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-register-viral-load-category-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.93"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.75"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabRegisterViralLoadCategoryVS",

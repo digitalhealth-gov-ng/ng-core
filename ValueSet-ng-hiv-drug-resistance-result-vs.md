@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-drug-resistance-result-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-27 | *Computable Name*:NgHivDrugResistanceResultVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.63 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.53 | |
 
  
 Drug-resistance result codes used on the Nigeria HIV Care/ART Card. 
@@ -49,7 +49,7 @@ Drug-resistance result codes used on the Nigeria HIV Care/ART Card.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-drug-resistance-result-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.63"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.53"
   }],
   "version" : "0.0.0",
   "name" : "NgHivDrugResistanceResultVS",

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-int-lab-form-questionnaire | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivIntLabFormQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.4 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.6 | |
 
  
 Questionnaire representing the Nigeria HIV Integrated Laboratory Order and Result Form revised November 2025. 
@@ -29,7 +29,7 @@ Questionnaire representing the Nigeria HIV Integrated Laboratory Order and Resul
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-int-lab-form-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.4"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.6"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabFormQuestionnaire",

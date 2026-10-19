@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-facility-type-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgFacilityTypeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.20 | |
+| Active as of 2026-10-17 | *Computable Name*:NgFacilityTypeVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.19 | |
 
  
 Classification of Nigerian health facilities 
@@ -18,7 +18,8 @@ Classification of Nigerian health facilities
  **References** 
 
 * [NG Location](StructureDefinition-ng-location.md)
-* [NG Immunization Facility Registration Form](Questionnaire-ng-imm-facility-registration-form.md)
+* [NG Immunization Facility Registration Questionnaire](Questionnaire-ng-imm-facility-reg-questionnaire.md)
+* [NG Immunization Vaccine Administration Questionnaire](Questionnaire-ng-imm-vaccine-admin-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -50,14 +51,14 @@ Classification of Nigerian health facilities
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-facility-type-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.20"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.19"
   }],
   "version" : "0.0.0",
   "name" : "NgFacilityTypeVS",
   "title" : "NG HealthFacility Type VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

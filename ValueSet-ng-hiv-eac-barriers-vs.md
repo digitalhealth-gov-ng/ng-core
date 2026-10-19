@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-barriers-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivEacBarriersVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.68 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.55 | |
 
  
 Barriers to ART adherence recorded during Enhanced Adherence Counselling. 
@@ -49,7 +49,7 @@ Barriers to ART adherence recorded during Enhanced Adherence Counselling.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-barriers-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.68"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.55"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacBarriersVS",

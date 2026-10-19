@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-encounter-type-for-entry-from-outside-facility-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgHivEncounterTypeForEntryFromOutsideFacilityCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.48 | |
+| Active as of 2026-10-17 | *Computable Name*:NgHivEncounterTypeForEntryFromOutsideFacilityCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.38 | |
 
  
 Code used for indicating that an encounter was captured to represent an entry point from outside the facility. 
@@ -30,14 +30,14 @@ Code used for indicating that an encounter was captured to represent an entry po
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-encounter-type-for-entry-from-outside-facility-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.48"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.38"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEncounterTypeForEntryFromOutsideFacilityCS",
   "title" : "Encounter Type Code For Entry From Outside Facility",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

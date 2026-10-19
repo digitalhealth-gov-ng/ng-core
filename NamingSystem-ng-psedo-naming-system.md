@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/NamingSystem/ng-psedo-naming-system | *Version*:0.0.0 |
 | Draft as of 2026-08-16 | *Computable Name*:NgPseudoNumber |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.31.11 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.31.12 | |
 
  
 Namespace for Pseudo used in Nigeria Core. 

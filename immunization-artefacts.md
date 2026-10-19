@@ -38,7 +38,7 @@ These profiles represent the principal clinical and service-delivery information
 
 ### Questionnaire Profile
 
-All immunization programme forms conform to the [NG Immunization Questionnaire Profile](StructureDefinition-ng-immunization-questionnaire.md). The profile establishes the minimum metadata, item structure, stable link identifiers, terminology bindings and publication requirements used across immunization forms.
+All immunization programme forms conform to the [NG Immunization Questionnaire Profile](StructureDefinition-ng-imm-questionnaire.md). The profile establishes the minimum metadata, item structure, stable link identifiers, terminology bindings and publication requirements used across immunization forms.
 
 #### Questionnaires
 
@@ -46,13 +46,12 @@ The following computable Questionnaires support immunization programme workflows
 
 | | |
 | :--- | :--- |
-| [Facility Registration Form](Questionnaire-ng-imm-facility-registration-form.md) | Registers organizations and locations providing immunization services. |
-| [Client Registration Form](Questionnaire-ng-imm-client-registration-form.md) | Captures client demographics, identifiers, caregiver details and residence information. |
-| [Updating Client Record Form](Questionnaire-ng-imm-updating-client-record-form.md) | Updates client demographic, contact and relevant clinical information. |
-| [Administer Vaccine Form](Questionnaire-ng-imm-administer-vaccine-form.md) | Records vaccine administration, dose, batch, vaccinator, facility and next-dose information. |
-| [Manage AEFI Form](Questionnaire-ng-imm-manage-aefi-form.md) | Records and manages adverse events following immunization. |
-| [Defaulter Tracking Form](Questionnaire-ng-imm-defaulter-tracking-form.md) | Supports identification, tracing and follow-up of clients who missed scheduled doses. |
-| [Generate Report Form](Questionnaire-ng-imm-generate-report-form.md) | Captures the parameters required to generate immunization programme reports. |
+| [Facility Registration Form](Questionnaire-ng-imm-facility-reg-questionnaire.md) | Registers organizations and locations providing immunization services. |
+| [Client Registration Form](Questionnaire-ng-imm-client-reg-questionnaire.md) | Captures client demographics, identifiers, caregiver details and residence information. |
+| [Updating Client Record Form](Questionnaire-ng-imm-client-update-questionnaire.md) | Updates client demographic, contact and relevant clinical information. |
+| [Administer Vaccine Form](Questionnaire-ng-imm-vaccine-admin-questionnaire.md) | Records vaccine administration, dose, batch, vaccinator, facility and next-dose information. |
+| [Manage AEFI Form](Questionnaire-ng-imm-manage-aefi-questionnaire.md) | Records and manages adverse events following immunization. |
+| [Defaulter Tracking Form](Questionnaire-ng-defaulter-tracker-questionnaire.md) | Supports identification, tracing and follow-up of clients who missed scheduled doses. |
 
 #### Questionnaire Responses
 
@@ -62,6 +61,14 @@ The following computable Questionnaires support immunization programme workflows
 * Coded answers **SHALL** use the bound terminology where a binding is defined.
 * Systems **SHOULD** retain the Questionnaire version used to collect each response.
 * Extraction of Questionnaire responses into clinical or administrative resources **SHOULD** follow the mappings published with the Questionnaire.
+
+#### Questionnaires
+
+The following computable Reports support immunization programme workflows:
+
+| | |
+| :--- | :--- |
+| Immunization Report | Captures the parameters required to generate immunization programme reports. |
 
 ### Extension Definitions
 
@@ -80,7 +87,7 @@ The following ValueSets define controlled terminology for immunization-specific 
 | | |
 | :--- | :--- |
 | [NgVaccineLocalVS](ValueSet-ng-vaccine-local-vs.md) | Nationally recognized vaccines, vaccine products, antigens, or vaccine groupings. |
-| [NgImmunizationClinicalStatusVS](ValueSet-ng-immunization-clinical-status-vs.md) | Clinical or workflow status applicable to an immunization event or assessment. |
+| [NgImmunizationClinicalStatusVS](ValueSet-ng-imm-clinical-status-vs.md) | Clinical or workflow status applicable to an immunization event or assessment. |
 | [NgSiblingHealthStatusVS](ValueSet-ng-sibling-health-status-vs.md) | Permitted coded values for sibling health-status information. |
 | [NGImmunizationSessionTypeVS](ValueSet-ng-immunization-session-type-vs.md) | Types of immunization sessions, including fixed, outreach, mobile, campaign, or other nationally defined sessions. |
 

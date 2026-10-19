@@ -25,11 +25,11 @@ Profile: [NG Device](StructureDefinition-ng-device.md)
 
 **type**: Pulse oximeter
 
-**patient**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**patient**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
-**owner**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+**owner**: [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
 
-**location**: [Location Asokoro OPD](Location-NgLocation-001.md)
+**location**: [Asokoro OPD (Secondary Hospital)](Location-NgLocation-001.md)
 
 
 

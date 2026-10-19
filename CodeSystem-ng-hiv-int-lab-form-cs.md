@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-int-lab-form-cs | *Version*:0.0.0 |
 | Active as of 2026-07-28 | *Computable Name*:NgHivIntLabFormCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.54 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.42 | |
 
  
 Local coded answer concepts transcribed or inferred from the Nigeria HIV Integrated Laboratory Order and Result Form revised November 2025. 
@@ -42,7 +42,7 @@ Local coded answer concepts transcribed or inferred from the Nigeria HIV Integra
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-int-lab-form-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.54"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.42"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabFormCS",

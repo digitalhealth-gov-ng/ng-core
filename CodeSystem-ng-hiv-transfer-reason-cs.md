@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-transfer-reason-cs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivTransferReasonCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.84 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.69 | |
 
  
 Reasons for transferring a client between HIV treatment sites, transcribed from the November 2025 HIV Care and Treatment Transfer Form. 
@@ -30,7 +30,7 @@ Reasons for transferring a client between HIV treatment sites, transcribed from 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-transfer-reason-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.84"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.69"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTransferReasonCS",

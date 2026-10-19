@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLocalToWHOHiv | *Version*:0.0.0 |
 | Active as of 2026-08-15 | *Computable Name*:NgHivLocalToWHOHiv |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.9 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.5 | |
 
  
 Directional mapping from selected Nigeria HIV local programme concepts to WHO SMART HIV 1.0.0 concepts. 
@@ -26,7 +26,7 @@ Directional mapping from selected Nigeria HIV local programme concepts to WHO SM
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLocalToWHOHiv",
   "identifier" : {
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.9"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.5"
   },
   "version" : "0.0.0",
   "name" : "NgHivLocalToWHOHiv",

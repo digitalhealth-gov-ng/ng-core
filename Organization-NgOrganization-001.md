@@ -8,19 +8,19 @@
 
 Profile: [NG Organization](StructureDefinition-ng-organization.md)
 
-**NG Owner of Facility**: Public Health Institution Location
+Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)
 
-**identifier**: `https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs`/HOSPITAL1234
+-------
 
-**active**: true
-
-**type**: Secondary Hospital
-
-**name**: Asokoro District Hospital
-
-**telecom**: [+234-800-111-2222](tel:+234-800-111-2222), [info@asokorodh.example.ng](mailto:info@asokorodh.example.ng)
-
-**address**: Plot 12, Yakubu Gowon Crescent, Asokoro Abuja FC 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Secondary Hospital |
+| Contact Detail | * [+234-800-111-2222](tel:+234-800-111-2222)
+* [info@asokorodh.example.ng](mailto:info@asokorodh.example.ng)
+* Plot 12, Yakubu Gowon Crescent, Asokoro Abuja FC 
+ |
+| [NG Owner of Facility](StructureDefinition-ng-organization-owner.md) | Public Health Institution Location |
 
 
 

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-adult-art-medication-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivAdultArtMedicationVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.23 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.21 | |
 
  
 Adult ART medicine products and strengths listed on the Nigeria Combined Pharmacy Order Form. 
@@ -49,7 +49,7 @@ Adult ART medicine products and strengths listed on the Nigeria Combined Pharmac
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-adult-art-medication-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.23"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.21"
   }],
   "version" : "0.0.0",
   "name" : "NgHivAdultArtMedicationVS",

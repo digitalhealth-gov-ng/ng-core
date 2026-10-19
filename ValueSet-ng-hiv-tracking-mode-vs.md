@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-mode-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingModeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.148 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.109 | |
 
  
 Tracking modes permitted in T19–T23. 
@@ -49,7 +49,7 @@ Tracking modes permitted in T19–T23.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-mode-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.148"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.109"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingModeVS",

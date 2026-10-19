@@ -14,11 +14,11 @@ Profile: [NG Immunization](StructureDefinition-ng-immunization.md)
 
 **vaccineCode**: Pentavalent 1
 
-**patient**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)](Patient-NgPatient-003.md)
+**patient**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)](Patient-NgPatient-003.md)
 
 **occurrence**: 2025-09-10 10:00:00+0100
 
-**manufacturer**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+**manufacturer**: [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
 
 **lotNumber**: PENTA25-0001
 
@@ -35,7 +35,7 @@ Profile: [NG Immunization](StructureDefinition-ng-immunization.md)
 | | |
 | :--- | :--- |
 | - | **Actor** |
-| * | [Practitioner Hauwa Garba ](Practitioner-NgPractitioner-003.md) |
+| * | [Hauwa Garba (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#CHEW-12347)](Practitioner-NgPractitioner-003.md) |
 
 ### ProtocolApplieds
 
@@ -62,7 +62,7 @@ Profile: [NG Immunization](StructureDefinition-ng-immunization.md)
   "status" : "completed",
   "vaccineCode" : {
     "coding" : [{
-      "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local",
+      "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs",
       "code" : "IMMZ.Z.DE4",
       "display" : "Pentavalent 1"
     }]

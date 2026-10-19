@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBCentralRegister | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgTBCentralRegister |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.75 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgTBCentralRegister |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.9 | |
 
  
 Logical model for the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/TB 08 Local Government Area/Health Facility Tuberculosis Central Register. One model instance represents a TB central register and contains repeatable patient entries covering registration, treatment initiation, disease classification, referral, bacteriological monitoring, treatment outcome and TB/HIV activities. 
@@ -40,13 +40,13 @@ Other representations of profile: [CSV](StructureDefinition-NgTBCentralRegister.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBCentralRegister",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.75"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.9"
   }],
   "version" : "0.0.0",
   "name" : "NgTBCentralRegister",
   "title" : "NG LGA/Health Facility Tuberculosis Central Register",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

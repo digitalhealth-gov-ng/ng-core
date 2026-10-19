@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-to-snomed-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgVaccineLibrarySnomedCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.108 | |
+| Active as of 2026-10-17 | *Computable Name*:NgVaccineLibrarySnomedCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.95 | |
 
  
 SNOMED-CT code Immunization.vaccineCode. Dose/order is not encoded in codes; use protocolApplied.doseNumber[x]. 
@@ -30,14 +30,14 @@ SNOMED-CT code Immunization.vaccineCode. Dose/order is not encoded in codes; use
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-to-snomed-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.108"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.95"
   }],
   "version" : "0.0.0",
   "name" : "NgVaccineLibrarySnomedCS",
   "title" : "NG IMMZ.D.DE4 Vaccine Library (SNOMED CT)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

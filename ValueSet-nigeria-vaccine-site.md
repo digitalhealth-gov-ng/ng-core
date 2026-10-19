@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/nigeria-vaccine-site | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NGImmunizationSiteVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.212 | |
+| Draft as of 2026-10-17 | *Computable Name*:NGImmunizationSiteVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.173 | |
 
  
 Vaccine Site 
@@ -51,14 +51,14 @@ No formal definition provided for this value set
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/nigeria-vaccine-site",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.212"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.173"
   }],
   "version" : "0.0.0",
   "name" : "NGImmunizationSiteVS",
   "title" : "NG-Imm Vaccine Site VS",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

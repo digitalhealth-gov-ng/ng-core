@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-contraindication-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgVaccineContraindicationVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.204 | |
+| Active as of 2026-10-17 | *Computable Name*:NgVaccineContraindicationVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.165 | |
 
  
 A set of standardized codes used to represent clinical conditions, diagnoses, or circumstances that serve as contraindications to the administration of one or more vaccines. 
@@ -18,6 +18,7 @@ A set of standardized codes used to represent clinical conditions, diagnoses, or
  **References** 
 
 * [NG Vaccine Contraindications](StructureDefinition-ng-vaccine-contraindications.md)
+* [NG Immunization Vaccine Administration Questionnaire](Questionnaire-ng-imm-vaccine-admin-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -49,14 +50,14 @@ A set of standardized codes used to represent clinical conditions, diagnoses, or
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-vaccine-contraindication-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.204"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.165"
   }],
   "version" : "0.0.0",
   "name" : "NgVaccineContraindicationVS",
   "title" : "NG Vaccine Contraindication VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

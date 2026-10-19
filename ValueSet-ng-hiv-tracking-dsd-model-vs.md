@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-dsd-model-vs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingDsdModelVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.146 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.107 | |
 
  
 DSD models permitted in T15. 
@@ -49,7 +49,7 @@ DSD models permitted in T15.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-tracking-dsd-model-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.146"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.107"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingDsdModelVS",

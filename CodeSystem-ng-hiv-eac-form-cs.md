@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-eac-form-cs | *Version*:0.0.0 |
 | Active as of 2026-07-28 | *Computable Name*:NgHivEacFormCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.44 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.34 | |
 
  
 Local coded answers transcribed from the Nigeria Enhanced Adherence Counselling Form for adherence assessment, adherence barriers, service interventions and intervention tools. 
@@ -33,7 +33,7 @@ Local coded answers transcribed from the Nigeria Enhanced Adherence Counselling 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-eac-form-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.44"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.34"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacFormCS",

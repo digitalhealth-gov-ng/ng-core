@@ -8,15 +8,18 @@
 
 Profile: [NG Provider Organization](StructureDefinition-ng-provider-organization.md)
 
-**active**: true
+Akure Central Hospital (Healthcare Provider)
 
-**type**: Healthcare Provider
+-------
 
-**name**: Akure Central Hospital
-
-**telecom**: [+2348030000000](tel:+2348030000000), [info@akurecentralhospital.example](mailto:info@akurecentralhospital.example)
-
-**address**: 25 Hospital Road Akure south ON 340001 Nigeria 
+| | |
+| :--- | :--- |
+| Active: | true |
+| Type: | Healthcare Provider |
+| Contact Detail | * [+2348030000000](tel:+2348030000000)
+* [info@akurecentralhospital.example](mailto:info@akurecentralhospital.example)
+* 25 Hospital Road Akure south ON 340001 Nigeria 
+ |
 
 
 

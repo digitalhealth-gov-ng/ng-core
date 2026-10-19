@@ -8,14 +8,14 @@
 
 Profile: [DiagnosticReport (IPS)](StructureDefinition-ng-diagnostic-report.md)
 
-## Full blood count 
+### Full blood count 
 
 | | |
 | :--- | :--- |
-| Subject | Kemi Adebayo Female, DoB: 1995-02-14 ( nin) |
+| Subject | Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012) |
 | Relevant Time | 2026-08-02 09:30:00+0100 |
 | Reported | 2026-08-02 11:00:00+0100 |
-| Performer | [Organization Kano Central Hospital Pharmacy](Organization-NgOrganization-002.md) |
+| Performer | [Kano Central Hospital Pharmacy (Hospital Department) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-12347)](Organization-NgOrganization-002.md) |
 
 **Report Details**
 

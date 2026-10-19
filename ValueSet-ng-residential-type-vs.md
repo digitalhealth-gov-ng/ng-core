@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-residential-type-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgResidentialTypeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.218 | |
+| Active as of 2026-10-17 | *Computable Name*:NgResidentialTypeVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.141 | |
 
  
 Codes used for representing patient residential type. 
@@ -49,14 +49,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-residential-type-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.218"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.141"
   }],
   "version" : "0.0.0",
   "name" : "NgResidentialTypeVS",
   "title" : "NG Residential Type",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

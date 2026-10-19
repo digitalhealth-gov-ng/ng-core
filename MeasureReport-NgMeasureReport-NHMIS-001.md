@@ -14,23 +14,20 @@ Profile: [NG Measure Report](StructureDefinition-ng-measure-report.md)
 
 **measure**: [NHMIS Monthly Outpatient Attendance Measure](Measure-NgMeasure-NHMIS-001.md)
 
-**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **date**: 2026-08-03 09:00:00+0100
 
-**reporter**: [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md)
+**reporter**: [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md)
 
 **period**: 2026-07-01 00:00:00+0100 --> 2026-07-31 23:59:59+0100
 
-> **group****code**: Total outpatient attendance
+### Groups
 
-### Populations
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Code** | **Count** |
-| * | Initial Population | 1247 |
-
+| | |
+| :--- | :--- |
+| - | **Code** |
+| * | Total outpatient attendance |
 
 
 
@@ -60,17 +57,7 @@ Profile: [NG Measure Report](StructureDefinition-ng-measure-report.md)
   "group" : [{
     "code" : {
       "text" : "Total outpatient attendance"
-    },
-    "population" : [{
-      "code" : {
-        "coding" : [{
-          "system" : "http://terminology.hl7.org/CodeSystem/measure-population",
-          "code" : "initial-population",
-          "display" : "Initial Population"
-        }]
-      },
-      "count" : 1247
-    }]
+    }
   }]
 }
 

@@ -16,11 +16,11 @@ Profile: [NG Claim](StructureDefinition-ng-claim.md)
 
 **use**: Claim
 
-**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**patient**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **created**: 2025-11-04 12:30:00+0000
 
-**provider**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+**provider**: [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
 
 **priority**: Normal
 
@@ -29,7 +29,7 @@ Profile: [NG Claim](StructureDefinition-ng-claim.md)
 | | | |
 | :--- | :--- | :--- |
 | - | **Type** | **Party** |
-| * | Provider | [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md) |
+| * | Provider | [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md) |
 
 ### Insurances
 

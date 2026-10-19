@@ -20,11 +20,11 @@ Profile: [NG Immunization](StructureDefinition-ng-immunization.md)
 
 **vaccineCode**: Tetanus Diphtheria
 
-**patient**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+**patient**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md)
 
 **occurrence**: 2025-11-04 09:10:00+0100
 
-**manufacturer**: [Organization Asokoro District Hospital](Organization-NgOrganization-001.md)
+**manufacturer**: [Asokoro District Hospital (Secondary Hospital) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HOSPITAL1234)](Organization-NgOrganization-001.md)
 
 **lotNumber**: TD25-0300
 
@@ -41,7 +41,7 @@ Profile: [NG Immunization](StructureDefinition-ng-immunization.md)
 | | |
 | :--- | :--- |
 | - | **Actor** |
-| * | [Practitioner Kehinde Adebayo ](Practitioner-NgPractitioner-001.md) |
+| * | [Kehinde Adebayo (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-mdcn-cs#MDCN-45231)](Practitioner-NgPractitioner-001.md) |
 
 ### ProtocolApplieds
 
@@ -94,7 +94,7 @@ Profile: [NG Immunization](StructureDefinition-ng-immunization.md)
   "status" : "completed",
   "vaccineCode" : {
     "coding" : [{
-      "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local",
+      "system" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs",
       "code" : "IMMZ.Z.DE28",
       "display" : "Tetanus Diphtheria"
     }]

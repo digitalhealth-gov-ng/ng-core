@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-reactive-result-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivIntLabReactiveResultVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.87 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.69 | |
 
  
 Reactive and non-reactive serology result options printed on the integrated laboratory form. 
@@ -49,7 +49,7 @@ Reactive and non-reactive serology result options printed on the integrated labo
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-reactive-result-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.87"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.69"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabReactiveResultVS",

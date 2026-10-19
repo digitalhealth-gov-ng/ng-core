@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization-recommendation | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgImmunizationRecommendation |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.34 | |
+| Active as of 2026-10-17 | *Computable Name*:NgImmunizationRecommendation |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.41 | |
 
  
 Simple profile to convey due/overdue vaccine recommendations for a Nigerian client. 
@@ -41,13 +41,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-immunization-reco
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization-recommendation",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.34"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.41"
   }],
   "version" : "0.0.0",
   "name" : "NgImmunizationRecommendation",
   "title" : "NG ImmunizationRecommendation",
   "status" : "active",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

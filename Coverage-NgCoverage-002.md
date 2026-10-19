@@ -10,13 +10,13 @@ Profile: [NG Claim Coverage](StructureDefinition-ng-coverage.md)
 
 **status**: Active
 
-**subscriber**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subscriber**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
-**beneficiary**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert)](Patient-NgPatient-003.md)
+**beneficiary**: [Suleiman Bala Male, DoB: 2019-09-05 ( birthcert: NgNationalInsuranceNumber#NPC-FCT-2019-004321)](Patient-NgPatient-003.md)
 
 **period**: 2025-01-01 --> 2025-12-31
 
-**payor**: [Organization Kano Central Hospital Pharmacy](Organization-NgOrganization-002.md)
+**payor**: [Kano Central Hospital Pharmacy (Hospital Department) (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-facility-type-cs#HCF-12347)](Organization-NgOrganization-002.md)
 
 
 

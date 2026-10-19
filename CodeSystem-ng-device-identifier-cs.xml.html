@@ -72,8 +72,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"32.331"}
-    h3,h4,h5,h6{--heading-prefix:"32.331"}</style>
+    <style type="text/css">h2{--heading-prefix:"32.332"}
+    h3,h4,h5,h6{--heading-prefix:"32.332"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -141,10 +141,11 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      FHIR Artefacts <b class="caret"></b>
+      FHIR Artefacts (L3)<b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
       <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
       <li><a href="artifacts.html#terminology-value-sets">Terminologies</a></li>
       <li><a href="artifacts.html">All FHIR Artefacts</a></li>
       <li><a href="ng-ps.html">NG Patient Summary</a></li>
@@ -155,7 +156,7 @@
       <li><a href="">Laboratory &amp; Imaging</a></li>
       <li><a href="">Referral</a></li>
       <li><a href="">Reporting &amp; Analytics</a></li>
-      <li><a href="">Immunization</a></li>
+
       <li><a href="">Verifiable Digital Health Certificate</a></li>
     </ul>
   </li>
@@ -173,10 +174,10 @@
 
   <li class="dropdown">
     <a href="#" data-toggle="dropdown" class="dropdown-toggle">
-      Digital Adaptation Kits(L2) <b class="caret"></b>
+      Digital Adaptation Kits (L2) <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="immunization.html">Immunization</a></li>
+      <li><a href="immunization.html">Immunization DAK</a></li>
     </ul>
   </li>
 
@@ -260,7 +261,7 @@
         
           Active
           
-            as of 2026-08-18
+            as of 2026-10-17
           
         
       </td>
@@ -278,7 +279,7 @@
 
   <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-xml" style="white-space: pre; text-wrap: nowrap;">
 &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem">CodeSystem</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;ng-device-identifier-cs&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;ng-device-identifier-cs&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">text</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
     &lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Generated Narrative: CodeSystem ng-device-identifier-cs&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;ng-device-identifier-cs&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcng-device-identifier-cs&quot;&gt; &lt;/a&gt;&lt;p&gt;This case-sensitive code system &lt;code&gt;https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-device-identifier-cs&lt;/code&gt; defines the following codes:&lt;/p&gt;&lt;table class=&quot;codes&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-001&lt;a name=&quot;ng-device-identifier-cs-VS-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Automated Blood Pressure Monitor&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-002&lt;a name=&quot;ng-device-identifier-cs-VS-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Pulse Oximeter (SpO2)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-003&lt;a name=&quot;ng-device-identifier-cs-VS-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Digital Thermometer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-004&lt;a name=&quot;ng-device-identifier-cs-VS-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;ECG Monitor (12-lead)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-005&lt;a name=&quot;ng-device-identifier-cs-VS-005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Capnograph (EtCO2)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-006&lt;a name=&quot;ng-device-identifier-cs-VS-006&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Multiparameter Patient Monitor&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-007&lt;a name=&quot;ng-device-identifier-cs-VS-007&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Spirometer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;VS-008&lt;a name=&quot;ng-device-identifier-cs-VS-008&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Non-invasive Cardiac Output Monitor&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;AN-001&lt;a name=&quot;ng-device-identifier-cs-AN-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Chemistry Analyzer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;AN-002&lt;a name=&quot;ng-device-identifier-cs-AN-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Hematology Analyzer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;AN-003&lt;a name=&quot;ng-device-identifier-cs-AN-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Immunoassay Analyzer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;AN-004&lt;a name=&quot;ng-device-identifier-cs-AN-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Blood Gas Analyzer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;AN-005&lt;a name=&quot;ng-device-identifier-cs-AN-005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Coagulation Analyzer&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;AN-006&lt;a name=&quot;ng-device-identifier-cs-AN-006&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;PCR Analyzer (qPCR)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;US-001&lt;a name=&quot;ng-device-identifier-cs-US-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Cart Ultrasound System&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;US-002&lt;a name=&quot;ng-device-identifier-cs-US-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Portable Ultrasound&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;US-003&lt;a name=&quot;ng-device-identifier-cs-US-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Point-of-Care Ultrasound&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;US-004&lt;a name=&quot;ng-device-identifier-cs-US-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Handheld Ultrasound Probe&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;US-005&lt;a name=&quot;ng-device-identifier-cs-US-005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Obstetric Ultrasound&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;US-006&lt;a name=&quot;ng-device-identifier-cs-US-006&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Vascular Ultrasound&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;XR-001&lt;a name=&quot;ng-device-identifier-cs-XR-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Mobile X-ray (DX)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;XR-002&lt;a name=&quot;ng-device-identifier-cs-XR-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Fixed X-ray Room (CR)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;XR-003&lt;a name=&quot;ng-device-identifier-cs-XR-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Digital Radiography Panel (DR)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;XR-004&lt;a name=&quot;ng-device-identifier-cs-XR-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;PACS Workstation&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;XR-005&lt;a name=&quot;ng-device-identifier-cs-XR-005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Fluoroscopy System&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;XR-006&lt;a name=&quot;ng-device-identifier-cs-XR-006&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Mammography System (MG)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;XR-007&lt;a name=&quot;ng-device-identifier-cs-XR-007&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Dental X-ray (Intraoral)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;CT-001&lt;a name=&quot;ng-device-identifier-cs-CT-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;CT Scanner 16-slice&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;CT-002&lt;a name=&quot;ng-device-identifier-cs-CT-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;CT Scanner 64-slice&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;CT-003&lt;a name=&quot;ng-device-identifier-cs-CT-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;CT Injector (Contrast)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;CT-004&lt;a name=&quot;ng-device-identifier-cs-CT-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;CT Workstation (Reconstruction)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;MR-001&lt;a name=&quot;ng-device-identifier-cs-MR-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;MRI 1.5T Scanner&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;MR-002&lt;a name=&quot;ng-device-identifier-cs-MR-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;MRI 3.0T Scanner&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;MR-003&lt;a name=&quot;ng-device-identifier-cs-MR-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;MRI Patient Monitor (MR-Conditional)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BED-001&lt;a name=&quot;ng-device-identifier-cs-BED-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Infusion Pump&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BED-002&lt;a name=&quot;ng-device-identifier-cs-BED-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Syringe Pump&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BED-003&lt;a name=&quot;ng-device-identifier-cs-BED-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Ventilator&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BED-004&lt;a name=&quot;ng-device-identifier-cs-BED-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Anesthesia Machine&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;BED-005&lt;a name=&quot;ng-device-identifier-cs-BED-005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Defibrillator (AED/Manual)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;HH-001&lt;a name=&quot;ng-device-identifier-cs-HH-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Handheld ECG Recorder&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;HH-002&lt;a name=&quot;ng-device-identifier-cs-HH-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Handheld Capnograph&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;HH-003&lt;a name=&quot;ng-device-identifier-cs-HH-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Handheld Vital Signs Monitor (NIBP/SpO2)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;HH-004&lt;a name=&quot;ng-device-identifier-cs-HH-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Glucometer (POC)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;HH-005&lt;a name=&quot;ng-device-identifier-cs-HH-005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Fetal Doppler (Handheld)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;HH-006&lt;a name=&quot;ng-device-identifier-cs-HH-006&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Handheld Ultrasound (Probe)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;IOT-001&lt;a name=&quot;ng-device-identifier-cs-IOT-001&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Cold Chain Temperature Logger&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;IOT-002&lt;a name=&quot;ng-device-identifier-cs-IOT-002&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Room Air Quality Monitor (PM/CO2)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;IOT-003&lt;a name=&quot;ng-device-identifier-cs-IOT-003&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Smart Medical Scale (Bed/Chair)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;IOT-004&lt;a name=&quot;ng-device-identifier-cs-IOT-004&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Asset Tracker (BLE/GPS)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;IOT-005&lt;a name=&quot;ng-device-identifier-cs-IOT-005&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Refrigerator Door/Temperature Sensor&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;<a name="end-xhtml"></a>
@@ -287,14 +288,14 @@
        <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-device-identifier-cs&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.identifier">identifier</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
-    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.16.840.1.113884.3.9944.1.16.11&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.16.840.1.113884.3.9944.1.16.10&quot;/&gt;
   &lt;/<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.identifier">identifier</a>&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.0.0&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NgDeviceIdentifierCS&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.title">title</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NG Electromechanical Medical Device Identifier CS&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;active&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.experimental">experimental</a> <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-08-18T16:47:52+01:00&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-10-17T23:04:28+01:00&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.publisher">publisher</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NDHI&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.contact">contact</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;NDHI&quot;/&gt;
@@ -539,7 +540,7 @@
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Aug 18, 2026 16:47+0100">2026-08-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  Package ng.gov.digitalhealth.fhir-ig#0.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sat, Oct 17, 2026 23:04+0100">2026-10-17</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

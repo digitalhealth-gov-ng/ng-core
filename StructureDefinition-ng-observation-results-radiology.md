@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-observation-results-radiology | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgObservationResultsRadiology |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.54 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgObservationResultsRadiology |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.62 | |
 
  
 A Nigeria Core Observation representing an atomic radiology result, an overall imaging conclusion, or a grouper for related radiology observations. 
@@ -43,13 +43,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-observation-resul
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-observation-results-radiology",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.54"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.62"
   }],
   "version" : "0.0.0",
   "name" : "NgObservationResultsRadiology",
   "title" : "NG Radiology Result Observation",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

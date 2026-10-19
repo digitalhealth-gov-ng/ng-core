@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-diagnosis-cs | *Version*:0.0.0 |
 | Active as of 2026-08-15 | *Computable Name*:NgHivDiagnosisCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.113 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.31 | |
 
  
 Local HIV programme diagnosis concepts used where a specific opportunistic-infection diagnosis is required. 
@@ -30,7 +30,7 @@ Local HIV programme diagnosis concepts used where a specific opportunistic-infec
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-diagnosis-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.113"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.31"
   }],
   "version" : "0.0.0",
   "name" : "NgHivDiagnosisCS",

@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-dsd-model-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivTrackingDsdModelCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.79 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.64 | |
 
  
 High-level DSD model codes printed in T15. 
@@ -30,7 +30,7 @@ High-level DSD model codes printed in T15.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-tracking-dsd-model-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.79"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.64"
   }],
   "version" : "0.0.0",
   "name" : "NgHivTrackingDsdModelCS",

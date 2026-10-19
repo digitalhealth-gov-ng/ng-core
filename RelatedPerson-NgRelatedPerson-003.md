@@ -8,15 +8,15 @@
 
 Profile: [NG RelatedPerson](StructureDefinition-ng-related-person.md)
 
-**patient**: [Kemi Adebayo Female, DoB: 1995-02-14 ( nin)](Patient-NgPatient-001.md)
+Chinedu Okafor - brother
 
-**relationship**: brother
+-------
 
-**name**: Chinedu Okafor 
-
-**gender**: Male
-
-**birthDate**: 1990-01-20
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Gender: | Male | Date of Birth: | 1990-01-20 |
+| Patient: | [Kemi Adebayo Female, DoB: 1995-02-14 ( nin: NgNationalIdentityNumber#23456789012)](Patient-NgPatient-001.md) | | |
+| Relationship: | brother | | |
 
 
 

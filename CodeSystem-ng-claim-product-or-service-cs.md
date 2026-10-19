@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-claim-product-or-service-cs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgClaimProductOrServiceCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.9 | |
+| Active as of 2026-10-17 | *Computable Name*:NgClaimProductOrServiceCS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.8 | |
 
  
 Nigeria-specific productOrService codes. 
@@ -30,14 +30,14 @@ Nigeria-specific productOrService codes.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-claim-product-or-service-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.9"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.8"
   }],
   "version" : "0.0.0",
   "name" : "NgClaimProductOrServiceCS",
   "title" : "NG Claim Product/Service Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-vaccine-contraindications | *Version*:0.0.0 |
-| Draft as of 2026-08-18 | *Computable Name*:NgVaccineContraindications |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.71 | |
+| Draft as of 2026-10-17 | *Computable Name*:NgVaccineContraindications |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.80 | |
 
 Indicates specific situations in which it is not recommended to administer certain vaccines (e.g severe AEFI, History of Anaphylactic reactions, Symptomatic HIV infection)
 
@@ -48,13 +48,13 @@ Other representations of profile: [CSV](StructureDefinition-ng-vaccine-contraind
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-vaccine-contraindications",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.71"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.80"
   }],
   "version" : "0.0.0",
   "name" : "NgVaccineContraindications",
   "title" : "NG Vaccine Contraindications",
   "status" : "draft",
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

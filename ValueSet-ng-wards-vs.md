@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-wards-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgWardsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.209 | |
+| Active as of 2026-10-17 | *Computable Name*:NgWardsVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.170 | |
 
  
 The administrative Ward (within an LGA) where a person or a facility is. 
@@ -19,9 +19,9 @@ The administrative Ward (within an LGA) where a person or a facility is.
 
 * [NG TB Community and Facility Referral Register](StructureDefinition-NgTBCommunityFacilityReferralRegister.md)
 * [NG Administrative Wards](StructureDefinition-ng-administrative-ward.md)
-* [NG Immunization Client Registration Form](Questionnaire-ng-imm-client-registration-form.md)
-* [NG Immunization Facility Registration Form](Questionnaire-ng-imm-facility-registration-form.md)
-* [NG Immunization Updating Client Record Form](Questionnaire-ng-imm-updating-client-record-form.md)
+* [NG Immunization Defaulter Tracking Questionnaire](Questionnaire-ng-defaulter-tracker-questionnaire.md)
+* [NG Immunization Client Registration Questionnaire](Questionnaire-ng-imm-client-reg-questionnaire.md)
+* [NG Immunization Facility Registration Questionnaire](Questionnaire-ng-imm-facility-reg-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -53,14 +53,14 @@ The administrative Ward (within an LGA) where a person or a facility is.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-wards-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.209"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.170"
   }],
   "version" : "0.0.0",
   "name" : "NgWardsVS",
   "title" : "NG Wards VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

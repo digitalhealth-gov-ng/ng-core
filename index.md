@@ -222,305 +222,8 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2026+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ci-build"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "auto-oid-root"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2.16.840.1.113884.3.9944.1"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-multiples"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://fhir-ig.digitalhealth.gov.ng/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.0"
     },
     {
       "extension" : [{
@@ -2395,6 +2098,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-bc-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-bc-naming-system"
@@ -2666,42 +2373,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-pregnancy-status-vs.html"
+        "valueUri" : "ValueSet-ng-imm-clinical-status-vs.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-pregnancy-status-vs"
-      },
-      "name" : "NG Clinical Status VS",
-      "description" : "The outcome of the Pregnancy. Pregnancy status codes value set.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-immunization-clinical-status-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-immunization-clinical-status-vs"
-      },
-      "name" : "NG Clinical Status VS",
-      "description" : "The outcome of the reaction",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-ng-facility-identifier-vs.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-facility-identifier-vs"
+        "reference" : "ValueSet/ng-imm-clinical-status-vs"
       },
       "name" : "NG Clinical Status VS",
       "description" : "The outcome of the reaction",
@@ -2891,6 +2566,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-drtb-patient-discharge-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-drtb-patient-discharge-questionnaire"
@@ -3009,6 +2688,22 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       "name" : "NG Facility Identifier CS",
       "description" : "This CodeSystem IMMZ.A.DE1 defines placeholder codes to manage Facility identifiers in Nigeria.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-facility-identifier-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-facility-identifier-vs"
+      },
+      "name" : "NG Facility Identifier VS",
+      "description" : "Placeholder for list of identifiers that will be used for testing only",
       "exampleBoolean" : false
     },
     {
@@ -3430,38 +3125,6 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Measure"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Measure-NgMeasure-HIV-ART-Monthly.html"
-      }],
-      "reference" : {
-        "reference" : "Measure/NgMeasure-HIV-ART-Monthly"
-      },
-      "name" : "NG HIV ART Monthly Summary Measure",
-      "description" : "Defines the 24 indicators and reporting dimensions for the Nigeria National ART Monthly Summary Form revised November 2025.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "MeasureReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.html"
-      }],
-      "reference" : {
-        "reference" : "MeasureReport/NgMeasureReport-HIV-ART-Monthly-001"
-      },
-      "name" : "NG HIV ART Monthly Summary MeasureReport - July 2026 Example",
-      "description" : "Synthetic facility-level example in which every stratifier declared by the Nigeria HIV ART Monthly Summary Measure is represented in the corresponding MeasureReport group.",
-      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
       },
       {
@@ -3755,6 +3418,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-hiv-care-art-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-hiv-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-hiv-care-art-questionnaire"
@@ -3819,6 +3486,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-hiv-transfer-form-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-hiv-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-hiv-transfer-form-questionnaire"
@@ -3915,6 +3586,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-hiv-pharmacy-order-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-hiv-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-hiv-pharmacy-order-questionnaire"
@@ -4107,6 +3782,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-hiv-eac-form-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-hiv-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-hiv-eac-form-questionnaire"
@@ -4331,6 +4010,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-hiv-int-lab-form-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-hiv-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-hiv-int-lab-form-questionnaire"
@@ -5594,14 +5277,34 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-ng-imm-administer-vaccine-form.html"
+        "valueUri" : "Questionnaire-ng-imm-client-update-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-questionnaire"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-imm-administer-vaccine-form"
+        "reference" : "Questionnaire/ng-imm-client-update-questionnaire"
       },
-      "name" : "NG Immunization Administer Vaccine Form",
-      "description" : "Questionnaire for recording the administration of an immunization.",
+      "name" : "NG Immunization Client History Update Questionnaire",
+      "description" : "NPHCDA IMMZ.C1 / IMMZ.C6 client history update covering primary-series status, HIV status, vaccine dose history, Vitamin A, LLIN, and reporting details.",
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "QuestionnaireResponse"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "QuestionnaireResponse-ng-imm-client-update-questionnaire-response.html"
+      }],
+      "reference" : {
+        "reference" : "QuestionnaireResponse/ng-imm-client-update-questionnaire-response"
+      },
+      "name" : "NG Immunization Client History Update QuestionnaireResponse Example",
+      "description" : "Fictional historical client vaccination record update, with national HIV/status terminology, entered dose dates and reporting officer details.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -5610,14 +5313,34 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-ng-imm-client-registration-form.html"
+        "valueUri" : "Questionnaire-ng-imm-client-reg-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-questionnaire"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-imm-client-registration-form"
+        "reference" : "Questionnaire/ng-imm-client-reg-questionnaire"
       },
-      "name" : "NG Immunization Client Registration Form",
-      "description" : "Questionnaire for registering a client for immunization services.",
+      "name" : "NG Immunization Client Registration Questionnaire",
+      "description" : "Computable client-registration and client-update Questionnaire based on NPHCDA\nIMMZ.C data elements, supporting multiple identifiers, demographics, birth data,\nresidential address, repeatable caregivers and siblings, HIV status and pregnancy status.",
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "QuestionnaireResponse"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "QuestionnaireResponse-NgImmClientRegQuestionnaireResponse.html"
+      }],
+      "reference" : {
+        "reference" : "QuestionnaireResponse/NgImmClientRegQuestionnaireResponse"
+      },
+      "name" : "NG Immunization Client Registration QuestionnaireResponse Example",
+      "description" : "Fictional completed IMMZ.C client registration demonstrating two identifiers, family contacts, siblings, administrative geography and Nigeria Core terminology.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -5642,14 +5365,34 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-ng-imm-defaulter-tracking-form.html"
+        "valueUri" : "Questionnaire-ng-defaulter-tracker-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-questionnaire"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-imm-defaulter-tracking-form"
+        "reference" : "Questionnaire/ng-defaulter-tracker-questionnaire"
       },
-      "name" : "NG Immunization Defaulter Tracking Form",
-      "description" : "Questionnaire for identifying and following up clients who have missed\nscheduled immunization doses.",
+      "name" : "NG Immunization Defaulter Tracking Questionnaire",
+      "description" : "NPHCDA IMMZ.F defaulter tracking form for client demographics, caregiver contact, and missed vaccination appointments.",
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "QuestionnaireResponse"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "QuestionnaireResponse-ng-defaulter-tracker-questionnaire-response.html"
+      }],
+      "reference" : {
+        "reference" : "QuestionnaireResponse/ng-defaulter-tracker-questionnaire-response"
+      },
+      "name" : "NG Immunization Defaulter Tracking QuestionnaireResponse Example",
+      "description" : "Fictional IMMZ.F defaulter tracking response for a child who missed a scheduled immunization appointment, with multiple missed doses, caregiver contact and documented reason.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -5658,14 +5401,34 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-ng-imm-facility-registration-form.html"
+        "valueUri" : "Questionnaire-ng-imm-facility-reg-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-questionnaire"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-imm-facility-registration-form"
+        "reference" : "Questionnaire/ng-imm-facility-reg-questionnaire"
       },
-      "name" : "NG Immunization Facility Registration Form",
-      "description" : "Questionnaire for registering a health facility that provides\nimmunization services.",
+      "name" : "NG Immunization Facility Registration Questionnaire",
+      "description" : "Computable immunization facility registration Questionnaire based on the NPHCDA\nIMMZ.A core data elements (IMMZ.A.DE1-DE26), including an additional unnumbered\nstreet/settlement component. It captures facility identification, organisational\nattributes, contacts, administrative geography and coordinates.",
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "QuestionnaireResponse"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "QuestionnaireResponse-NgImmFacilityRegQuestionnaireResponse.html"
+      }],
+      "reference" : {
+        "reference" : "QuestionnaireResponse/NgImmFacilityRegQuestionnaireResponse"
+      },
+      "name" : "NG Immunization Facility Registration QuestionnaireResponse Example",
+      "description" : "Fictional completed facility registration response using Nigeria Core terminology and the IMMZ.A questionnaire.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -5674,30 +5437,34 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-ng-imm-generate-report-form.html"
+        "valueUri" : "Questionnaire-ng-imm-manage-aefi-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-questionnaire"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-imm-generate-report-form"
+        "reference" : "Questionnaire/ng-imm-manage-aefi-questionnaire"
       },
-      "name" : "NG Immunization Generate Report Form",
-      "description" : "Questionnaire for selecting parameters used to generate an immunization\nprogram report.",
+      "name" : "NG Immunization Manage AEFI Questionnaire",
+      "description" : "Computable Nigeria Core IMMZ.J adverse-events-following-immunization (AEFI)\nquestionnaire, including reaction onset, findings, severity, outcome, dose\nseries, source-defined target-disease options, next-dose date, and immunization\ncertificate metadata. Based on J-ManageAEFI.xlsx.",
       "exampleBoolean" : false
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Questionnaire"
+        "valueString" : "QuestionnaireResponse"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-ng-imm-manage-aefi-form.html"
+        "valueUri" : "QuestionnaireResponse-ng-imm-manage-aefi-questionnaire-response.html"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-imm-manage-aefi-form"
+        "reference" : "QuestionnaireResponse/ng-imm-manage-aefi-questionnaire-response"
       },
-      "name" : "NG Immunization Manage AEFI Form",
-      "description" : "Questionnaire for recording and managing an adverse event following\nimmunization.",
-      "exampleBoolean" : false
+      "name" : "NG Immunization Manage AEFI QuestionnaireResponse Example",
+      "description" : "Fictional mild post-vaccination reaction with recovery, associated pentavalent dose-series context, disease targets, follow-up date and demonstrative certificate metadata.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -5706,13 +5473,13 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ng-immunization-questionnaire.html"
+        "valueUri" : "StructureDefinition-ng-imm-questionnaire.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/ng-immunization-questionnaire"
+        "reference" : "StructureDefinition/ng-imm-questionnaire"
       },
       "name" : "NG Immunization Questionnaire",
-      "description" : "Base Questionnaire profile for immunization program forms in the\nNigeria Core FHIR Implementation Guide.",
+      "description" : "A Nigeria Core profile of the FHIR Questionnaire resource used to represent\nstructured immunization programme forms, including vaccination facility\nregistration, client registration, vaccine administration, defaulter tracking,\nAEFI investigation, and routine reporting instruments.",
       "exampleBoolean" : false
     },
     {
@@ -5738,14 +5505,34 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-ng-imm-updating-client-record-form.html"
+        "valueUri" : "Questionnaire-ng-imm-vaccine-admin-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-imm-questionnaire"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-imm-updating-client-record-form"
+        "reference" : "Questionnaire/ng-imm-vaccine-admin-questionnaire"
       },
-      "name" : "NG Immunization Updating Client Record Form",
-      "description" : "Questionnaire for updating demographic, contact and relevant clinical\ninformation in an immunization client record.",
+      "name" : "NG Immunization Vaccine Administration Questionnaire",
+      "description" : "Computable IMMZ.D vaccine-administration questionnaire capturing facility and\nsession context, vaccine selection, contraindication screening, administration\ntimestamp, service location, batch number, expiry, site, route, dose quantity,\nand administering health worker identifier, based on the national core data\ncollection workbook.",
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "QuestionnaireResponse"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "QuestionnaireResponse-ng-imm-vaccine-admin-questionnaire-response.html"
+      }],
+      "reference" : {
+        "reference" : "QuestionnaireResponse/ng-imm-vaccine-admin-questionnaire-response"
+      },
+      "name" : "NG Immunization Vaccine Administration QuestionnaireResponse Example",
+      "description" : "Fictional IMMZ.D form recording a Pentavalent 1 dose at a fixed public PHC session, with batch, administration site, route, dose and administering worker.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -5761,6 +5548,22 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       "name" : "NG ImmunizationRecommendation",
       "description" : "Simple profile to convey due/overdue vaccine recommendations for a Nigerian client.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-ng-imm-route-admin-cs.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-imm-route-admin-cs"
+      },
+      "name" : "NG IMMZ.D.DE12 Route of delivery of the vaccine into the body",
+      "description" : "Locally defined route of administration.",
       "exampleBoolean" : false
     },
     {
@@ -5802,10 +5605,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-vaccine-local.html"
+        "valueUri" : "CodeSystem-ng-vaccine-local-cs.html"
       }],
       "reference" : {
-        "reference" : "CodeSystem/ng-vaccine-local"
+        "reference" : "CodeSystem/ng-vaccine-local-cs"
       },
       "name" : "NG IMMZ.D.DE4 Vaccine Local Codes (Dose-labelled)",
       "description" : "Locally defined vaccine codes used for data capture and UI labels. Doses are local; external systems map at antigen/product level.",
@@ -6107,6 +5910,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-mdcn-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-mdcn-naming-system"
@@ -6187,6 +5994,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-mobile-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-mobile-naming-system"
@@ -6219,6 +6030,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-mtn-mno-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-mtn-mno-naming-system"
@@ -6251,6 +6066,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-ins-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-ins-naming-system"
@@ -6267,6 +6086,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-nin-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-nin-naming-system"
@@ -6299,6 +6122,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-hfr-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-hfr-naming-system"
@@ -6315,6 +6142,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-psedo-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-psedo-naming-system"
@@ -6331,6 +6162,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-nmcn-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-nmcn-naming-system"
@@ -6422,6 +6257,70 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-NgPatient-Hiv-001.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/NgPatient-Hiv-001"
+      },
+      "name" : "NG Patient Example - HIV Care (Adult)",
+      "description" : "Fictional adult attending HIV care; the HIV diagnosis should be represented separately with a clinical resource such as Condition.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-NgPatient-Hiv-002.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/NgPatient-Hiv-002"
+      },
+      "name" : "NG Patient Example - HIV Care (Pseudonymized)",
+      "description" : "Fictional pseudonymized HIV programme client for authorised, privacy-aware exchange; clinical HIV information belongs in separate resources.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-NgPatient-Imm-002.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/NgPatient-Imm-002"
+      },
+      "name" : "NG Patient Example - Immunization (Adolescent)",
+      "description" : "Fictional adolescent registered for an HPV immunization visit.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-NgPatient-Imm-001.html"
+      }],
+      "reference" : {
+        "reference" : "Patient/NgPatient-Imm-001"
+      },
+      "name" : "NG Patient Example - Immunization (Infant)",
+      "description" : "Fictional infant enrolled for routine childhood immunization; caregiver contact supplied.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       },
       {
@@ -6443,6 +6342,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-pcn-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-pcn-naming-system"
@@ -6673,6 +6576,22 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       "name" : "NG Pregnancy Status Observation",
       "description" : "A Nigeria Core Observation representing whether a patient is currently pregnant, not pregnant, or has an unknown pregnancy status.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ng-pregnancy-status-vs.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-pregnancy-status-vs"
+      },
+      "name" : "NG Pregnancy Status VS",
+      "description" : "The outcome of the Pregnancy. Pregnancy status codes value set.",
       "exampleBoolean" : false
     },
     {
@@ -6971,6 +6890,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-wakanda-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-wakanda-naming-system"
@@ -7051,6 +6974,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-community-facility-referral-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-community-facility-referral-questionnaire"
@@ -7115,6 +7042,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-index-patient-contact-investigation-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire"
@@ -7163,6 +7094,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-patient-referral-transfer-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-patient-referral-transfer-questionnaire"
@@ -7195,6 +7130,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-patient-treatment-card-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-patient-treatment-card-questionnaire"
@@ -7243,6 +7182,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-preventive-therapy-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-preventive-therapy-questionnaire"
@@ -7266,54 +7209,6 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       "name" : "NG TB Preventive Therapy QuestionnaireResponse Example",
       "description" : "Fictional TPT-card response for a household contact receiving isoniazid preventive therapy with repeated drug collections.",
       "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Measure"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Measure-NgMeasure-TB-Quarterly-DOTS-Microscopy.html"
-      }],
-      "reference" : {
-        "reference" : "Measure/NgMeasure-TB-Quarterly-DOTS-Microscopy"
-      },
-      "name" : "NG TB Quarterly DOTS and Microscopy Centre Measure",
-      "description" : "Defines the aggregate reporting variables in the NTBLCP/TB 18 Quarterly\nReport on Newly Established DOTS and Microscopy Centres.\n\nThe Measure represents reporting population, newly established DOTS and\nAFB microscopy centres, cumulative centre counts at the beginning and end\nof the quarter, and population-to-centre coverage ratios.\n\nDetailed centre listings in Blocks 1 and 2 are reduced to aggregate counts\nand stratified by centre type for MeasureReport reporting.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "MeasureReport"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "MeasureReport-NgMeasureReport-TB-Quarterly-DOTS-Microscopy-001.html"
-      }],
-      "reference" : {
-        "reference" : "MeasureReport/NgMeasureReport-TB-Quarterly-DOTS-Microscopy-001"
-      },
-      "name" : "NG TB Quarterly DOTS and Microscopy Centre MeasureReport Example",
-      "description" : "Synthetic Quarter 2, 2026 example of the NTBLCP/TB 18 quarterly report.\nThe example demonstrates aggregate counts, centre-type stratification,\ncumulative centre totals and population-to-centre ratios.",
-      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-ng-tb-quarterly-centre-report-cs.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/ng-tb-quarterly-centre-report-cs"
-      },
-      "name" : "NG TB Quarterly DOTS and Microscopy Centre Reporting Codes",
-      "description" : "Codes used to represent the reporting variables and centre-type\nstratification in the NTBLCP/TB 18 Quarterly Report on Newly Established\nDOTS and Microscopy Centres.",
-      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -7355,6 +7250,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-specimen-examination-request-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-specimen-examination-request-questionnaire"
@@ -7403,6 +7302,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-specimen-examination-result-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-specimen-examination-result-questionnaire"
@@ -7435,6 +7338,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-ng-tb-treatment-interruption-tracking-questionnaire.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/ng-tb-treatment-interruption-tracking-questionnaire"
@@ -7675,6 +7582,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "NamingSystem-ng-consort-naming-system.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-naming-system"
       }],
       "reference" : {
         "reference" : "NamingSystem/ng-consort-naming-system"
@@ -7755,6 +7666,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Measure-NgMeasure-NHMIS-001.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure"
       }],
       "reference" : {
         "reference" : "Measure/NgMeasure-NHMIS-001"
@@ -7915,6 +7830,10 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-NgAncQuestionnaire-001.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-questionnaire"
       }],
       "reference" : {
         "reference" : "Questionnaire/NgAncQuestionnaire-001"
@@ -8289,6 +8208,70 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
       },
       "name" : "Nigeria Missed Vaccination Reasons",
       "description" : "Reasons why a client did not receive a scheduled vaccine dose.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Library-NgHivArtReportLogic.html"
+      }],
+      "reference" : {
+        "reference" : "Library/NgHivArtReportLogic"
+      },
+      "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
+      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Library-NgImmReportLogic.html"
+      }],
+      "reference" : {
+        "reference" : "Library/NgImmReportLogic"
+      },
+      "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
+      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Library-NgNHMISMonthlyLogic.html"
+      }],
+      "reference" : {
+        "reference" : "Library/NgNHMISMonthlyLogic"
+      },
+      "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
+      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Library-NgTbReportLogic.html"
+      }],
+      "reference" : {
+        "reference" : "Library/NgTbReportLogic"
+      },
+      "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
+      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
       "exampleBoolean" : false
     },
     {

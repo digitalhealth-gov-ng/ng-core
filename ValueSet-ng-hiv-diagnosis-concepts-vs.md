@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-diagnosis-concepts-vs | *Version*:0.0.0 |
 | Active as of 2026-08-15 | *Computable Name*:NgHivDiagnosisConceptsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.215 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.51 | |
 
  
 Explicit Nigeria HIV local diagnoses used for ICD-11 classification mapping. 
@@ -49,7 +49,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-diagnosis-concepts-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.215"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.51"
   }],
   "version" : "0.0.0",
   "name" : "NgHivDiagnosisConceptsVS",

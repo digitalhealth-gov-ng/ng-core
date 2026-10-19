@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgTBQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.73 | |
+| Active as of 2026-10-17 | *Computable Name*:NgTBQuestionnaire |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.79 | |
 
  
 A Nigeria Core profile of the FHIR Questionnaire resource used to represent structured TB program forms, assessments, counselling forms, and clinical data collection instruments. 
@@ -40,14 +40,14 @@ Other representations of profile: [CSV](StructureDefinition-ng-tb-questionnaire.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.73"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.79"
   }],
   "version" : "0.0.0",
   "name" : "NgTBQuestionnaire",
   "title" : "NG TB Questionnaire",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

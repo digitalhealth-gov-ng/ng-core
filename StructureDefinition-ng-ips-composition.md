@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-composition | *Version*:0.0.0 |
 | Active as of 2026-06-19 | *Computable Name*:NgIPSComposition |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.39 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.46 | |
 
  
 International Patient Summary (IPS) Composition adapted for Nigeria Core. Conforms to IPS v2 Composition and narrows key references to local NG profiles where available. Includes common IPS sections: Problems, Allergies, Medications, Immunizations, Procedures, Results, Devices, and Plan of Care. 
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-ips-composition.c
   "url" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-composition",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.39"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.42.46"
   }],
   "version" : "0.0.0",
   "name" : "NgIPSComposition",

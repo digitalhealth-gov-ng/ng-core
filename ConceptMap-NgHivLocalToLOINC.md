@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLocalToLOINC | *Version*:0.0.0 |
 | Active as of 2026-07-24 | *Computable Name*:NgHivLocalToLOINC |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.2 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.18.3 | |
 
  
 Unidirectional mapping from local HIV-related concepts to LOINC, inferred from the supplied bidirectional ConceptMap groups. 
@@ -26,7 +26,7 @@ Unidirectional mapping from local HIV-related concepts to LOINC, inferred from t
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ConceptMap/NgHivLocalToLOINC",
   "identifier" : {
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.2"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.18.3"
   },
   "version" : "0.0.0",
   "name" : "NgHivLocalToLOINC",

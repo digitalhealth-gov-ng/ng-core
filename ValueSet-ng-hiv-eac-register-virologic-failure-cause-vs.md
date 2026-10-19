@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-register-virologic-failure-cause-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-29 | *Computable Name*:NgHivEacRegisterVirologicFailureCauseVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.72 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.59 | |
 
  
 Suspected virologic-failure causes permitted in column A19 of the EAC Monitoring Register. 
@@ -49,7 +49,7 @@ Suspected virologic-failure causes permitted in column A19 of the EAC Monitoring
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-eac-register-virologic-failure-cause-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.72"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.59"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacRegisterVirologicFailureCauseVS",

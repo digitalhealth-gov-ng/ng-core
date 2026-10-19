@@ -81,7 +81,7 @@ Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/Group|4.0
 "Measure.jurisdiction","Measure.jurisdiction","","","",0,1,"","","Y","CodeableConcept {[]} {[]}
 ","Intended jurisdiction for measure (if applicable)","A legal or geographic region in which the measure is intended to be used.","It may be possible for the measure to be used in jurisdictions other than those for which it was originally designed or intended.","","","","","","","","",,"extensible","Countries and regions within which this artifact is targeted for use.","http://hl7.org/fhir/ValueSet/jurisdiction|4.0.1","",,,,"Measure.jurisdiction",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ","Definition.jurisdiction"
-"Measure.purpose","Measure.purpose","","","",0,0,"","","","markdown {[]} {[]}
+"Measure.purpose","Measure.purpose","","","",0,1,"","","","markdown {[]} {[]}
 ","Why this measure is defined","Explanation of why this measure is needed and why it has been designed as it has.","This element does not describe the usage of the measure. Instead, it provides traceability of ''why'' the resource is either needed or ''why'' it is defined as it is.  This may be used to point to source materials or specifications that drove the structure of this measure.","","","","","","","","",,,,,"",,,,"Measure.purpose",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ","Definition.purpose","FiveWs.why[x]","no-gen-base"
 "Measure.usage","Measure.usage","","","",0,0,"","","","string {[]} {[]}
@@ -100,7 +100,7 @@ Restrictions","",0,0,"","","","markdown {[]} {[]}
 "Measure.effectivePeriod","Measure.effectivePeriod","","","",0,1,"Y","","Y","Period {[]} {[]}
 ","When the measure is expected to be used","The period during which the measure content was or is planned to be in active use.","The effective period for a measure  determines when the content is applicable for usage and is independent of publication and review dates. For example, a measure intended to be used for the year 2016 might be published in 2015.","Allows establishing a transition before a resource comes into effect and also allows for a sunsetting  process when new versions of the measure are or are expected to be used instead.","","","","","","","",,,,,"",,,,"Measure.effectivePeriod",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ","Definition.effectivePeriod","no-gen-base"
-"Measure.topic","Measure.topic","","","",0,0,"","","","CodeableConcept {[]} {[]}
+"Measure.topic","Measure.topic","","","",0,1,"","","","CodeableConcept {[]} {[]}
 ","The category of the measure, such as Education, Treatment, Assessment, etc.","Descriptive topics related to the content of the measure. Topics provide a high-level categorization grouping types of measures that can be useful for filtering and searching.","","Repositories must be able to determine how to categorize the measure so that it can be found by topical searches.","","","","","","","",,"example","High-level categorization of the definition, used for searching, sorting, and filtering.","http://hl7.org/fhir/ValueSet/definition-topic|4.0.1","",,,,"Measure.topic",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 "
 "Measure.author","Measure.author","","","",0,1,"Y","","","ContactDetail {[]} {[]}
@@ -118,7 +118,7 @@ Restrictions","",0,0,"","","","markdown {[]} {[]}
 "Measure.relatedArtifact","Measure.relatedArtifact","","","",0,0,"","","","RelatedArtifact {[]} {[]}
 ","Additional documentation, citations, etc.","Related artifacts such as additional documentation, justification, or bibliographic references.","Each related artifact is either an attachment, or a reference to another resource, but not both.","Measures must be able to provide enough information for consumers of the content (and/or interventions or results produced by the content) to be able to determine and understand the justification for and evidence in support of the content.","","","","","","","",,,,,"",,,,"Measure.relatedArtifact",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 "
-"Measure.library","Measure.library","","","",0,0,"","","","canonical {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/Library|4.0.1]]}
+"Measure.library","Measure.library","","","",0,1,"","","","canonical {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/Library|4.0.1]]}
 ","Logic used by the measure","A reference to a Library resource containing the formal logic used by the measure.","","","","","","","","","",,,,,"",,,,"Measure.library",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 "
 "Measure.disclaimer","Measure.disclaimer","","","",0,1,"","","Y","markdown {[]} {[]}

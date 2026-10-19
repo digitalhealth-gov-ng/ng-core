@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-medicine-category-cs | *Version*:0.0.0 |
 | Active as of 2026-07-29 | *Computable Name*:NgHivPharmacyWorksheetMedicineCategoryCS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.63 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.49 | |
 
  
 Medicine-section categories printed on the revised Pharmacy Daily Worksheet. 
@@ -30,7 +30,7 @@ Medicine-section categories printed on the revised Pharmacy Daily Worksheet.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-pharmacy-worksheet-medicine-category-cs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.63"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.49"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPharmacyWorksheetMedicineCategoryCS",

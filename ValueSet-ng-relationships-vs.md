@@ -9,8 +9,8 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-relationships-vs | *Version*:0.0.0 |
-| Active as of 2026-08-18 | *Computable Name*:NgRelationshipsVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.179 | |
+| Active as of 2026-10-17 | *Computable Name*:NgRelationshipsVS |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.139 | |
 
  
 list of persons related to a patient, but who is not a direct target of care. 
@@ -18,9 +18,9 @@ list of persons related to a patient, but who is not a direct target of care.
  **References** 
 
 * [NG Patient](StructureDefinition-ng-patient.md)
+* [NG Immunization Defaulter Tracking Questionnaire](Questionnaire-ng-defaulter-tracker-questionnaire.md)
 * [NG HIV Care and Treatment Transfer Form Questionnaire](Questionnaire-ng-hiv-transfer-form-questionnaire.md)
-* [NG Immunization Client Registration Form](Questionnaire-ng-imm-client-registration-form.md)
-* [NG Immunization Updating Client Record Form](Questionnaire-ng-imm-updating-client-record-form.md)
+* [NG Immunization Client Registration Questionnaire](Questionnaire-ng-imm-client-reg-questionnaire.md)
 
 ### Logical Definition (CLD)
 
@@ -52,14 +52,14 @@ list of persons related to a patient, but who is not a direct target of care.
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-relationships-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.179"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.139"
   }],
   "version" : "0.0.0",
   "name" : "NgRelationshipsVS",
   "title" : "NG Relationships VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-18T16:47:52+01:00",
+  "date" : "2026-10-17T23:04:28+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

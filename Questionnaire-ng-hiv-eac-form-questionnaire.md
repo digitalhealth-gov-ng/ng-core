@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-eac-form-questionnaire | *Version*:0.0.0 |
 | Active as of 2026-07-28 | *Computable Name*:NgHivEacFormQuestionnaire |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.3 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.35.5 | |
 
  
 Questionnaire representing the Nigeria Enhanced Adherence Counselling Form revised November 2025. 
@@ -29,7 +29,7 @@ Questionnaire representing the Nigeria Enhanced Adherence Counselling Form revis
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-eac-form-questionnaire",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.3"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.35.5"
   }],
   "version" : "0.0.0",
   "name" : "NgHivEacFormQuestionnaire",

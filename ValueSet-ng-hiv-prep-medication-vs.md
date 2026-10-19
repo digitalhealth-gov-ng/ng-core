@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-prep-medication-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivPrepMedicationVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.119 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.92 | |
 
  
 PrEP medicine products and strengths listed on the Nigeria Combined Pharmacy Order Form. 
@@ -49,7 +49,7 @@ PrEP medicine products and strengths listed on the Nigeria Combined Pharmacy Ord
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-prep-medication-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.119"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.92"
   }],
   "version" : "0.0.0",
   "name" : "NgHivPrepMedicationVS",

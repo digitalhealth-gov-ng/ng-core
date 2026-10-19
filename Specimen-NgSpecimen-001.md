@@ -12,7 +12,7 @@ Profile: [NG Specimen](StructureDefinition-ng-specimen.md)
 
 **type**: Venous blood specimen
 
-**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin)](Patient-NgPatient-002.md)
+**subject**: [Musa Abdullahi Male, DoB: 1987-07-06 ( nin: NgNationalIdentityNumber#12345678901)](Patient-NgPatient-002.md)
 
 **receivedTime**: 2026-08-03 09:20:00+0100
 
@@ -21,7 +21,7 @@ Profile: [NG Specimen](StructureDefinition-ng-specimen.md)
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | - | **Collector** | **Collected[x]** | **Quantity** | **Method** | **BodySite** |
-| * | [Practitioner Nkiru Okeke ](Practitioner-NgPractitioner-002.md) | 2026-08-03 09:10:00+0100 | 5 mL (Details: UCUM codemL = 'mL') | Venipuncture | Left antecubital fossa |
+| * | [Nkiru Okeke (https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pcn-cs#PCN-45231)](Practitioner-NgPractitioner-002.md) | 2026-08-03 09:10:00+0100 | 5 mL (Details: UCUM codemL = 'mL') | Venipuncture | Left antecubital fossa |
 
 **note**: 
 

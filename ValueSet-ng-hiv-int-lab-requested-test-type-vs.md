@@ -10,7 +10,7 @@
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-requested-test-type-vs | *Version*:0.0.0 |
 | Draft as of 2026-07-28 | *Computable Name*:NgHivIntLabRequestedTestTypeVS |
-| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.95 | |
+| *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.77 | |
 
  
 Top-level test categories selectable on the HIV Integrated Laboratory Order and Result Form. 
@@ -49,7 +49,7 @@ Top-level test categories selectable on the HIV Integrated Laboratory Order and 
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-hiv-int-lab-requested-test-type-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
-    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.95"
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.48.77"
   }],
   "version" : "0.0.0",
   "name" : "NgHivIntLabRequestedTestTypeVS",

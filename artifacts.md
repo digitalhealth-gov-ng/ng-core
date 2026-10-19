@@ -59,9 +59,18 @@ These define measures as part of content in this implementation guide.
 
 | | |
 | :--- | :--- |
-| [NG HIV ART Monthly Summary Measure](Measure-NgMeasure-HIV-ART-Monthly.md) | Defines the 24 indicators and reporting dimensions for the Nigeria National ART Monthly Summary Form revised November 2025. |
-| [NG TB Quarterly DOTS and Microscopy Centre Measure](Measure-NgMeasure-TB-Quarterly-DOTS-Microscopy.md) | Defines the aggregate reporting variables in the NTBLCP/TB 18 Quarterly Report on Newly Established DOTS and Microscopy Centres.The Measure represents reporting population, newly established DOTS and AFB microscopy centres, cumulative centre counts at the beginning and end of the quarter, and population-to-centre coverage ratios.Detailed centre listings in Blocks 1 and 2 are reduced to aggregate counts and stratified by centre type for MeasureReport reporting. |
 | [NHMIS Monthly Outpatient Attendance Measure](Measure-NgMeasure-NHMIS-001.md) | A simple NHMIS aggregate measure defining the total number of outpatient attendances recorded by a reporting health facility during a monthly reporting period. |
+
+### Knowledge Artifacts: Libraries 
+
+These define logic, asset collections and other libraries as part of content in this implementation guide.
+
+| | |
+| :--- | :--- |
+| [Nigeria NHMIS Monthly CQL Demonstration Library](Library-NgHivArtReportLogic.md) | Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure. |
+| [Nigeria NHMIS Monthly CQL Demonstration Library](Library-NgImmReportLogic.md) | Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure. |
+| [Nigeria NHMIS Monthly CQL Demonstration Library](Library-NgNHMISMonthlyLogic.md) | Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure. |
+| [Nigeria NHMIS Monthly CQL Demonstration Library](Library-NgTbReportLogic.md) | Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure. |
 
 ### Structures: Logical Models 
 
@@ -94,13 +103,12 @@ These define forms used by systems conforming to this implementation guide to ca
 | [NG HIV Combined Pharmacy Order Form Questionnaire](Questionnaire-ng-hiv-pharmacy-order-questionnaire.md) | Computable Questionnaire representing the Nigeria Combined Pharmacy Order Form for adult and paediatric ART, OI prophylaxis or treatment, TB preventive therapy, PrEP and other prescribed medicines. It also captures dispensing, counselling, medicine pickup and pharmacist medication-error feedback. |
 | [NG HIV Enhanced Adherence Counselling Form Questionnaire](Questionnaire-ng-hiv-eac-form-questionnaire.md) | Computable Questionnaire representing the Nigeria Enhanced Adherence Counselling Form. It captures client information, repeatable EAC sessions, identified adherence barriers, services and tools provided, referrals, follow-up arrangements and the post-EAC repeat viral-load outcome. |
 | [NG HIV Integrated Laboratory Order and Result Form Questionnaire](Questionnaire-ng-hiv-int-lab-form-questionnaire.md) | Computable Questionnaire representing the Nigeria HIV Integrated Laboratory Order and Result Form. It captures client and facility identifiers, viral-load and early-infant-diagnosis requests, other laboratory investigations, specimen processing details, test results and laboratory workflow sign-off. |
-| [NG Immunization Administer Vaccine Form](Questionnaire-ng-imm-administer-vaccine-form.md) | Questionnaire for recording the administration of an immunization. |
-| [NG Immunization Client Registration Form](Questionnaire-ng-imm-client-registration-form.md) | Questionnaire for registering a client for immunization services. |
-| [NG Immunization Defaulter Tracking Form](Questionnaire-ng-imm-defaulter-tracking-form.md) | Questionnaire for identifying and following up clients who have missed scheduled immunization doses. |
-| [NG Immunization Facility Registration Form](Questionnaire-ng-imm-facility-registration-form.md) | Questionnaire for registering a health facility that provides immunization services. |
-| [NG Immunization Generate Report Form](Questionnaire-ng-imm-generate-report-form.md) | Questionnaire for selecting parameters used to generate an immunization program report. |
-| [NG Immunization Manage AEFI Form](Questionnaire-ng-imm-manage-aefi-form.md) | Questionnaire for recording and managing an adverse event following immunization. |
-| [NG Immunization Updating Client Record Form](Questionnaire-ng-imm-updating-client-record-form.md) | Questionnaire for updating demographic, contact and relevant clinical information in an immunization client record. |
+| [NG Immunization Client History Update Questionnaire](Questionnaire-ng-imm-client-update-questionnaire.md) | NPHCDA IMMZ.C1 / IMMZ.C6 client history update covering primary-series status, HIV status, vaccine dose history, Vitamin A, LLIN, and reporting details. |
+| [NG Immunization Client Registration Questionnaire](Questionnaire-ng-imm-client-reg-questionnaire.md) | Computable client-registration and client-update Questionnaire based on NPHCDA IMMZ.C data elements, supporting multiple identifiers, demographics, birth data, residential address, repeatable caregivers and siblings, HIV status and pregnancy status. |
+| [NG Immunization Defaulter Tracking Questionnaire](Questionnaire-ng-defaulter-tracker-questionnaire.md) | NPHCDA IMMZ.F defaulter tracking form for client demographics, caregiver contact, and missed vaccination appointments. |
+| [NG Immunization Facility Registration Questionnaire](Questionnaire-ng-imm-facility-reg-questionnaire.md) | Computable immunization facility registration Questionnaire based on the NPHCDA IMMZ.A core data elements (IMMZ.A.DE1-DE26), including an additional unnumbered street/settlement component. It captures facility identification, organisational attributes, contacts, administrative geography and coordinates. |
+| [NG Immunization Manage AEFI Questionnaire](Questionnaire-ng-imm-manage-aefi-questionnaire.md) | Computable Nigeria Core IMMZ.J adverse-events-following-immunization (AEFI) questionnaire, including reaction onset, findings, severity, outcome, dose series, source-defined target-disease options, next-dose date, and immunization certificate metadata. Based on J-ManageAEFI.xlsx. |
+| [NG Immunization Vaccine Administration Questionnaire](Questionnaire-ng-imm-vaccine-admin-questionnaire.md) | Computable IMMZ.D vaccine-administration questionnaire capturing facility and session context, vaccine selection, contraindication screening, administration timestamp, service location, batch number, expiry, site, route, dose quantity, and administering health worker identifier, based on the national core data collection workbook. |
 | [NG TB Community and Facility Referral Questionnaire](Questionnaire-ng-tb-community-facility-referral-questionnaire.md) | Computable Questionnaire representing the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/TB 12 Tuberculosis Referral Form for Community and Facility. It captures client identification and contact information, the referring site and referral agent, reason for referral, receiving facility information, arrival at the receiving facility, and referral outcomes including confirmation of TB diagnosis and initiation of treatment. |
 | [NG TB Index Patient Contact Investigation Questionnaire](Questionnaire-ng-tb-index-patient-contact-investigation-questionnaire.md) | Computable Questionnaire representing the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/TB 10 TB Index Patient Contact Investigation Form. It captures contact-investigator information, index TB case information, consent for contact tracing, household contacts, TB symptom screening and the outcomes and actions arising from contact investigation. |
 | [NG TB Patient Referral/Transfer Questionnaire](Questionnaire-ng-tb-patient-referral-transfer-questionnaire.md) | Computable Questionnaire representing the Nigeria National Tuberculosis and Leprosy Control Programme NTBLCP/DR-TB 02 TB Patient Referral/Transfer Form. It captures patient identification, referral or transfer classification, referring and receiving facilities, TB patient classification, reason for referral, available laboratory results, HIV status, current TB and HIV medications, relevant clinical information, appointment arrangements and acknowledgement of enrolment by the receiving TB centre. |
@@ -146,7 +154,7 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [NG HIV Questionnaire](StructureDefinition-ng-hiv-questionnaire.md) | A Nigeria Core profile of the FHIR Questionnaire resource used to represent structured HIV program forms, assessments, counselling forms, and clinical data collection instruments. |
 | [NG HealthcareService](StructureDefinition-ng-healthcare-service.md) | HealthcareService profile for the Nigeria Core (service directory/referrals). |
 | [NG Immunization](StructureDefinition-ng-immunization.md) | Nigerian Profile for Immunization resource. |
-| [NG Immunization Questionnaire](StructureDefinition-ng-immunization-questionnaire.md) | Base Questionnaire profile for immunization program forms in the Nigeria Core FHIR Implementation Guide. |
+| [NG Immunization Questionnaire](StructureDefinition-ng-imm-questionnaire.md) | A Nigeria Core profile of the FHIR Questionnaire resource used to represent structured immunization programme forms, including vaccination facility registration, client registration, vaccine administration, defaulter tracking, AEFI investigation, and routine reporting instruments. |
 | [NG ImmunizationRecommendation](StructureDefinition-ng-immunization-recommendation.md) | Simple profile to convey due/overdue vaccine recommendations for a Nigerian client. |
 | [NG Insurer Organization](StructureDefinition-ng-insurer-organization.md) | Organization profile for insurance payers/HMOs |
 | [NG Invoice](StructureDefinition-ng-invoice.md) | Invoice profile for pharmacy dispensing and payment in Nigeria Core. |
@@ -213,11 +221,10 @@ These define sets of codes used by systems conforming to this implementation gui
 | [NG CarePlan Activity VS](ValueSet-ng-careplan-activity-vs.md) | ValueSet for CarePlan.activity.detail.code (demo). |
 | [NG CarePlan Category VS](ValueSet-ng-careplan-category-vs.md) | ValueSet for CarePlan.category (demo). |
 | [NG Client Identifier VS](ValueSet-ng-client-identifier-vs.md) | This ValueSet defines list of options for uniquely Identifting a Client |
-| [NG Clinical Status VS](ValueSet-ng-facility-identifier-vs.md) | The outcome of the reaction |
-| [NG Clinical Status VS](ValueSet-ng-immunization-clinical-status-vs.md) | The outcome of the reaction |
-| [NG Clinical Status VS](ValueSet-ng-pregnancy-status-vs.md) | The outcome of the Pregnancy. Pregnancy status codes value set. |
+| [NG Clinical Status VS](ValueSet-ng-imm-clinical-status-vs.md) | The outcome of the reaction |
 | [NG Current Smoking Status](ValueSet-ng-current-smoking-status-vs.md) | ValueSet for smoking status. This value set includes a set of specific SNOMED CT codes (no subtypes included) that may be used to represent smoking status. |
 | [NG Electromechanical Medical Device Identifier VS](ValueSet-ng-device-identifier-vs.md) | ValueSet selecting the 50 hypothetical electromechanical medical device identifiers (leaf concepts only) from NgDeviceIdentifierCS. Excludes category/group nodes. |
+| [NG Facility Identifier VS](ValueSet-ng-facility-identifier-vs.md) | Placeholder for list of identifiers that will be used for testing only |
 | [NG Gender or Sex VS](ValueSet-ng-gender-vs.md) | A subset of the administrative gender codes including only 'male' and 'female' |
 | [NG HIV - ARV Drugs](ValueSet-ng-hiv-arv-treatment-vs.md) | A list of codes describing the ARV Drugs. |
 | [NG HIV ART Monthly AHD Categories](ValueSet-ng-hiv-art-monthly-ahd-category-vs.md) | AHD program categories used as subsets of ART19 and ART20. |
@@ -316,6 +323,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [NG Mode Of Delivery](ValueSet-ng-pregnancy-mode-of-delivery-vs.md) | Nigeria Codes used for representing mode of delivery. |
 | [NG Patient Education Level](ValueSet-ng-patient-education-level-value-set.md) | Codes used for indicating the patient's highest qualification. |
 | [NG Pharmacy Organization Types](ValueSet-ng-pharmacy-org-type-vs.md) | Organization types for Pharmacies |
+| [NG Pregnancy Status VS](ValueSet-ng-pregnancy-status-vs.md) | The outcome of the Pregnancy. Pregnancy status codes value set. |
 | [NG Provenance Activity Codes](ValueSet-ng-provenance-activity-vs.md) | ValueSet including local provenance activity codes (anonymize, de-identify, mask, label, pseudonymize, create, delete, append, nullify, legally authenticated). |
 | [NG Provider Organization Types](ValueSet-ng-provider-org-type-vs.md) | Organization types for healthcare providers |
 | [NG Relationships VS](ValueSet-ng-relationships-vs.md) | list of persons related to a patient, but who is not a direct target of care. |
@@ -453,9 +461,10 @@ These define new code systems used by systems conforming to this implementation 
 | [NG HIV-ARV Adherence CodeSystem](CodeSystem-ng-hiv-arv-adherence-cs.md) | ARV Adherence |
 | [NG HIV-Suspicious Cancerous Treatment](CodeSystem-ng-hiv-suspicious-cancerous-treatment-cs.md) | A list of codes describing the suspicious Cancerous treatment |
 | [NG Health Status CS](CodeSystem-ng-sibling-health-status-cs.md) | This CodeSystem IMMZ.C.DE30 defines the health of the client's sibling |
+| [NG IMMZ.D.DE12 Route of delivery of the vaccine into the body](CodeSystem-ng-imm-route-admin-cs.md) | Locally defined route of administration. |
 | [NG IMMZ.D.DE4 ICD11 Vaccine Library](CodeSystem-ng-vaccine-icd-cs.md) | ICD11 code Immunization.vaccineCode. Dose/order is not encoded in codes; use protocolApplied.doseNumber[x]. |
 | [NG IMMZ.D.DE4 Vaccine Library (SNOMED CT)](CodeSystem-ng-vaccine-local-to-snomed-cs.md) | SNOMED-CT code Immunization.vaccineCode. Dose/order is not encoded in codes; use protocolApplied.doseNumber[x]. |
-| [NG IMMZ.D.DE4 Vaccine Local Codes (Dose-labelled)](CodeSystem-ng-vaccine-local.md) | Locally defined vaccine codes used for data capture and UI labels. Doses are local; external systems map at antigen/product level. |
+| [NG IMMZ.D.DE4 Vaccine Local Codes (Dose-labelled)](CodeSystem-ng-vaccine-local-cs.md) | Locally defined vaccine codes used for data capture and UI labels. Doses are local; external systems map at antigen/product level. |
 | [NG Immunization Session types CS](CodeSystem-ng-immunization-session-type-cs.md) | Type of session for immunization Could be in a fixed facility, outreach or mobile. |
 | [NG LGAs in Nigeria CS](CodeSystem-ng-lgas-cs.md) | This CodeSystem defines LGA codes and names mapped to their respective States in Nigeria. |
 | [NG Languages in Nigeria CS](CodeSystem-nigeria-languages.md) | This CodeSystem defines codes for major languages spoken across Nigeria. |
@@ -468,7 +477,6 @@ These define new code systems used by systems conforming to this implementation 
 | [NG Provenance Activity Codes](CodeSystem-ng-provenance-activity-cs.md) | Local CodeSystem defining provenance activity codes for data lifecycle operations such as anonymization, de-identification, labeling, creation, and deletion. |
 | [NG Relationships CS](CodeSystem-ng-relationship-cs.md) | This CodeSystem defines list of persons related to a patient, but who is not a direct target of care |
 | [NG States in Nigeria CS](CodeSystem-ng-states-cs.md) | This CodeSystem defines ward codes and names mapped to their respective States in Nigeria. |
-| [NG TB Quarterly DOTS and Microscopy Centre Reporting Codes](CodeSystem-ng-tb-quarterly-centre-report-cs.md) | Codes used to represent the reporting variables and centre-type stratification in the NTBLCP/TB 18 Quarterly Report on Newly Established DOTS and Microscopy Centres. |
 | [NG Vaccine contraindications CS](CodeSystem-ng-immunization-contraindication-cs.md) | A set of standardized codes used to represent clinical conditions, diagnoses, or circumstances that serve as contraindications to the administration of one or more vaccines. |
 | [Nigeria Alert Category Code System](CodeSystem-ng-alert-category-cs.md) | Categories used to classify alerts represented using the Nigeria Alert Flag profile. |
 | [Nigeria Alert Code System](CodeSystem-ng-alert-code-cs.md) | Common alert types used by Nigerian health information systems and represented using the Nigeria Alert Flag profile. |
@@ -586,7 +594,6 @@ These are example instances that show what data produced and consumed by systems
 | [Laboratory Result Observation Example](Observation-NgObservationResultsLaboratoryPathologyExample.md) | An example final haemoglobin result reported in grams per decilitre. |
 | [MNCH Referral Update Message](Communication-NgCommunication-MNCH-001.md) | Referring midwife notifies receiving facility about patient en route. |
 | [NG DR-TB Patient Discharge QuestionnaireResponse Example](QuestionnaireResponse-NgDRTBPatientDischargeQuestionnaireResponseExample.md) | Fictional DR-TB inpatient discharge response including adverse-reaction history and continuation regimen. |
-| [NG HIV ART Monthly Summary MeasureReport - July 2026 Example](MeasureReport-NgMeasureReport-HIV-ART-Monthly-001.md) | Synthetic facility-level example in which every stratifier declared by the Nigeria HIV ART Monthly Summary Measure is represented in the corresponding MeasureReport group. |
 | [NG HIV Care and ART QuestionnaireResponse - Initial ART](QuestionnaireResponse-NgHivCareArtQuestionnaireResponseInitialArt.md) | Completed synthetic response covering enrolment, ART commencement, adherence preparation, clinical evaluation and care/support services. |
 | [NG HIV Care and ART QuestionnaireResponse - Interruption and Restart](QuestionnaireResponse-NgHivCareArtQuestionnaireResponseInterruptionRestart.md) | Completed synthetic response demonstrating repeated ART interruption, adherence-preparation and care/support service groups. |
 | [NG HIV Care and ART QuestionnaireResponse - Regimen Change](QuestionnaireResponse-NgHivCareArtQuestionnaireResponseRegimenChange.md) | Completed synthetic response covering regimen substitution, drug-resistance testing and switch to second-line ART. |
@@ -595,12 +602,21 @@ These are example instances that show what data produced and consumed by systems
 | [NG HIV Integrated Laboratory Response – Extended Panel Example](QuestionnaireResponse-NgHivIntLabFormQuestionnaireResponseExtendedPanel.md) | Fictional pregnant adult viral-load response with an extended infectious-disease, cervical-screening and metabolic investigation panel. |
 | [NG HIV Integrated Laboratory Response – Routine Viral Load Example](QuestionnaireResponse-NgHivIntLabFormQuestionnaireResponseViralLoadExample.md) | Fictional adult routine viral-load response with CD4, hepatitis, syphilis, glucose and urinalysis results. |
 | [NG HIV Pharmacy Order Form Questionnaire Response Example](QuestionnaireResponse-NgHivPharmacyOrderFormQuestionnaireResponse.md) | Fictional completed adult ART pharmacy order with OI prophylaxis, 3HP, workflow sign-off and a prescribing-quantity error corrected before dispensing. |
+| [NG Immunization Client History Update QuestionnaireResponse Example](QuestionnaireResponse-ng-imm-client-update-questionnaire-response.md) | Fictional historical client vaccination record update, with national HIV/status terminology, entered dose dates and reporting officer details. |
+| [NG Immunization Client Registration QuestionnaireResponse Example](QuestionnaireResponse-NgImmClientRegQuestionnaireResponse.md) | Fictional completed IMMZ.C client registration demonstrating two identifiers, family contacts, siblings, administrative geography and Nigeria Core terminology. |
+| [NG Immunization Defaulter Tracking QuestionnaireResponse Example](QuestionnaireResponse-ng-defaulter-tracker-questionnaire-response.md) | Fictional IMMZ.F defaulter tracking response for a child who missed a scheduled immunization appointment, with multiple missed doses, caregiver contact and documented reason. |
+| [NG Immunization Facility Registration QuestionnaireResponse Example](QuestionnaireResponse-NgImmFacilityRegQuestionnaireResponse.md) | Fictional completed facility registration response using Nigeria Core terminology and the IMMZ.A questionnaire. |
+| [NG Immunization Manage AEFI QuestionnaireResponse Example](QuestionnaireResponse-ng-imm-manage-aefi-questionnaire-response.md) | Fictional mild post-vaccination reaction with recovery, associated pentavalent dose-series context, disease targets, follow-up date and demonstrative certificate metadata. |
+| [NG Immunization Vaccine Administration QuestionnaireResponse Example](QuestionnaireResponse-ng-imm-vaccine-admin-questionnaire-response.md) | Fictional IMMZ.D form recording a Pentavalent 1 dose at a fixed public PHC session, with batch, administration site, route, dose and administering worker. |
+| [NG Patient Example - HIV Care (Adult)](Patient-NgPatient-Hiv-001.md) | Fictional adult attending HIV care; the HIV diagnosis should be represented separately with a clinical resource such as Condition. |
+| [NG Patient Example - HIV Care (Pseudonymized)](Patient-NgPatient-Hiv-002.md) | Fictional pseudonymized HIV programme client for authorised, privacy-aware exchange; clinical HIV information belongs in separate resources. |
+| [NG Patient Example - Immunization (Adolescent)](Patient-NgPatient-Imm-002.md) | Fictional adolescent registered for an HPV immunization visit. |
+| [NG Patient Example - Immunization (Infant)](Patient-NgPatient-Imm-001.md) | Fictional infant enrolled for routine childhood immunization; caregiver contact supplied. |
 | [NG TB Community and Facility Referral QuestionnaireResponse Example](QuestionnaireResponse-NgTBComsFacilityRefQxResponseExample.md) | Fictional closed-loop community-to-facility TB referral with diagnostic and treatment outcome. |
 | [NG TB Index Patient Contact Investigation QuestionnaireResponse Example](QuestionnaireResponse-NgTBIndexPatientContactInvestigationQuestionnaireResponseExample.md) | Fictional contact-investigation response with three household contacts and different screening outcomes. |
 | [NG TB Patient Referral/Transfer QuestionnaireResponse Example](QuestionnaireResponse-NgTBPatientReferralTransferQuestionnaireResponseExample.md) | Fictional completed DR-TB referral/transfer response including receiving-centre acknowledgement. |
 | [NG TB Patient Treatment Card QuestionnaireResponse Example](QuestionnaireResponse-NgTBTreatmQxResponseExample.md) | Fictional longitudinal TB treatment-card response with diagnostic results, treatment monitoring, adherence records and outcome. |
 | [NG TB Preventive Therapy QuestionnaireResponse Example](QuestionnaireResponse-NgTBPreventiveTherapyQuestionnaireResponseExample.md) | Fictional TPT-card response for a household contact receiving isoniazid preventive therapy with repeated drug collections. |
-| [NG TB Quarterly DOTS and Microscopy Centre MeasureReport Example](MeasureReport-NgMeasureReport-TB-Quarterly-DOTS-Microscopy-001.md) | Synthetic Quarter 2, 2026 example of the NTBLCP/TB 18 quarterly report. The example demonstrates aggregate counts, centre-type stratification, cumulative centre totals and population-to-centre ratios. |
 | [NG TB Specimen Examination Request Follow-up QuestionnaireResponse Example](QuestionnaireResponse-NgTBSpecimenExamQxResponseExample.md) | Fictional NTBLCP/TB 02A follow-up specimen request demonstrating the conditional follow-up month. |
 | [NG TB Specimen Examination Request Questionnaire Response Example](QuestionnaireResponse-NgTBSpecimenExamRxQuestionnaireResponse.md) | Fictional completed NTBLCP/TB 02A specimen examination request for a patient with presumptive pulmonary drug-sensitive TB. Xpert/MTB/RIF and smear for AFB are requested on two sputum specimens. |
 | [NG TB Specimen Examination Request QuestionnaireResponse Example](QuestionnaireResponse-NgTBSpecimenExRxQxResponseEg.md) | Fictional completed NTBLCP/TB 02A specimen examination request for a patient undergoing TB diagnosis. |
