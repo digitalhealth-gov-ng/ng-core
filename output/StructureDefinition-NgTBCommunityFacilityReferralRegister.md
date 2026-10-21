@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgTBCommunityFacilityReferralRegister | *Version*:0.0.0 |
-| Draft as of 2026-10-17 | *Computable Name*:NgTBCommunityFacilityReferralRegister |
+| Draft as of 2026-10-21 | *Computable Name*:NgTBCommunityFacilityReferralRegister |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.10 | |
 
  
@@ -46,7 +46,7 @@ Other representations of profile: [CSV](StructureDefinition-NgTBCommunityFacilit
   "name" : "NgTBCommunityFacilityReferralRegister",
   "title" : "NG TB Community and Facility Referral Register",
   "status" : "draft",
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -9,13 +9,13 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/Library/NgNHMISMonthlyLogic | *Version*:0.0.0 |
-| Draft as of 2026-10-17 | *Computable Name*:NgNHMISMonthlyLogic |
+| Draft as of 2026-10-21 | *Computable Name*:NgNHMISMonthlyLogic |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.28.3 | |
 
  
 Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure. 
 
-**Exception parsing generated Narrative (see /var/folders/pl/d3d0hyl563v5psz22n2bxwrw0000gn/T/liquid-2c858633-02d2-4ab6-9f54-ece0e2d985ad.html): Malformed XHTML: Found "</code>" expecting "</DateTime>" at line 185 column 8**
+**Exception parsing generated Narrative (see /var/folders/pl/d3d0hyl563v5psz22n2bxwrw0000gn/T/liquid-558c1029-eede-4d70-a73c-e57c59a84cf6.html): Malformed XHTML: Found "</code>" expecting "</DateTime>" at line 185 column 8**
 
 
 
@@ -41,7 +41,7 @@ Demonstration patient-based outpatient attendance and female attendee criteria f
       "code" : "logic-library"
     }]
   },
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

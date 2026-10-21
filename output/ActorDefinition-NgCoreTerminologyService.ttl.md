@@ -8,7 +8,7 @@
 
 | |
 | :--- |
-| Draft as of 2026-10-17 |
+| Draft as of 2026-10-21 |
 
 [Raw ttl](ActorDefinition-NgCoreTerminologyService.ttl) | [Download](ActorDefinition-NgCoreTerminologyService.ttl)
 

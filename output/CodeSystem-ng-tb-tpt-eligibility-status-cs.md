@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-tb-tpt-eligibility-status-cs | *Version*:0.0.0 |
-| Active as of 2026-10-17 | *Computable Name*:NgTbTPTEligibilityStatusCS |
+| Active as of 2026-10-21 | *Computable Name*:NgTbTPTEligibilityStatusCS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.90 | |
 
  
@@ -37,7 +37,7 @@ Observation codes used for indicating whether the patient is eligible for TPT.
   "title" : "TB Eligility Status for TPT Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

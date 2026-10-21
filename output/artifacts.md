@@ -622,6 +622,9 @@ These are example instances that show what data produced and consumed by systems
 | [NG TB Specimen Examination Request QuestionnaireResponse Example](QuestionnaireResponse-NgTBSpecimenExRxQxResponseEg.md) | Fictional completed NTBLCP/TB 02A specimen examination request for a patient undergoing TB diagnosis. |
 | [NG TB Treatment Interruption Tracking QuestionnaireResponse Example](QuestionnaireResponse-NgTBTreatmentInterruptionTrackingQuestionnaireResponseExample.md) | Fictional TB treatment-interruption tracing response showing three successive tracking attempts. |
 | [NHMIS Monthly Outpatient Attendance Measure Report](MeasureReport-NgMeasureReport-NHMIS-001.md) | A summary MeasureReport containing the total outpatient attendance reported by a health facility in Ondo State for July 2026. |
+| [NgImmDefaulterFollowUpTaskExample](Task-NgImmDefaulterFollowUpTaskExample.md) |  |
+| [NgImmDefaulterTrackingResponseTxExample](QuestionnaireResponse-NgImmDefaulterTrackingResponseTxExample.md) |  |
+| [NgImmDefaulterTrackingTransactionBundleExample](Bundle-NgImmDefaulterTrackingTransactionBundleExample.md) | Atomic submission of defaulter tracking response and CHW follow-up Task. |
 | [Nigeria ANC Referral Service Request Example](ServiceRequest-NgServiceRequest-001.md) | An urgent referral request for a pregnant patient attending antenatal care in Ondo State to receive specialist assessment for high blood pressure. |
 | [Nigeria Diagnostic Report Example](DiagnosticReport-NgDiagnosticReportExample.md) | An example final laboratory report for a full blood count test. The referenced resources represent resources held on the Nigeria Core testing sandbox. |
 | [Nigeria Health Insurance Organization Example](Organization-NgInsurerOrganization-001.md) | An example health maintenance organization providing health insurance coverage in Ondo State. |

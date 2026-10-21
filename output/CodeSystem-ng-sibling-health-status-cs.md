@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-sibling-health-status-cs | *Version*:0.0.0 |
-| Active as of 2026-10-17 | *Computable Name*:NgSiblingHealthStatusCS |
+| Active as of 2026-10-21 | *Computable Name*:NgSiblingHealthStatusCS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.86 | |
 
  
@@ -37,7 +37,7 @@ This CodeSystem IMMZ.C.DE30 defines the health of the client's sibling
   "title" : "NG Health Status CS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

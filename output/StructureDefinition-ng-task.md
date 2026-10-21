@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-task | *Version*:0.0.0 |
-| Draft as of 2026-10-17 | *Computable Name*:NgTask |
+| Draft as of 2026-10-21 | *Computable Name*:NgTask |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.78 | |
 
  
@@ -19,7 +19,7 @@ Task profile for the Nigeria Core (referrals, claims, pharmacy, devices).
 
 * Use this Profile: [Bundle NG Referral MNCH](StructureDefinition-ng-mnch-referral-bundle.md)
 * Refer to this Profile: [NG Communication](StructureDefinition-ng-communication.md)
-* Examples for this Profile: [Task/NgTask-001](Task-NgTask-001.md)
+* Examples for this Profile: [Task/NgImmDefaulterFollowUpTaskExample](Task-NgImmDefaulterFollowUpTaskExample.md) and [Task/NgTask-001](Task-NgTask-001.md)
 * CapabilityStatements using this Profile: [Authoritative Nigeria Core Server Requirements](CapabilityStatement-NgCoreServerRequirements.md), [Nigeria Core General Hospital Requestor Capability](CapabilityStatement-NgGeneralHospitalRequestorCapability.md), [Nigeria Core General Hospital Responder Capability](CapabilityStatement-NgGeneralHospitalResponderCapability.md), [Nigeria Core Tertiary Referral Requestor Capability](CapabilityStatement-NgTertiaryRequestorCapability.md) and [Nigeria Core Tertiary Referral Responder Capability](CapabilityStatement-NgTertiaryResponderCapability.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ng.gov.digitalhealth.fhir-ig|current/StructureDefinition/StructureDefinition-ng-task.json)
@@ -49,7 +49,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-task.csv), [Excel
   "name" : "NgTask",
   "title" : "NG Task",
   "status" : "draft",
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

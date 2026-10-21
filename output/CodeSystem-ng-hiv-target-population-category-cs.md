@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-hiv-target-population-category-cs | *Version*:0.0.0 |
-| Active as of 2026-10-17 | *Computable Name*:NgHivTargetPopulationCategoryCS |
+| Active as of 2026-10-21 | *Computable Name*:NgHivTargetPopulationCategoryCS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.16.59 | |
 
  
@@ -38,7 +38,7 @@ Codes used for representing the patient's target population category
   "title" : "Target Population Category Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

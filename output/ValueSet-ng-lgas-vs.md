@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-lgas-vs | *Version*:0.0.0 |
-| Active as of 2026-10-17 | *Computable Name*:NgLgasVS |
+| Active as of 2026-10-21 | *Computable Name*:NgLgasVS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.123 | |
 
  
@@ -76,7 +76,7 @@ The administrative Local Government Areas where a person or a facility is.
   "title" : "NG LGAs VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

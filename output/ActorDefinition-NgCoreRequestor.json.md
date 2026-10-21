@@ -8,7 +8,7 @@
 
 | |
 | :--- |
-| Draft as of 2026-10-17 |
+| Draft as of 2026-10-21 |
 
 [Raw json](ActorDefinition-NgCoreRequestor.json) | [Download](ActorDefinition-NgCoreRequestor.json)
 

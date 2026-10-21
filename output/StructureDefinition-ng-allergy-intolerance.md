@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance | *Version*:0.0.0 |
-| Draft as of 2026-10-17 | *Computable Name*:NgAllergyIntolerance |
+| Draft as of 2026-10-21 | *Computable Name*:NgAllergyIntolerance |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.17 | |
 
  
@@ -47,7 +47,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-allergy-intoleran
   "name" : "NgAllergyIntolerance",
   "title" : "NG Allergy Intolerance",
   "status" : "draft",
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

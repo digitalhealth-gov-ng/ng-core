@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-medication-dispense | *Version*:0.0.0 |
-| Draft as of 2026-10-17 | *Computable Name*:NgMedicationDispense |
+| Draft as of 2026-10-21 | *Computable Name*:NgMedicationDispense |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.50 | |
 
  
@@ -48,7 +48,7 @@ Other representations of profile: [CSV](StructureDefinition-ng-medication-dispen
   "name" : "NgMedicationDispense",
   "title" : "NG MedicationDispense",
   "status" : "draft",
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

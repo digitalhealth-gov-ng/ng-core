@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-wards-vs | *Version*:0.0.0 |
-| Active as of 2026-10-17 | *Computable Name*:NgWardsVS |
+| Active as of 2026-10-21 | *Computable Name*:NgWardsVS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.170 | |
 
  
@@ -60,7 +60,7 @@ The administrative Ward (within an LGA) where a person or a facility is.
   "title" : "NG Wards VS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

@@ -7661,6 +7661,52 @@ Nigeria Core SHALL use FHIR R4 4.0.1 together with the latest reviewed and expli
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Task"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Task-NgImmDefaulterFollowUpTaskExample.html"
+      }],
+      "reference" : {
+        "reference" : "Task/NgImmDefaulterFollowUpTaskExample"
+      },
+      "name" : "NgImmDefaulterFollowUpTaskExample",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-task"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "QuestionnaireResponse"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "QuestionnaireResponse-NgImmDefaulterTrackingResponseTxExample.html"
+      }],
+      "reference" : {
+        "reference" : "QuestionnaireResponse/NgImmDefaulterTrackingResponseTxExample"
+      },
+      "name" : "NgImmDefaulterTrackingResponseTxExample",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-NgImmDefaulterTrackingTransactionBundleExample.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/NgImmDefaulterTrackingTransactionBundleExample"
+      },
+      "name" : "NgImmDefaulterTrackingTransactionBundleExample",
+      "description" : "Atomic submission of defaulter tracking response and CHW follow-up Task.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Measure"
       },
       {

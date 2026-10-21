@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/NgHivArtRegister | *Version*:0.0.0 |
-| Draft as of 2026-10-17 | *Computable Name*:NgHivArtRegister |
+| Draft as of 2026-10-21 | *Computable Name*:NgHivArtRegister |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.42.4 | |
 
  
@@ -46,7 +46,7 @@ Other representations of profile: [CSV](StructureDefinition-NgHivArtRegister.csv
   "name" : "NgHivArtRegister",
   "title" : "NG HIV National ART Register",
   "status" : "draft",
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

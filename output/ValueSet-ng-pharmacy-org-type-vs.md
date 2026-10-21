@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-pharmacy-org-type-vs | *Version*:0.0.0 |
-| Active as of 2026-10-17 | *Computable Name*:NgPharmacyOrganizationVS |
+| Active as of 2026-10-21 | *Computable Name*:NgPharmacyOrganizationVS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.131 | |
 
  
@@ -56,7 +56,7 @@ Organization types for Pharmacies
   "title" : "NG Pharmacy Organization Types",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",

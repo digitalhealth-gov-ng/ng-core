@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-results-specimen-type-vs | *Version*:0.0.0 |
-| Active as of 2026-10-17 | *Computable Name*:NgResultsSpecimenTypeVS |
+| Active as of 2026-10-21 | *Computable Name*:NgResultsSpecimenTypeVS |
 | *Other Identifiers:*OID:2.16.840.1.113884.3.9944.1.48.146 | |
 | **Copyright/Legal**: This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement | |
 
@@ -60,7 +60,7 @@ Specimen Type codes value set.
   "title" : "Results Specimen Type",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-17T23:04:28+01:00",
+  "date" : "2026-10-21T08:15:27+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",
