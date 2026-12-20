@@ -10,7 +10,7 @@
   fhir:Resource.id [ fhir:value "ng-tb-active-tb-diagnosis-vs"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet ng-tb-active-tb-diagnosis-vs</b></p><a name=\"ng-tb-active-tb-diagnosis-vs\"> </a><a name=\"hcng-tb-active-tb-diagnosis-vs\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/427099000\">427099000</a></td><td>Active tuberculosis</td></tr><tr><td><a href=\"http://snomed.info/id/11999007\">11999007</a></td><td>Inactive tuberculosis</td></tr></table></li></ul></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet ng-tb-active-tb-diagnosis-vs</b></p><a name=\"ng-tb-active-tb-diagnosis-vs\"> </a><a name=\"hcng-tb-active-tb-diagnosis-vs\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/56717001\">56717001</a></td><td>Tuberculosis</td></tr><tr><td><a href=\"http://snomed.info/id/11999007\">11999007</a></td><td>Inactive tuberculosis</td></tr><tr><td><a href=\"http://snomed.info/id/700272008\">700272008</a></td><td>Tuberculosis of respiratory system</td></tr><tr><td><a href=\"http://snomed.info/id/154283005\">154283005</a></td><td>Pulmonary tuberculosis</td></tr></table></li></ul></div>"
   ] ;
   fhir:ValueSet.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/ValueSet/ng-tb-active-tb-diagnosis-vs"] ;
   fhir:ValueSet.identifier [
@@ -18,12 +18,12 @@
      fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
      fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113884.3.9944.1.48.152" ]
   ] ;
-  fhir:ValueSet.version [ fhir:value "0.0.0"] ;
+  fhir:ValueSet.version [ fhir:value "0.1.0"] ;
   fhir:ValueSet.name [ fhir:value "NgTBActiveTBDiagnosisVS"] ;
   fhir:ValueSet.title [ fhir:value "TB Active TB Diagnosis Codes"] ;
   fhir:ValueSet.status [ fhir:value "active"] ;
   fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-10-21T08:15:27+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-20T08:09:15+01:00"^^xsd:dateTime] ;
   fhir:ValueSet.publisher [ fhir:value "NDHI"] ;
   fhir:ValueSet.contact [
      fhir:index 0 ;
@@ -50,12 +50,20 @@
        fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
        fhir:ValueSet.compose.include.concept [
          fhir:index 0 ;
-         fhir:ValueSet.compose.include.concept.code [ fhir:value "427099000" ] ;
-         fhir:ValueSet.compose.include.concept.display [ fhir:value "Active tuberculosis" ]
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "56717001" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Tuberculosis" ]
        ], [
          fhir:index 1 ;
          fhir:ValueSet.compose.include.concept.code [ fhir:value "11999007" ] ;
          fhir:ValueSet.compose.include.concept.display [ fhir:value "Inactive tuberculosis" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "700272008" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Tuberculosis of respiratory system" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "154283005" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Pulmonary tuberculosis" ]
        ]
      ]
   ] .

@@ -1,12 +1,20 @@
 {
   "resourceType" : "ImplementationGuide",
   "id" : "ng.gov.digitalhealth.fhir-ig",
+  "language" : "en",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide ng.gov.digitalhealth.fhir-ig</b></p><a name=\"ng.gov.digitalhealth.fhir-ig\"> </a><a name=\"hcng.gov.digitalhealth.fhir-ig\"> </a><h2>NigeriaCore</h2><p>The official URL for this implementation guide is: </p><pre>https://fhir-ig.digitalhealth.gov.ng/ImplementationGuide/ng.gov.digitalhealth.fhir-ig</pre><div><p>The Nigeria Core Implementation Guide defines the minimum set of FHIR RESTful interactions for each of the Nigeria Core Profiles to access patient data. The Profiles are updated monthly to support the latest requirements from The Nigeria Digital in Health Initiative under Sector Wide Approach (SWaP) for Health Information in Nigeria.</p>\n</div></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide ng.gov.digitalhealth.fhir-ig</b></p><a name=\"ng.gov.digitalhealth.fhir-ig\"> </a><a name=\"hcng.gov.digitalhealth.fhir-ig\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: en</p></div><h2>NigeriaCore</h2><p>The official URL for this implementation guide is: </p><pre>https://fhir-ig.digitalhealth.gov.ng/ImplementationGuide/ng.gov.digitalhealth.fhir-ig</pre><div><p>The Nigeria Core Implementation Guide defines the minimum set of FHIR RESTful interactions for each of the Nigeria Core Profiles to access patient data. The Profiles are updated monthly to support the latest requirements from The Nigeria Digital in Health Initiative under Sector Wide Approach (SWaP) for Health Information in Nigeria.</p>\n</div></div>"
   },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.identifier",
+    "valueIdentifier" : {
+      "system" : "urn:ietf:rfc:3986",
+      "value" : "urn:oid:2.16.840.1.113884.3.9944.1"
+    }
+  }],
   "url" : "https://fhir-ig.digitalhealth.gov.ng/ImplementationGuide/ng.gov.digitalhealth.fhir-ig",
-  "version" : "0.0.0",
+  "version" : "0.1.0",
   "name" : "NigeriaCore",
   "title" : "Nigeria Core - FHIR Implementation Guide",
   "status" : "draft",
@@ -38,13 +46,13 @@
     }],
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   },
   {
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7_fhir_uv_ips",
@@ -53,21 +61,33 @@
     "version" : "2.0.1"
   },
   {
-    "id" : "smart_who_int_hiv",
-    "uri" : "http://smart.who.int/hiv/ImplementationGuide/smart.who.int.hiv",
-    "packageId" : "smart.who.int.hiv",
-    "version" : "1.0.0"
+    "id" : "hl7_fhir_uv_ipa",
+    "uri" : "http://hl7.org/fhir/uv/ipa/ImplementationGuide/hl7.fhir.uv.ipa",
+    "packageId" : "hl7.fhir.uv.ipa",
+    "version" : "1.1.0"
   },
   {
     "id" : "hl7_fhir_uv_xver_r5_r4",
     "uri" : "http://hl7.org/fhir/uv/xver/ImplementationGuide/hl7.fhir.uv.xver-r5.r4",
     "packageId" : "hl7.fhir.uv.xver-r5.r4",
     "version" : "0.1.0"
+  },
+  {
+    "id" : "hl7_fhir_uv_cql",
+    "uri" : "http://hl7.org/fhir/uv/cql/ImplementationGuide/hl7.fhir.uv.cql",
+    "packageId" : "hl7.fhir.uv.cql",
+    "version" : "2.0.0"
+  },
+  {
+    "id" : "hl7_fhir_uv_crmi",
+    "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
+    "packageId" : "hl7.fhir.uv.crmi",
+    "version" : "2.0.0"
   }],
   "definition" : {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.0"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -116,6 +136,17 @@
     {
       "extension" : [{
         "url" : "code",
+        "valueCode" : "path-binary"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/cql"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
         "valueCode" : "autoload-resources"
       },
       {
@@ -127,7 +158,7 @@
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -138,11 +169,33 @@
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -365,6 +418,17 @@
         "valueString" : "true"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "i18n-default-lang"
+      },
+      {
+        "url" : "value",
+        "valueString" : "en"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     }],
     "resource" : [{
       "extension" : [{
@@ -393,6 +457,18 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Immunization"
+      }],
+      "reference" : {
+        "reference" : "Immunization/NgImmUpdatedBCG01"
+      },
+      "name" : "BCG vaccine administered",
+      "description" : "BCG vaccine administered at birth",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
       }],
       "reference" : {
@@ -417,38 +493,98 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
+        "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/ng-ips-bundle"
+        "reference" : "Bundle/NgCatchupVaccinationBundle01"
       },
-      "name" : "Bundle NG (IPS)",
-      "description" : "This profile represents the constraints applied to the Bundle resource by the International Patient Summary (IPS) FHIR Implementation Guide.",
-      "exampleBoolean" : false
+      "name" : "Bundle - Example Immunization - Catch-up Vaccination Encounter Transaction",
+      "description" : "Synthetic catch-up transaction after defaulter follow-up: one encounter and three administered doses for Ada Okafor, with supporting resources.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
+        "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/ng-aefi-report-bundle"
+        "reference" : "Bundle/NgChildImmunizationSummaryBundle01"
       },
-      "name" : "Bundle NG AEFI Report",
-      "description" : "Minimal transaction bundle to report an AEFI with Patient, Immunization, AdverseEvent, and supporting data.",
-      "exampleBoolean" : false
+      "name" : "Bundle - Example Immunization - Child Registration and Summary",
+      "description" : "Synthetic child registration and BCG immunization summary using Nigeria Core.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
+        "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/ng-imm-smart-scheduler-bundle"
+        "reference" : "Bundle/NgCompleteChildImmunizationSummaryBundle01"
       },
-      "name" : "Bundle NG Immunization SMART Scheduler",
-      "description" : "A minimal transaction bundle to schedule an immunization visit with optional recommendations.",
-      "exampleBoolean" : false
+      "name" : "Bundle - Example Immunization - Child Summary Document",
+      "description" : "Synthetic longitudinal immunization summary containing seven documented vaccine administrations, including three catch-up doses.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      }],
+      "reference" : {
+        "reference" : "Bundle/NgDefaulterFollowupTransactionBundle01"
+      },
+      "name" : "Bundle - Example Immunization - Defaulter Follow-up Transaction",
+      "description" : "Records a completed tracing activity and updates the existing Task for Ada Okafor.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      }],
+      "reference" : {
+        "reference" : "Bundle/NgDefaulterTrackingTaskAssignmentBundle01"
+      },
+      "name" : "Bundle - Example Immunization - Defaulter Tracking Task Assignment",
+      "description" : "Synthetic document describing a requested follow-up for a missed immunization visit.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      }],
+      "reference" : {
+        "reference" : "Bundle/NgSmartImmunizationSchedulerBundle01"
+      },
+      "name" : "Bundle - Example Immunization - Smart Scheduler Transaction",
+      "description" : "Synthetic overdue IPV 2 recommendation and proposed appointment.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      }],
+      "reference" : {
+        "reference" : "Bundle/NgVaccinationEncounterWeek10Bundle01"
+      },
+      "name" : "Bundle - Example Immunization - Week 10 Vaccination Encounter Transaction",
+      "description" : "Synthetic transaction for Ada Okafor: one encounter and three vaccine administrations, with supporting resources.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      }],
+      "reference" : {
+        "reference" : "Bundle/NgAEFIReportingTransactionBundle01"
+      },
+      "name" : "Bundle - Example Immunization AEFI Reporting Transaction",
+      "description" : "Synthetic notification of fever following catch-up vaccination for Ada Okafor.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -468,10 +604,22 @@
         "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/ng-mnch-referral-bundle"
+        "reference" : "StructureDefinition/ng-ips-bundle"
       },
-      "name" : "Bundle NG Referral MNCH",
-      "description" : "Transaction bundle for MNCH referrals between facilities and/or payers.\nMUST contain a Patient and a ServiceRequest (the referral order).\nOptional entries (Communication, Task, etc.) may support initiation, response, and tracking.",
+      "name" : "Bundle NG-SHR - Shared Health Records - (IPS)",
+      "description" : "This profile represents the constraints applied to the Bundle resource by the International Patient Summary (IPS) FHIR Implementation Guide.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/ng-catchup-vaccination"
+      },
+      "name" : "Catch-up Vaccination",
+      "description" : "Indicates whether the vaccine administration is part of a catch-up vaccination activity.",
       "exampleBoolean" : false
     },
     {
@@ -525,6 +673,18 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Composition"
+      }],
+      "reference" : {
+        "reference" : "Composition/NgImmUpdatedComposition01"
+      },
+      "name" : "Composition for attested updated immunization bundle",
+      "description" : "Composition for attested updated immunization bundle document",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-composition"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Consent"
       }],
       "reference" : {
@@ -557,18 +717,6 @@
       "name" : "Coverage - Chika",
       "description" : "Chika's Truth HMO Policy",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-coverage"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ng-diagnostic-report"
-      },
-      "name" : "DiagnosticReport (IPS)",
-      "description" : "This profile constrains the DiagnosticReport resource to represent diagnostic test and procedure reports in a patient summary.",
-      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1176,10 +1324,10 @@
         "valueString" : "RelatedPerson"
       }],
       "reference" : {
-        "reference" : "RelatedPerson/NgRelatedPerson-001"
+        "reference" : "RelatedPerson/NgRelatedPerson-003"
       },
-      "name" : "Example Ng RelatedPerson (Brother)",
-      "description" : "Older brother of NgPatient-003.",
+      "name" : "Example Ng RelatedPerson (Another Brother)",
+      "description" : "Brother of NgPatient-001.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-related-person"
     },
     {
@@ -1188,10 +1336,10 @@
         "valueString" : "RelatedPerson"
       }],
       "reference" : {
-        "reference" : "RelatedPerson/NgRelatedPerson-003"
+        "reference" : "RelatedPerson/NgRelatedPerson-001"
       },
       "name" : "Example Ng RelatedPerson (Brother)",
-      "description" : "Brother of NgPatient-001.",
+      "description" : "Older brother of NgPatient-003.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-related-person"
     },
     {
@@ -1205,6 +1353,18 @@
       "name" : "Example Ng RelatedPerson (Sister)",
       "description" : "Younger sister of NgPatient-003.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-related-person"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      }],
+      "reference" : {
+        "reference" : "Library/ExampleMeasureLogic"
+      },
+      "name" : "Example NHMIS Measure Logic",
+      "description" : "Illustrative CQL logic defining the populations for\nan outpatient service utilisation proportion measure.",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1425,6 +1585,18 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      }],
+      "reference" : {
+        "reference" : "Bundle/bundle-example-mnch-referral-initiation"
+      },
+      "name" : "MNCH Referral Initiation — NG IPS Document Bundle",
+      "description" : "Synthetic patient summary documenting initiation of an antenatal maternal\nreferral from a primary health centre to a general hospital. Includes the\nreferral order, coordination task, care plan, pregnancy status, vital signs,\nclinical problem, patient, author and receiving facility.",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Communication"
       }],
       "reference" : {
@@ -1561,25 +1733,25 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-bundle-identifier-vs"
-      },
-      "name" : "NG Bundle Identifier Codes",
-      "description" : "ValueSet including all local bundle identifier codes for use cases.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       }],
       "reference" : {
         "reference" : "CodeSystem/ng-bundle-identifier-cs"
       },
-      "name" : "NG Bundle Identifier Codes",
+      "name" : "NG Bundle Identifier CodeSystem",
       "description" : "Local CodeSystem defining standard bundle identifiers.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-bundle-identifier-vs"
+      },
+      "name" : "NG Bundle Identifier ValueSet",
+      "description" : "ValueSet including all local bundle identifier codes for use cases.",
       "exampleBoolean" : false
     },
     {
@@ -1888,26 +2060,22 @@
         "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/ng-documents"
+        "reference" : "StructureDefinition/ng-diagnostic-report"
       },
-      "name" : "NG Document Reference",
-      "description" : "Profile for indexing and exchanging\nclinical, administrative, and public-health documents \nassociated with a patient.",
+      "name" : "NG DiagnosticReport (from IPS)",
+      "description" : "This profile constrains the DiagnosticReport resource to represent diagnostic test and procedure reports in a patient summary.",
       "exampleBoolean" : false
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Questionnaire"
-      },
-      {
-        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
-        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
+        "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
-        "reference" : "Questionnaire/ng-drtb-patient-discharge-questionnaire"
+        "reference" : "StructureDefinition/ng-documents"
       },
-      "name" : "NG DR-TB Patient Discharge Questionnaire",
-      "description" : "Computable Questionnaire representing the Nigeria National Tuberculosis and\nLeprosy Control Programme NTBLCP/DR-TB 06 DR-TB In-Patient Discharge Form.\nIt captures treatment-centre information, patient demographics and contact\ninformation, admission and discharge information, DR-TB registration and\ntreatment initiation, comorbidities, treatment received during admission,\nadverse reactions, the regimen to be continued following discharge,\nmedication supply at discharge, receiving facility and programme contacts,\nand responsible treatment-centre clinical personnel.",
+      "name" : "NG Document Reference",
+      "description" : "Profile for indexing and exchanging\nclinical, administrative, and public-health documents \nassociated with a patient.",
       "exampleBoolean" : false
     },
     {
@@ -2605,25 +2773,25 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-transfer-reason-vs"
-      },
-      "name" : "NG HIV Care and Treatment Transfer Reasons",
-      "description" : "Reasons for transfer printed on the Nigeria HIV Care and Treatment Transfer Form.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       }],
       "reference" : {
         "reference" : "CodeSystem/ng-hiv-transfer-reason-cs"
       },
-      "name" : "NG HIV Care and Treatment Transfer Reasons",
+      "name" : "NG HIV Care and Treatment Transfer Reasons CodeSystem",
       "description" : "Reasons for transferring a client between HIV treatment sites, transcribed from the November 2025 HIV Care and Treatment Transfer Form.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-transfer-reason-vs"
+      },
+      "name" : "NG HIV Care and Treatment Transfer Reasons ValueSet",
+      "description" : "Reasons for transfer printed on the Nigeria HIV Care and Treatment Transfer Form.",
       "exampleBoolean" : false
     },
     {
@@ -2717,25 +2885,25 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-eac-given-vs"
-      },
-      "name" : "NG HIV EAC Given",
-      "description" : "Codes used for representing the EAC given.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       }],
       "reference" : {
         "reference" : "CodeSystem/ng-hiv-eac-given-cs"
       },
-      "name" : "NG HIV EAC Given",
+      "name" : "NG HIV EAC Given CodeSystem",
       "description" : "Codes used for representing the Enhanced Adherence Councilling (EAC) given.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-eac-given-vs"
+      },
+      "name" : "NG HIV EAC Given ValueSet",
+      "description" : "Codes used for representing the EAC given.",
       "exampleBoolean" : false
     },
     {
@@ -2765,25 +2933,25 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-hiv-eac-register-virologic-failure-cause-vs"
-      },
-      "name" : "NG HIV EAC Register Suspected Causes of Virologic Failure",
-      "description" : "Suspected virologic-failure causes permitted in column A19 of the EAC Monitoring Register.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       }],
       "reference" : {
         "reference" : "CodeSystem/ng-hiv-eac-register-virologic-failure-cause-cs"
       },
-      "name" : "NG HIV EAC Register Suspected Causes of Virologic Failure",
+      "name" : "NG HIV EAC Register Suspected Causes of Virologic Failure CodeSystem",
       "description" : "Codes printed in the Enhanced Adherence Counselling Monitoring Register for\nrecording the suspected cause or causes of virologic failure after EAC.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-hiv-eac-register-virologic-failure-cause-vs"
+      },
+      "name" : "NG HIV EAC Register Suspected Causes of Virologic Failure ValueSet",
+      "description" : "Suspected virologic-failure causes permitted in column A19 of the EAC Monitoring Register.",
       "exampleBoolean" : false
     },
     {
@@ -4153,6 +4321,30 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureMap"
+      }],
+      "reference" : {
+        "reference" : "StructureMap/ng-imm-client-registration-map"
+      },
+      "name" : "NG IMMZ.C Client Registration Extraction",
+      "description" : "Extracts demographics and repeatable identifiers and caregivers into a new NgPatient candidate. Reconcile identifiers and validate before create or merge.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureMap"
+      }],
+      "reference" : {
+        "reference" : "StructureMap/ng-imm-vaccine-administration-map"
+      },
+      "name" : "NG IMMZ.D Vaccine Administration Extraction",
+      "description" : "Extracts confirmed administrations from a context-enriched Bundle into an NgImmunization and copies verified registry and encounter entries into a collection Bundle.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
       }],
       "reference" : {
@@ -4196,6 +4388,30 @@
       },
       "name" : "NG IMMZ.D.DE4 Vaccine Local Codes (Dose-labelled)",
       "description" : "Locally defined vaccine codes used for data capture and UI labels. Doses are local; external systems map at antigen/product level.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureMap"
+      }],
+      "reference" : {
+        "reference" : "StructureMap/ng-imm-defaulter-tracking-map"
+      },
+      "name" : "NG IMMZ.F Defaulter Tracking Extraction",
+      "description" : "Creates a confirmed defaulter follow-up encounter and reuses verified registry resources.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureMap"
+      }],
+      "reference" : {
+        "reference" : "StructureMap/ng-imm-aefi-questionnaire-map"
+      },
+      "name" : "NG IMMZ.J Manage AEFI Extraction",
+      "description" : "Reuses verified AEFI assessment context and creates a national AllergyIntolerance only after clinical authorization.",
       "exampleBoolean" : false
     },
     {
@@ -4866,7 +5082,7 @@
       "reference" : {
         "reference" : "CodeSystem/ng-mdcn-cs"
       },
-      "name" : "NG Practitioner Identifier CS",
+      "name" : "NG Practitioner Identifier CodeSystem",
       "description" : "This CodeSystem IMMZ.C.DE14 defines placeholder codes to manage physician identifiers in Nigeria.",
       "exampleBoolean" : false
     },
@@ -4878,7 +5094,7 @@
       "reference" : {
         "reference" : "CodeSystem/ng-pcn-cs"
       },
-      "name" : "NG Practitioner Identifier CS",
+      "name" : "NG Practitioner Identifier PCN CodeSystem",
       "description" : "This CodeSystem defines placeholder codes to manage Pharmcists' identifiers in Nigeria validated at  https://pcn.gov.ng/practice-number.",
       "exampleBoolean" : false
     },
@@ -4974,7 +5190,7 @@
       "reference" : {
         "reference" : "CodeSystem/ng-provenance-activity-cs"
       },
-      "name" : "NG Provenance Activity Codes",
+      "name" : "NG Provenance Activity CodeSystem",
       "description" : "Local CodeSystem defining provenance activity codes for data lifecycle operations such as anonymization, de-identification, labeling, creation, and deletion.",
       "exampleBoolean" : false
     },
@@ -5312,6 +5528,22 @@
       },
       "name" : "NG TB Laboratory Register",
       "description" : "Logical model for the Nigeria National Tuberculosis and Leprosy Control\nProgramme NTBLCP/TB 04 TB Laboratory Register for Xpert MTB/RIF assay,\nAFB microscopy and other TB diagnostic tests. One model instance represents\na laboratory register and contains repeatable laboratory entries corresponding\nto individual patient/specimen rows in the source register.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Questionnaire"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-tb-questionnaire"
+      }],
+      "reference" : {
+        "reference" : "Questionnaire/ng-drtb-patient-discharge-questionnaire"
+      },
+      "name" : "NG TB Patient Discharge Questionnaire",
+      "description" : "Computable Questionnaire representing the Nigeria National Tuberculosis and\nLeprosy Control Programme NTBLCP/DR-TB 06 DR-TB In-Patient Discharge Form.\nIt captures treatment-centre information, patient demographics and contact\ninformation, admission and discharge information, DR-TB registration and\ntreatment initiation, comorbidities, treatment received during admission,\nadverse reactions, the regimen to be continued following discharge,\nmedication supply at discharge, receiving facility and programme contacts,\nand responsible treatment-centre clinical personnel.",
       "exampleBoolean" : false
     },
     {
@@ -5753,40 +5985,6 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Task"
-      }],
-      "reference" : {
-        "reference" : "Task/NgImmDefaulterFollowUpTaskExample"
-      },
-      "name" : "NgImmDefaulterFollowUpTaskExample",
-      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-task"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "QuestionnaireResponse"
-      }],
-      "reference" : {
-        "reference" : "QuestionnaireResponse/NgImmDefaulterTrackingResponseTxExample"
-      },
-      "name" : "NgImmDefaulterTrackingResponseTxExample",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/NgImmDefaulterTrackingTransactionBundleExample"
-      },
-      "name" : "NgImmDefaulterTrackingTransactionBundleExample",
-      "description" : "Atomic submission of defaulter tracking response and CHW follow-up Task.",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Measure"
       },
       {
@@ -5808,8 +6006,8 @@
       "reference" : {
         "reference" : "MeasureReport/NgMeasureReport-NHMIS-001"
       },
-      "name" : "NHMIS Monthly Outpatient Attendance Measure Report",
-      "description" : "A summary MeasureReport containing the total outpatient attendance\nreported by a health facility in Ondo State for July 2026.",
+      "name" : "NHMIS Monthly Outpatient Attendance Proportion Report",
+      "description" : "An illustrative monthly summary of the proportion of eligible\npatients who received outpatient services during the reporting\nperiod.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-measure-report"
     },
     {
@@ -5830,7 +6028,7 @@
         "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-aefi-treatment-type-vs"
+        "reference" : "ValueSet/ng-aefi-treatment-vs"
       },
       "name" : "Nigeria AEFI Treatments",
       "description" : "Treatments and interventions used in managing adverse events following immunization.",
@@ -5842,10 +6040,10 @@
         "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-aefi-treatment-vs"
+        "reference" : "ValueSet/ng-aefi-treatment-type-vs"
       },
-      "name" : "Nigeria AEFI Treatments",
-      "description" : "Treatments and interventions used in managing adverse events following immunization.",
+      "name" : "Nigeria AEFI Treatments Type ValueSet",
+      "description" : "Treatments and interventions types used in managing adverse events following immunization.",
       "exampleBoolean" : false
     },
     {
@@ -5942,33 +6140,9 @@
         "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-defaulter-follow-up-method"
-      },
-      "name" : "Nigeria Defaulter Follow-up Methods",
-      "description" : "Methods used to contact or trace immunization defaulters.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-stock-administration-up-method"
-      },
-      "name" : "Nigeria Defaulter Follow-up Methods",
-      "description" : "Methods used to contact or trace immunization defaulters.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
         "reference" : "ValueSet/ng-immunization-indicator-vs"
       },
-      "name" : "Nigeria Defaulter Follow-up Methods",
+      "name" : "Nigeria Defaulter Follow-up Immunization Indicator ValueSet",
       "description" : "Methods used to contact or trace immunization defaulters.",
       "exampleBoolean" : false
     },
@@ -5978,21 +6152,9 @@
         "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-report-stratifier-vs"
+        "reference" : "ValueSet/ng-defaulter-follow-up-method"
       },
-      "name" : "Nigeria Defaulter Follow-up Methods",
-      "description" : "Methods used to contact or trace immunization defaulters.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/ng-immunization-report-category-vs"
-      },
-      "name" : "Nigeria Defaulter Follow-up Methods",
+      "name" : "Nigeria Defaulter Follow-up Methods ValueSet",
       "description" : "Methods used to contact or trace immunization defaulters.",
       "exampleBoolean" : false
     },
@@ -6004,8 +6166,44 @@
       "reference" : {
         "reference" : "ValueSet/ng-defaulter-follow-up-outcome"
       },
-      "name" : "Nigeria Defaulter Follow-up Outcomes",
+      "name" : "Nigeria Defaulter Follow-up Outcomes ValueSet",
       "description" : "Outcomes of immunization defaulter follow-up activities.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-immunization-report-category-vs"
+      },
+      "name" : "Nigeria Defaulter Follow-up Report Category ValueSet",
+      "description" : "Methods used to contact or trace immunization defaulters.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-report-stratifier-vs"
+      },
+      "name" : "Nigeria Defaulter Follow-up Report Stratifier Valueset",
+      "description" : "Methods used to contact or trace immunization defaulters.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ng-stock-administration-up-method"
+      },
+      "name" : "Nigeria Defaulter Follow-up Stock Discard Reason ValueSet",
+      "description" : "Methods used to contact or trace immunization defaulters.",
       "exampleBoolean" : false
     },
     {
@@ -6055,6 +6253,18 @@
       "name" : "Nigeria Healthcare Provider Organization Example",
       "description" : "An example healthcare provider organization representing a hospital\nlocated in Akure, Ondo State.",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-provider-organization"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      }],
+      "reference" : {
+        "reference" : "Library/NgHivArtReportLogic"
+      },
+      "name" : "Nigeria HIV and ART Monthly Report Template",
+      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for a HIV Measure.",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -6143,6 +6353,18 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      }],
+      "reference" : {
+        "reference" : "Library/NgImmReportLogic"
+      },
+      "name" : "Nigeria Immunization Monthly Report Demonstration Library",
+      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an Immunization Measure.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Provenance"
       }],
       "reference" : {
@@ -6206,43 +6428,7 @@
         "valueString" : "Library"
       }],
       "reference" : {
-        "reference" : "Library/NgHivArtReportLogic"
-      },
-      "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
-      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Library"
-      }],
-      "reference" : {
-        "reference" : "Library/NgImmReportLogic"
-      },
-      "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
-      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Library"
-      }],
-      "reference" : {
         "reference" : "Library/NgNHMISMonthlyLogic"
-      },
-      "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
-      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Library"
-      }],
-      "reference" : {
-        "reference" : "Library/NgTbReportLogic"
       },
       "name" : "Nigeria NHMIS Monthly CQL Demonstration Library",
       "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
@@ -6282,6 +6468,18 @@
       },
       "name" : "Nigeria Relevant WHO HIV Concepts",
       "description" : "Distinct locally represented WHO SMART HIV concepts used in Nigeria HIV terminology mappings. Membership is drawn from the Nigeria Local WHO HIV Concepts CodeSystem.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Library"
+      }],
+      "reference" : {
+        "reference" : "Library/NgTbReportLogic"
+      },
+      "name" : "Nigeria TB Monthly CQL Demonstration Library",
+      "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an TB Measure.",
       "exampleBoolean" : false
     },
     {
@@ -6371,6 +6569,30 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Immunization"
+      }],
+      "reference" : {
+        "reference" : "Immunization/NgImmUpdatedOPV201"
+      },
+      "name" : "OPV 2 vaccine administered",
+      "description" : "OPV 2 vaccine administered at week 10",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Immunization"
+      }],
+      "reference" : {
+        "reference" : "Immunization/NgImmUpdatedOPV301"
+      },
+      "name" : "OPV 3 vaccine administered",
+      "description" : "OPV 3 vaccine administered at week 14",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       }],
       "reference" : {
@@ -6391,6 +6613,66 @@
       "name" : "Patient Functional Status",
       "description" : "Patient Functional Status",
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/ng-ips-composition-section-cs"
+      },
+      "name" : "Patient local code task for IPS composition",
+      "description" : "Locally created IPS composition code used in place of a loinc code.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Immunization"
+      }],
+      "reference" : {
+        "reference" : "Immunization/NgImmUpdatedPCV201"
+      },
+      "name" : "PCV 2 vaccine administered",
+      "description" : "PCV 2 vaccine administered at week 10",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Immunization"
+      }],
+      "reference" : {
+        "reference" : "Immunization/NgImmUpdatedPCV301"
+      },
+      "name" : "PCV 3 vaccine administered",
+      "description" : "PCV 3 vaccine administered at week 14",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Immunization"
+      }],
+      "reference" : {
+        "reference" : "Immunization/NgImmUpdatedPenta201"
+      },
+      "name" : "Penta 2 vaccine administered",
+      "description" : "Penta 2 vaccine administered at at 10 weeks",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Immunization"
+      }],
+      "reference" : {
+        "reference" : "Immunization/NgImmUpdatedPenta301"
+      },
+      "name" : "Penta 3 vaccine administered",
+      "description" : "Penta 3 vaccine administered at week 14",
+      "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"
     },
     {
       "extension" : [{
@@ -6827,24 +7109,24 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
+        "valueString" : "CodeSystem"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-tb-tpt-prophylaxis-type-vs"
+        "reference" : "CodeSystem/ng-tb-tpt-prophylaxis-type-cs"
       },
-      "name" : "TB TPT Prophylaxis Type Codes",
+      "name" : "TB TPT Prophylaxis Type CodeSystem",
       "description" : "A list of codes describing the TPT prophylaxis type.",
       "exampleBoolean" : false
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
+        "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "CodeSystem/ng-tb-tpt-prophylaxis-type-cs"
+        "reference" : "ValueSet/ng-tb-tpt-prophylaxis-type-vs"
       },
-      "name" : "TB TPT Prophylaxis Type Codes",
+      "name" : "TB TPT Prophylaxis Type Valueset",
       "description" : "A list of codes describing the TPT prophylaxis type.",
       "exampleBoolean" : false
     },
@@ -6863,10 +7145,10 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
+        "valueString" : "CodeSystem"
       }],
       "reference" : {
-        "reference" : "ValueSet/ng-tb-treatment-status-value-set"
+        "reference" : "CodeSystem/ng-tb-treatment-status-cs"
       },
       "name" : "TB Treatment Status Codes CodeSystem",
       "description" : "A list of codes describing the status of TB treatment.",
@@ -6875,12 +7157,12 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
+        "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "CodeSystem/ng-tb-treatment-status-cs"
+        "reference" : "ValueSet/ng-tb-treatment-status-value-set"
       },
-      "name" : "TB Treatment Status Codes CodeSystem",
+      "name" : "TB Treatment Status Codes ValueSet",
       "description" : "A list of codes describing the status of TB treatment.",
       "exampleBoolean" : false
     },
@@ -6902,9 +7184,9 @@
         "valueString" : "Practitioner"
       }],
       "reference" : {
-        "reference" : "Practitioner/NgPractitioner-006-Doctor"
+        "reference" : "Practitioner/NgPractitioner-005-nurse"
       },
-      "name" : "Triage Nurse",
+      "name" : "Triage Nurse (Another)",
       "description" : "Triage Nurse used in Claims check",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner"
     },
@@ -6914,9 +7196,9 @@
         "valueString" : "Practitioner"
       }],
       "reference" : {
-        "reference" : "Practitioner/NgPractitioner-005-nurse"
+        "reference" : "Practitioner/NgPractitioner-006-Doctor"
       },
-      "name" : "Triage Nurse",
+      "name" : "Triage Nurse at a PHC",
       "description" : "Triage Nurse used in Claims check",
       "exampleCanonical" : "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner"
     },
@@ -6969,288 +7251,160 @@
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "general.html"
-        }],
         "nameUrl" : "general.html",
         "title" : "General Requirements",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security.html"
-        }],
         "nameUrl" : "security.html",
         "title" : "Security",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "clinical-notes.html"
-        }],
         "nameUrl" : "clinical-notes.html",
         "title" : "Clinical Notes",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "provenance.html"
-        }],
         "nameUrl" : "provenance.html",
         "title" : "Basic Provenance",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "nhmis.html"
-        }],
         "nameUrl" : "nhmis.html",
         "title" : "Relationship with NHMIS-DHIS2",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "registries.html"
-        }],
         "nameUrl" : "registries.html",
         "title" : "Registries & Shared Services",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "other-igs.html"
-        }],
         "nameUrl" : "other-igs.html",
         "title" : "Relationship with other IGs",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "hiv.html"
-        }],
         "nameUrl" : "hiv.html",
         "title" : "HIV",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "hiv-artefacts.html"
-        }],
         "nameUrl" : "hiv-artefacts.html",
         "title" : "HIV Programme Artefacts",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "tb.html"
-        }],
         "nameUrl" : "tb.html",
         "title" : "TB",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "tb-artefacts.html"
-        }],
         "nameUrl" : "tb-artefacts.html",
         "title" : "TB FHIR Artefacts",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "malaria.html"
-        }],
         "nameUrl" : "malaria.html",
         "title" : "Malaria",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "malaria-artefacts.html"
-        }],
         "nameUrl" : "malaria-artefacts.html",
         "title" : "Malaria FHIR Artefacts",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "echis.html"
-        }],
         "nameUrl" : "echis.html",
         "title" : "Community Health",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "echis-artefacts.html"
-        }],
         "nameUrl" : "echis-artefacts.html",
         "title" : "eCHIS FHIR Artefacts",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "mnch.html"
-        }],
         "nameUrl" : "mnch.html",
         "title" : "MNCH",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "mnch-artefacts.html"
-        }],
         "nameUrl" : "mnch-artefacts.html",
         "title" : "MNCH FHIR Artefacts",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "immunization.html"
-        }],
         "nameUrl" : "immunization.html",
         "title" : "Immunization DAK",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "immunization-artefacts.html"
-        }],
         "nameUrl" : "immunization-artefacts.html",
         "title" : "Immunization FHIR Artefacts",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "referral-artefacts.html"
-        }],
         "nameUrl" : "referral-artefacts.html",
         "title" : "Referral",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "laboratory-imaging-artefacts.html"
-        }],
         "nameUrl" : "laboratory-imaging-artefacts.html",
         "title" : "Laboratory-Imaging",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "reports-artefacts.html"
-        }],
         "nameUrl" : "reports-artefacts.html",
         "title" : "Reporting & Aalytics",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ng-ps.html"
-        }],
         "nameUrl" : "ng-ps.html",
         "title" : "NG Patient Summary",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "terminology-artefacts.html"
-        }],
         "nameUrl" : "terminology-artefacts.html",
         "title" : "Terminology Artefacts",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "change-log.html"
-        }],
         "nameUrl" : "change-log.html",
         "title" : "Change Logs & Versioning",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "roadmap.html"
-        }],
         "nameUrl" : "roadmap.html",
         "title" : "Roadmap",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "api-exchange.html"
-        }],
         "nameUrl" : "api-exchange.html",
         "title" : "API & Swagger",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "verifiable-digital-health-certificate.html"
-        }],
         "nameUrl" : "verifiable-digital-health-certificate.html",
         "title" : "Verifiable Digital Health Certificate",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "functional-non-functional.html"
-        }],
         "nameUrl" : "functional-non-functional.html",
         "title" : "EMR Functional and Non-Functional Requirements",
         "generation" : "markdown"
@@ -7306,7 +7460,7 @@
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

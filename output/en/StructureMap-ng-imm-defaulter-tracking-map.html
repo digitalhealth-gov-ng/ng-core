@@ -1,0 +1,456 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>NG IMMZ.F Defaulter Tracking Extraction - Nigeria Core - FHIR Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<style>
+/* Nigeria National Green Theme - Primary: Nigerian Green (#008751) | Secondary: Deep Green (#005B36) | Neutral: White (#FFFFFF) */
+:root {
+  --ig-status-text-color: #004D2D;
+  --navbar-bg-color: #004D2D;
+  --footer-bg-color: #004D2D;
+  --footer-container-bg-color: #005B36;
+  --stripe-bg-color: #FFFFFF;
+
+  --btn-hover-color:  #005B36;
+  --btn-active-color: #009B5E;
+  --btn-text-color: #FFFFFF;
+  --btn-gradient-start-color: #00A86B;
+  --btn-gradient-end-color: #008751;
+
+  --link-color: #005B36;
+  --link-hover-color: #008751;
+
+  --publish-box-bg-color: #EAF7F0;
+  --publish-box-border: 1px solid #008751;
+  --toc-box-bg-color: #EAF7F0;
+  --toc-box-border: 1px solid #008751;
+
+  --stu-note-background-color: #F3FBF6;
+  --stu-note-border-left-color: #6CC59A;
+
+  --footer-hyperlink-text-color: #B7E4CC;
+  --footer-highlight-text-color: #FFFFFF;
+}
+</style>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"32.418"}
+    h3,h4,h5,h6{--heading-prefix:"32.418"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        
+    <div id="logo">
+      <a data-no-external="true" href="index.html">
+        <img height="70" alt="Nigeria Digital Health" src="coat_of_arms.png"/>
+      </a>
+    </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Nigeria Core - FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Nigeria flag" src="../assets/images/nga.svg" height="16" title="Nigeria"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Conformance <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="general.html">General Requirements</a></li>
+      <li><a href="clinical-notes.html">General Clinical Notes</a></li>
+      <li><a href="provenance.html">Basic Provenance</a></li>
+      <li><a href="functional-non-functional.html">EMR Functional n Non-Func. Req.</a></li>
+      <li><a href="nhmis.html">Relationship with NHMIS</a></li>
+      <li><a href="registries.html">Registries &amp; Shared Services</a></li>
+      <li><a href="other-igs.html">Relationship with Other IGs</a></li>
+      <li><a href="security.html">Security</a></li>
+    </ul>
+  </li>
+
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      FHIR Artefacts (L3)<b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
+      <li><a href="artifacts.html?types=CodeSystem,ValueSet,ConceptMap,NamingSystem">Terminologies</a></li>
+      <li><a href="artifacts.html">All FHIR Artefacts</a></li>
+      <li><a href="ng-ps.html">NG Patient Summary</a></li>
+      <li><a href="tb-artefacts.html">TB</a></li>
+      <li><a href="">Malaria</a></li>
+      <li><a href="">MNCH</a></li>
+      <li><a href="">Community Health</a></li>
+      <li><a href="">Laboratory &amp; Imaging</a></li>
+      <li><a href="">Referral</a></li>
+      <li><a href="">Reporting &amp; Analytics</a></li>
+
+      <li><a href="">Verifiable Digital Health Certificate</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Downloads &amp; Change Logs <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="downloads.html">Downloads</a></li>
+      <li><a href="change-log.html">Change Logs &amp; Versioning</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Digital Adaptation Kits (L2) <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="immunization.html">Immunization DAK</a></li>
+    </ul>
+  </li>
+
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>NG IMMZ.F Defaulter Tracking Extraction</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-canonical -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Nigeria Core - FHIR Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir-ig.digitalhealth.gov.ng/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="StructureMap-ng-imm-defaulter-tracking-map.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureMap-ng-imm-defaulter-tracking-map.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="StructureMap-ng-imm-defaulter-tracking-map.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+
+
+  <h2 id="root">StructureMap: NG IMMZ.F Defaulter Tracking Extraction
+(Experimental)
+  </h2>
+
+  <table class="colsd" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-defaulter-tracking-map<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-defaulter-tracking-map"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.1.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-defaulter-tracking-map|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Draft
+          
+
+            as of 
+2026-12-20
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">NgImmDefaulterTrackingMap</span></td>
+    </tr>
+
+    <tr>
+      <td colspan="6">
+        <i>Other Identifiers:</i> OID:2.16.840.1.113884.3.9944.1.43.3
+      </td>
+    </tr>
+
+
+
+
+  </table>
+
+
+<div data-fhir="generated">
+<p>Transforms a completed IMMZ.F form and verified follow-up context into a new NgEncounter and reuses registered patient, practitioner, location and organization.</p>
+
+</div>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+<!--  <p>
+  Formats: <a href="StructureMap-ng-imm-defaulter-tracking-map.xml.html">XML</a>, <a href="StructureMap-ng-imm-defaulter-tracking-map.json.html">JSON</a>, <a href="StructureMap-ng-imm-defaulter-tracking-map.ttl.html">Turtle</a>
+  </p>-->
+
+  
+
+
+  <div data-fhir="generated"><p class="res-header-id"/><a name="ng-imm-defaulter-tracking-map"> </a><a name="hcng-imm-defaulter-tracking-map"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><pre class="fml">
+<b>map</b><span style="color: navy"> &quot;</span>https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-defaulter-tracking-map<span style="color: navy">&quot; = &quot;</span>NgImmDefaulterTrackingMap<span style="color: navy">&quot;
+
+</span><span style="color: navy">// </span><span style="color: green">Transforms a completed IMMZ.F form and verified follow-up context into a new NgEncounter and reuses registered patient, practitioner, location and organization.</span>
+
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/bundle.html" title="Bundle">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style="color: navy">&quot; </span><b>alias </b>SourceBundle <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/bundle.html" title="Bundle">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style="color: navy">&quot; </span><b>alias </b>OutputBundle <b>as </b><b>target</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/questionnaireresponse.html" title="QuestionnaireResponse">http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse</a><span style="color: navy">&quot; </span><b>alias </b>QR <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/parameters.html" title="Parameters">http://hl7.org/fhir/StructureDefinition/Parameters</a><span style="color: navy">&quot; </span><b>alias </b>Context <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-patient.html" title="NG Patient">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient</a><span style="color: navy">&quot; </span><b>alias </b>NgPatient <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-practitioner.html" title="NG Practitioner">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner</a><span style="color: navy">&quot; </span><b>alias </b>NgPractitioner <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-location.html" title="NG Location">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location</a><span style="color: navy">&quot; </span><b>alias </b>NgLocation <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-organization.html" title="NG Organization">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization</a><span style="color: navy">&quot; </span><b>alias </b>NgOrganization <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-encounter.html" title="NG Encounter">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter</a><span style="color: navy">&quot; </span><b>alias </b>NgEncounter <b>as </b><b>produced</b>
+
+<b>group </b>Extract<span style="color: navy">(</span><b>source</b> <span style="color: maroon">src</span><span style="color: navy"> : </span>SourceBundle, <b>target</b> <span style="color: maroon">tgt</span><span style="color: navy"> : </span>OutputBundle<span style="color: navy">)</span><span style="color: navy"> {
+</span>  src<b> check </b><span style="color: navy">(</span>(type = 'collection') and (entry.count() = 6) and (entry.fullUrl.count() = 6) and (entry.fullUrl.isDistinct()) and (entry.fullUrl.all(toString().startsWith('urn:uuid:') or toString().startsWith('https://') or toString().startsWith('http://'))) and (entry.request.empty()) and (entry.response.empty()) and (entry.search.empty()) and (entry.resource.ofType(QuestionnaireResponse).count() = 1) and (entry.resource.ofType(Parameters).count() = 1) and (entry.resource.ofType(Patient).count() = 1) and (entry.resource.ofType(Practitioner).count() = 1) and (entry.resource.ofType(Location).count() = 1) and (entry.resource.ofType(Organization).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).status = 'completed') and (entry.resource.ofType(QuestionnaireResponse).questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-defaulter-tracker-questionnaire|0.1.0') and (entry.resource.ofType(QuestionnaireResponse).subject.reference = entry.where(resource is Patient).fullUrl) and (entry.resource.ofType(QuestionnaireResponse).encounter.empty()) and (entry.resource.ofType(QuestionnaireResponse).authored.exists()) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-name').answer.value.ofType(string).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).system = 'http://hl7.org/fhir/administrative-gender') and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).code = entry.resource.ofType(Patient).gender) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-age-months').answer.value.ofType(integer).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-age-months').answer.value.ofType(integer) &gt;= 0) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'missed-appointment').exists()) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'missed-appointment').all(item.where(linkId = 'missed-immunizations').answer.value.ofType(Coding).exists() and item.where(linkId = 'missed-due-date').answer.value.ofType(date).count() = 1)) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').value.ofType(boolean).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').value.ofType(boolean) = true) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri).toString().startsWith('urn:uuid:')) and ((entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri) in entry.fullUrl).not()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).system.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).value.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).system.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).code.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).start.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).end.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).start &lt;= entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).end)<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>tgt.type = <span style="color: blue">'collection'</span><b> then</b><span style="color: navy"> {
+</span>    src.entry<b> as </b><span style="color: maroon">registryEntry</span><b> where </b><span style="color: navy">(</span>resource is Patient or resource is Practitioner or resource is Location or resource is Organization<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>tgt.entry = <span style="color: maroon">registryEntry</span> <i>&quot;CopyVerifiedRegistryEntries&quot;</i><span style="color: navy">;</span>
+    src<span style="color: navy"><b> -&gt; </b></span>tgt.entry<b> as </b><span style="color: maroon">ee</span><b> then</b><span style="color: navy"> {
+</span>      src<span style="color: navy"><b> -&gt; </b></span> ee.fullUrl = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri)<span style="color: navy">)</span><span style="color: navy">, </span> ee.resource = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Encounter'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">enc</span><b> then</b><span style="color: navy"> {
+</span>        src<span style="color: navy"><b> -&gt; </b></span>enc.meta = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Meta'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">emeta</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>emeta.profile = <span style="color: blue">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter'</span> <i>&quot;SetEncounterProfile&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;DeclareNationalProfile&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span> enc.status = <span style="color: blue">'finished'</span><span style="color: navy">, </span> enc.identifier = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier)<span style="color: navy">)</span><span style="color: navy">, </span> enc.class = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding)<span style="color: navy">)</span><span style="color: navy">, </span> enc.period = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period)<span style="color: navy">)</span> <i>&quot;SetEncounterFacts&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.subject = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(QuestionnaireResponse).subject<span style="color: navy">)</span> <i>&quot;MapPatientSubject&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.participant<b> as </b><span style="color: maroon">participant</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>participant.individual = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">workerRef</span><b> then</b><span style="color: navy"> {
+</span>            src<span style="color: navy"><b> -&gt; </b></span>workerRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Practitioner).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;LinkWorker&quot;</i><span style="color: navy">;</span>
+          <span style="color: navy">}</span> <i>&quot;CreateWorkerReference&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;CreateParticipant&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.location<b> as </b><span style="color: maroon">encLoc</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>encLoc.location = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">locRef</span><b> then</b><span style="color: navy"> {
+</span>            src<span style="color: navy"><b> -&gt; </b></span>locRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Location).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;LinkLocation&quot;</i><span style="color: navy">;</span>
+          <span style="color: navy">}</span> <i>&quot;CreateLocationReference&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;CreateEncounterLocation&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.serviceProvider = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">orgRef</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>orgRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Organization).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;LinkOrganization&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;CreateServiceProvider&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.reasonCode = <b>cc</b><span style="color: navy">(</span><span style="color: blue">'Immunization defaulter follow-up'</span><span style="color: navy">)</span> <i>&quot;SetFollowupReason&quot;</i><span style="color: navy">;</span>
+      <span style="color: navy">}</span> <i>&quot;CreateEncounter&quot;</i><span style="color: navy">;</span>
+    <span style="color: navy">}</span> <i>&quot;CreateEncounterEntry&quot;</i><span style="color: navy">;</span>
+  <span style="color: navy">}</span> <i>&quot;ValidateAndExtract&quot;</i><span style="color: navy">;</span>
+<span style="color: navy">}
+
+</span></pre></div>
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  
+          Package ng.gov.digitalhealth.fhir-ig#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-20 08:09:00 +0100">
+    2026-12-20
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

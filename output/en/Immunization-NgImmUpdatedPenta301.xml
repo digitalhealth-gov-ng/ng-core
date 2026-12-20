@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Immunization xmlns="http://hl7.org/fhir">
+  <id value="NgImmUpdatedPenta301"/>
+  <meta>
+    <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml">Pentavalent 3 administered to Ada Okafor at the catch-up visit.</div>
+  </text>
+  <identifier>
+    <system value="https://example.org/identifiers/immunization"/>
+    <value value="DEMO-IMM-001-CATCHUP-W14-PENTA3"/>
+  </identifier>
+  <status value="completed"/>
+  <vaccineCode>
+    <coding>
+      <system value="https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs"/>
+      <code value="IMMZ.Z.DE14"/>
+      <display value="Pentavalent 3"/>
+    </coding>
+  </vaccineCode>
+  <patient>
+    <reference value="urn:uuid:50000000-0000-4000-8000-000000000002"/>
+  </patient>
+  <occurrenceDateTime value="2027-04-10T09:10:00+01:00"/>
+  <primarySource value="true"/>
+  <lotNumber value="DEMO-PENTA-003"/>
+  <doseQuantity>
+    <value value="0.5"/>
+    <unit value="mL"/>
+    <system value="http://unitsofmeasure.org"/>
+    <code value="mL"/>
+  </doseQuantity>
+  <performer>
+    <actor>
+      <reference value="urn:uuid:50000000-0000-4000-8000-000000000003"/>
+    </actor>
+  </performer>
+  <note>
+    <text value="Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10."/>
+  </note>
+  <protocolApplied>
+    <doseNumberPositiveInt value="3"/>
+  </protocolApplied>
+</Immunization>

@@ -1,6 +1,6 @@
 {
   "package": "ng.gov.digitalhealth.fhir-ig",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "NG",
   "extensions": [
@@ -9,6 +9,13 @@
       "title": "NG Administrative Wards",
       "types": [
         "CodeableConcept"
+      ]
+    },
+    {
+      "url": "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination",
+      "title": "Catch-up Vaccination",
+      "types": [
+        "boolean"
       ]
     },
     {
@@ -41,12 +48,6 @@
     }
   ],
   "profiles": {
-    "Bundle": [
-      {
-        "url": "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-mnch-referral-bundle",
-        "title": "Bundle NG Referral MNCH"
-      }
-    ],
     "AllergyIntolerance": [
       {
         "url": "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance",
@@ -128,7 +129,7 @@
     "DiagnosticReport": [
       {
         "url": "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-diagnostic-report",
-        "title": "DiagnosticReport (IPS)"
+        "title": "NG DiagnosticReport (from IPS)"
       }
     ],
     "DocumentReference": [
@@ -195,6 +196,12 @@
       {
         "url": "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-invoice",
         "title": "NG Invoice"
+      }
+    ],
+    "Bundle": [
+      {
+        "url": "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle",
+        "title": "Bundle NG-SHR - Shared Health Records - (IPS)"
       }
     ],
     "Composition": [
@@ -380,14 +387,32 @@
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-ActorDefinition.version": [
       "Basic"
     ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-CapabilityStatement.identifier": [
+      "CapabilityStatement"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-ConceptMap.group.element.noMap": [
+      "ConceptMap.group.element.target.equivalence"
+    ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile": [
       "ImplementationGuide.definition.resource"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.identifier": [
+      "ImplementationGuide"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier": [
+      "NamingSystem"
     ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url": [
       "NamingSystem"
     ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version": [
       "NamingSystem"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-OperationDefinition.identifier": [
+      "OperationDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition": [
+      "Measure.contained"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
       "StructureDefinition.snapshot.element.constraint"
@@ -417,10 +442,6 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
     ],
@@ -439,10 +460,17 @@
     "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
       "StructureDefinition.snapshot.element.type.profile"
     ],
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-effectiveDataRequirements": [
+      "Measure"
+    ],
     "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-administrative-ward": [
       "Location.address",
       "Patient.address",
       "Patient.contact.address"
+    ],
+    "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination": [
+      "Bundle.entry.resource",
+      "Immunization"
     ],
     "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-contraindicated": [
       "Immunization"

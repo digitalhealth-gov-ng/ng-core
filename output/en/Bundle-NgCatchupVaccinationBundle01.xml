@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="NgCatchupVaccinationBundle01"/>
+  <meta>
+    <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle"/>
+  </meta>
+  <language value="en"/>
+  <type value="transaction"/>
+  <timestamp value="2027-04-10T09:30:00+01:00"/>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000001"/>
+    <resource>
+      <Patient>
+        <id value="NgImmCatchupChild01"/>
+        <meta>
+          <lastUpdated value="2026-12-12T09:00:00+01:00"/>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Patient_NgImmCatchupChild01"> </a>Ada Okafor, female, born 1 December 2026. Birth certificate: NPC-DEMO-IMM-001. Caregiver: Ngozi Okafor.</div>
+        </text>
+        <identifier>
+          <type>
+            <coding>
+              <system value="https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs"/>
+              <code value="BIRTHCERT"/>
+            </coding>
+          </type>
+          <system value="https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert"/>
+          <value value="NPC-DEMO-IMM-001"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <family value="Okafor"/>
+          <given value="Ada"/>
+        </name>
+        <gender value="female"/>
+        <birthDate value="2026-12-01"/>
+        <contact>
+          <name>
+            <family value="Okafor"/>
+            <given value="Ngozi"/>
+          </name>
+        </contact>
+        <managingOrganization>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000003"/>
+        </managingOrganization>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Ffhir-ig.digitalhealth.gov.ng%2Fidentifier%2Fbirth-cert%7CNPC-DEMO-IMM-001"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000002"/>
+    <resource>
+      <Practitioner>
+        <id value="NgImmCatchupPractitioner01"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Practitioner_NgImmCatchupPractitioner01"> </a>Mary Eze, vaccinator.</div>
+        </text>
+        <identifier>
+          <system value="https://example.org/identifiers/practitioner"/>
+          <value value="DEMO-VACCINATOR-001"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <family value="Eze"/>
+          <given value="Mary"/>
+        </name>
+      </Practitioner>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Practitioner"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fpractitioner%7CDEMO-VACCINATOR-001"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000003"/>
+    <resource>
+      <Organization>
+        <id value="NgImmCatchupFacility01"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Organization_NgImmCatchupFacility01"> </a>Example Primary Health Centre.</div>
+        </text>
+        <identifier>
+          <system value="https://example.org/identifiers/facility"/>
+          <value value="DEMO-PHC-001"/>
+        </identifier>
+        <active value="true"/>
+        <name value="Example Primary Health Centre"/>
+      </Organization>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Organization"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Ffacility%7CDEMO-PHC-001"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000004"/>
+    <resource>
+      <Location>
+        <id value="NgImmCatchupLocation01"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Location_NgImmCatchupLocation01"> </a>Immunization room at Example Primary Health Centre.</div>
+        </text>
+        <identifier>
+          <system value="https://example.org/identifiers/location"/>
+          <value value="DEMO-PHC-001-IMM"/>
+        </identifier>
+        <status value="active"/>
+        <name value="Example PHC Immunization Room"/>
+        <mode value="instance"/>
+        <managingOrganization>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000003"/>
+        </managingOrganization>
+      </Location>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Location"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Flocation%7CDEMO-PHC-001-IMM"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000005"/>
+    <resource>
+      <Encounter>
+        <id value="NgImmCatchupEncounter01"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Encounter_NgImmCatchupEncounter01"> </a>catch-up vaccination encounter for Ada Okafor on 10 April 2027.</div>
+        </text>
+        <identifier>
+          <system value="https://example.org/identifiers/encounter"/>
+          <value value="DEMO-IMM-001-CATCHUP-W14"/>
+        </identifier>
+        <status value="finished"/>
+        <class>
+          <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+          <code value="AMB"/>
+        </class>
+        <subject>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000001"/>
+        </subject>
+        <participant>
+          <individual>
+            <reference value="urn:uuid:40000000-0000-4000-8000-000000000002"/>
+          </individual>
+        </participant>
+        <period>
+          <start value="2027-04-10T09:00:00+01:00"/>
+          <end value="2027-04-10T09:30:00+01:00"/>
+        </period>
+        <location>
+          <location>
+            <reference value="urn:uuid:40000000-0000-4000-8000-000000000004"/>
+          </location>
+        </location>
+        <serviceProvider>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000003"/>
+        </serviceProvider>
+      </Encounter>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Encounter"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fencounter%7CDEMO-IMM-001-CATCHUP-W14"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000006"/>
+    <resource>
+      <Immunization>
+        <id value="NgImmCatchupPenta301"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Immunization_NgImmCatchupPenta301"> </a>Pentavalent 3 administered to Ada Okafor at the catch-up visit.</div>
+        </text>
+        <extension url="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination">
+          <valueBoolean value="true"/>
+        </extension>
+        <identifier>
+          <system value="https://example.org/identifiers/immunization"/>
+          <value value="DEMO-IMM-001-CATCHUP-W14-PENTA3"/>
+        </identifier>
+        <status value="completed"/>
+        <vaccineCode>
+          <coding>
+            <system value="https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs"/>
+            <code value="IMMZ.Z.DE14"/>
+            <display value="Pentavalent 3"/>
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000001"/>
+        </patient>
+        <encounter>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000005"/>
+        </encounter>
+        <occurrenceDateTime value="2027-04-10T09:10:00+01:00"/>
+        <primarySource value="true"/>
+        <location>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000004"/>
+        </location>
+        <lotNumber value="DEMO-PENTA-003"/>
+        <doseQuantity>
+          <value value="0.5"/>
+          <unit value="mL"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="mL"/>
+        </doseQuantity>
+        <performer>
+          <actor>
+            <reference value="urn:uuid:40000000-0000-4000-8000-000000000002"/>
+          </actor>
+        </performer>
+        <note>
+          <text value="Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10."/>
+        </note>
+        <protocolApplied>
+          <doseNumberPositiveInt value="3"/>
+        </protocolApplied>
+      </Immunization>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Immunization"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fimmunization%7CDEMO-IMM-001-CATCHUP-W14-PENTA3"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000007"/>
+    <resource>
+      <Immunization>
+        <id value="NgImmCatchupOPV301"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Immunization_NgImmCatchupOPV301"> </a>Oral Polio Vaccine (OPV 3) administered to Ada Okafor at the catch-up visit.</div>
+        </text>
+        <extension url="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination">
+          <valueBoolean value="true"/>
+        </extension>
+        <identifier>
+          <system value="https://example.org/identifiers/immunization"/>
+          <value value="DEMO-IMM-001-CATCHUP-W14-OPV3"/>
+        </identifier>
+        <status value="completed"/>
+        <vaccineCode>
+          <coding>
+            <system value="https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs"/>
+            <code value="IMMZ.Z.DE13"/>
+            <display value="Oral Polio Vaccine (OPV 3)"/>
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000001"/>
+        </patient>
+        <encounter>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000005"/>
+        </encounter>
+        <occurrenceDateTime value="2027-04-10T09:12:00+01:00"/>
+        <primarySource value="true"/>
+        <location>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000004"/>
+        </location>
+        <lotNumber value="DEMO-OPV-003"/>
+        <doseQuantity>
+          <value value="2"/>
+          <unit value="drops"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="[drp]"/>
+        </doseQuantity>
+        <performer>
+          <actor>
+            <reference value="urn:uuid:40000000-0000-4000-8000-000000000002"/>
+          </actor>
+        </performer>
+        <note>
+          <text value="Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10."/>
+        </note>
+        <protocolApplied>
+          <doseNumberPositiveInt value="3"/>
+        </protocolApplied>
+      </Immunization>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Immunization"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fimmunization%7CDEMO-IMM-001-CATCHUP-W14-OPV3"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:40000000-0000-4000-8000-000000000008"/>
+    <resource>
+      <Immunization>
+        <id value="NgImmCatchupPCV301"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Immunization_NgImmCatchupPCV301"> </a>Pneumococcal Conjugate Vaccine (PCV 3) administered to Ada Okafor at the catch-up visit.</div>
+        </text>
+        <extension url="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination">
+          <valueBoolean value="true"/>
+        </extension>
+        <identifier>
+          <system value="https://example.org/identifiers/immunization"/>
+          <value value="DEMO-IMM-001-CATCHUP-W14-PCV3"/>
+        </identifier>
+        <status value="completed"/>
+        <vaccineCode>
+          <coding>
+            <system value="https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs"/>
+            <code value="IMMZ.Z.DE15"/>
+            <display value="Pneumococcal Conjugate Vaccine (PCV 3)"/>
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000001"/>
+        </patient>
+        <encounter>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000005"/>
+        </encounter>
+        <occurrenceDateTime value="2027-04-10T09:15:00+01:00"/>
+        <primarySource value="true"/>
+        <location>
+          <reference value="urn:uuid:40000000-0000-4000-8000-000000000004"/>
+        </location>
+        <lotNumber value="DEMO-PCV-003"/>
+        <doseQuantity>
+          <value value="0.5"/>
+          <unit value="mL"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="mL"/>
+        </doseQuantity>
+        <performer>
+          <actor>
+            <reference value="urn:uuid:40000000-0000-4000-8000-000000000002"/>
+          </actor>
+        </performer>
+        <note>
+          <text value="Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10."/>
+        </note>
+        <protocolApplied>
+          <doseNumberPositiveInt value="3"/>
+        </protocolApplied>
+      </Immunization>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Immunization"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fimmunization%7CDEMO-IMM-001-CATCHUP-W14-PCV3"/>
+    </request>
+  </entry>
+</Bundle>

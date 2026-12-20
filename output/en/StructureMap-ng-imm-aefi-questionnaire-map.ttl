@@ -1,0 +1,635 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-aefi-questionnaire-map> a fhir:StructureMap ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ng-imm-aefi-questionnaire-map"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: StructureMap ng-imm-aefi-questionnaire-map</b></p><a name=\"ng-imm-aefi-questionnaire-map\"> </a><a name=\"hcng-imm-aefi-questionnaire-map\"> </a><pre class=\"fml\">&#xD;\n<b>map</b><span style=\"color: navy\"> \"</span>https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-aefi-questionnaire-map<span style=\"color: navy\">\" = \"</span>NgImmAEFIQuestionnaireMap<span style=\"color: navy\">\"&#xD;\n&#xD;\n</span><span style=\"color: navy\">// </span><span style=\"color: green\">Transforms a completed IMMZ.J response and trusted assessment context into a collection Bundle; generates an allergy record only when clinically justified.</span>&#xD;\n&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/bundle.html\" title=\"Bundle\">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style=\"color: navy\">\" </span><b>alias </b>SourceBundle <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/bundle.html\" title=\"Bundle\">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style=\"color: navy\">\" </span><b>alias </b>OutputBundle <b>as </b><b>target</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/questionnaireresponse.html\" title=\"QuestionnaireResponse\">http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse</a><span style=\"color: navy\">\" </span><b>alias </b>QuestionnaireResponse <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/parameters.html\" title=\"Parameters\">http://hl7.org/fhir/StructureDefinition/Parameters</a><span style=\"color: navy\">\" </span><b>alias </b>Context <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-patient.html\" title=\"NG Patient\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient</a><span style=\"color: navy\">\" </span><b>alias </b>NgPatient <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-practitioner.html\" title=\"NG Practitioner\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner</a><span style=\"color: navy\">\" </span><b>alias </b>NgPractitioner <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-encounter.html\" title=\"NG Encounter\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter</a><span style=\"color: navy\">\" </span><b>alias </b>NgEncounter <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-location.html\" title=\"NG Location\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location</a><span style=\"color: navy\">\" </span><b>alias </b>NgLocation <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-organization.html\" title=\"NG Organization\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization</a><span style=\"color: navy\">\" </span><b>alias </b>NgOrganization <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-allergy-intolerance.html\" title=\"NG Allergy Intolerance\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0</a><span style=\"color: navy\">\" </span><b>alias </b>NgAllergyIntolerance <b>as </b><b>produced</b>&#xD;\n&#xD;\n<b>group </b>Extract<span style=\"color: navy\">(</span><b>source</b> <span style=\"color: maroon\">src</span><span style=\"color: navy\"> : </span>SourceBundle, <b>target</b> <span style=\"color: maroon\">tgt</span><span style=\"color: navy\"> : </span>OutputBundle<span style=\"color: navy\">)</span><span style=\"color: navy\"> {&#xD;\n</span>  src<b> check </b><span style=\"color: navy\">(</span>type = 'collection' and\nentry.count() = 7 and\nentry.resource.ofType(QuestionnaireResponse).count() = 1 and\nentry.resource.ofType(Parameters).count() = 1 and\nentry.resource.ofType(Patient).count() = 1 and\nentry.resource.ofType(Practitioner).count() = 1 and\nentry.resource.ofType(Encounter).count() = 1 and\nentry.resource.ofType(Location).count() = 1 and\nentry.resource.ofType(Organization).count() = 1 and\nentry.resource.ofType(QuestionnaireResponse).status = 'completed' and\nentry.where(resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization).fullUrl.count() = 6 and\nentry.fullUrl.isDistinct() and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean).count() = 1<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.type = <span style=\"color: blue\">'collection'</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>    src.entry<b> as </b><span style=\"color: maroon\">registryEntry</span><b> where </b><span style=\"color: navy\">(</span>resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.entry = <span style=\"color: maroon\">registryEntry</span> <i>\"CopyVerifiedContext\"</i><span style=\"color: navy\">;</span>&#xD;\n    src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean) = true<span style=\"color: navy\">)</span><b> check </b><span style=\"color: navy\">(</span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept).count() = 1 and\n(entry.fullUrl contains entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)).not()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.entry<b> as </b><span style=\"color: maroon\">ae</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>      src<span style=\"color: navy\"><b> -&gt; </b></span> ae.fullUrl = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)<span style=\"color: navy\">)</span><span style=\"color: navy\">, </span> ae.resource = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'AllergyIntolerance'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">allergy</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>        src<span style=\"color: navy\"><b> -&gt; </b></span>allergy.meta = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Meta'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">am</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>am.profile = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0'</span> <i>\"ProfileCanonical\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"DeclareProfile\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span> allergy.identifier = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier)<span style=\"color: navy\">)</span><span style=\"color: navy\">, </span> allergy.code = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept)<span style=\"color: navy\">)</span><span style=\"color: navy\">, </span> allergy.clinicalStatus = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept)<span style=\"color: navy\">)</span><span style=\"color: navy\">, </span> allergy.verificationStatus = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept)<span style=\"color: navy\">)</span> <i>\"MapClinicalAssessment\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>allergy.patient = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Reference'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">patientRef</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>patientRef.reference = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.where(resource is Patient).fullUrl.toString()<span style=\"color: navy\">)</span> <i>\"SetPatientReference\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"MapPatient\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>allergy.encounter = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Reference'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">encounterRef</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>encounterRef.reference = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.where(resource is Encounter).fullUrl.toString()<span style=\"color: navy\">)</span> <i>\"SetEncounterReference\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"MapEncounter\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>allergy.asserter = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Reference'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">asserterRef</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>asserterRef.reference = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.where(resource is Practitioner).fullUrl.toString()<span style=\"color: navy\">)</span> <i>\"SetAsserterReference\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"MapAsserter\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-manifestation').answer.value.ofType(string).where($this.hasValue() and $this != '').exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>allergy.reaction<b> as </b><span style=\"color: maroon\">rx</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>rx.onset = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).toString().toDateTime()<span style=\"color: navy\">)</span> <i>\"MapReactionDate\"</i><span style=\"color: navy\">;</span>&#xD;\n          src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>rx.description = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string)<span style=\"color: navy\">)</span> <i>\"MapComplaint\"</i><span style=\"color: navy\">;</span>&#xD;\n          src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe').exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>rx.severity = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe')<span style=\"color: navy\">)</span> <i>\"MapSeverity\"</i><span style=\"color: navy\">;</span>&#xD;\n          src.entry<b> as </b><span style=\"color: maroon\">qe</span><b> where </b><span style=\"color: navy\">(</span>resource is QuestionnaireResponse<span style=\"color: navy\">)</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>            qe.resource<span style=\"color: navy\"> : </span>QuestionnaireResponse<b> as </b><span style=\"color: maroon\">qr</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>              qr.item<b> as </b><span style=\"color: maroon\">rg</span><b> where </b><span style=\"color: navy\">(</span>linkId = 'aefi-reaction'<span style=\"color: navy\">)</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>                rg.item<b> as </b><span style=\"color: maroon\">mi</span><b> where </b><span style=\"color: navy\">(</span>linkId = 'reaction-manifestation'<span style=\"color: navy\">)</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>                  mi.answer<b> as </b><span style=\"color: maroon\">ma</span><b> where </b><span style=\"color: navy\">(</span>value.ofType(string).where($this.hasValue() and $this != '').exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>rx.manifestation = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">mc</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>                    ma.value<span style=\"color: navy\"> : </span>string<b> as </b><span style=\"color: maroon\">manifestationText</span><span style=\"color: navy\"><b> -&gt; </b></span>mc.text = <span style=\"color: maroon\">manifestationText</span> <i>\"SetManifestationText\"</i><span style=\"color: navy\">;</span>&#xD;\n                  <span style=\"color: navy\">}</span> <i>\"MapEachManifestation\"</i><span style=\"color: navy\">;</span>&#xD;\n                <span style=\"color: navy\">}</span> <i>\"SelectManifestationItem\"</i><span style=\"color: navy\">;</span>&#xD;\n              <span style=\"color: navy\">}</span> <i>\"SelectReactionGroup\"</i><span style=\"color: navy\">;</span>&#xD;\n            <span style=\"color: navy\">}</span> <i>\"GetResponse\"</i><span style=\"color: navy\">;</span>&#xD;\n          <span style=\"color: navy\">}</span> <i>\"SelectResponse\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"CreateReaction\"</i><span style=\"color: navy\">;</span>&#xD;\n      <span style=\"color: navy\">}</span> <i>\"CreateAllergy\"</i><span style=\"color: navy\">;</span>&#xD;\n    <span style=\"color: navy\">}</span> <i>\"AuthorizeAllergy\"</i><span style=\"color: navy\">;</span>&#xD;\n  <span style=\"color: navy\">}</span> <i>\"ValidateContext\"</i><span style=\"color: navy\">;</span>&#xD;\n<span style=\"color: navy\">}&#xD;\n&#xD;\n</span></pre></div>"
+  ] ;
+  fhir:StructureMap.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-aefi-questionnaire-map"] ;
+  fhir:StructureMap.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113884.3.9944.1.43.1" ]
+  ] ;
+  fhir:StructureMap.version [ fhir:value "0.1.0"] ;
+  fhir:StructureMap.name [ fhir:value "NgImmAEFIQuestionnaireMap"] ;
+  fhir:StructureMap.title [ fhir:value "NG IMMZ.J Manage AEFI Extraction"] ;
+  fhir:StructureMap.status [ fhir:value "draft"] ;
+  fhir:StructureMap.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:StructureMap.date [ fhir:value "2026-12-20T08:09:15+01:00"^^xsd:dateTime] ;
+  fhir:StructureMap.publisher [ fhir:value "NDHI"] ;
+  fhir:StructureMap.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "NDHI" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://digitalhealth.gov.ng" ]
+     ]
+  ] ;
+  fhir:StructureMap.description [ fhir:value "Transforms a completed IMMZ.J response and trusted assessment context into a collection Bundle; generates an allergy record only when clinically justified."] ;
+  fhir:StructureMap.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "NG" ] ;
+       fhir:Coding.display [ fhir:value "Nigeria" ]
+     ]
+  ] ;
+  fhir:StructureMap.structure [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/Bundle" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/Bundle>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "SourceBundle" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/Bundle" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/Bundle>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "target" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "OutputBundle" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "QuestionnaireResponse" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/Parameters" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/Parameters>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "Context" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgPatient" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgPractitioner" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgEncounter" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgLocation" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgOrganization" ]
+  ], [
+     fhir:index -1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "produced" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgAllergyIntolerance" ]
+  ] ;
+  fhir:StructureMap.group [
+     fhir:index -1 ;
+     fhir:StructureMap.group.name [ fhir:value "Extract" ] ;
+     fhir:StructureMap.group.typeMode [ fhir:value "none" ] ;
+     fhir:StructureMap.group.input [
+       fhir:index -1 ;
+       fhir:StructureMap.group.input.name [ fhir:value "src" ] ;
+       fhir:StructureMap.group.input.type [ fhir:value "SourceBundle" ] ;
+       fhir:StructureMap.group.input.mode [ fhir:value "source" ]
+     ], [
+       fhir:index -1 ;
+       fhir:StructureMap.group.input.name [ fhir:value "tgt" ] ;
+       fhir:StructureMap.group.input.type [ fhir:value "OutputBundle" ] ;
+       fhir:StructureMap.group.input.mode [ fhir:value "target" ]
+     ] ;
+     fhir:StructureMap.group.rule [
+       fhir:index -1 ;
+       fhir:StructureMap.group.rule.name [ fhir:value "ValidateContext" ] ;
+       fhir:StructureMap.group.rule.source [
+         fhir:index -1 ;
+         fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+         fhir:StructureMap.group.rule.source.check [ fhir:value "type = 'collection' and\nentry.count() = 7 and\nentry.resource.ofType(QuestionnaireResponse).count() = 1 and\nentry.resource.ofType(Parameters).count() = 1 and\nentry.resource.ofType(Patient).count() = 1 and\nentry.resource.ofType(Practitioner).count() = 1 and\nentry.resource.ofType(Encounter).count() = 1 and\nentry.resource.ofType(Location).count() = 1 and\nentry.resource.ofType(Organization).count() = 1 and\nentry.resource.ofType(QuestionnaireResponse).status = 'completed' and\nentry.where(resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization).fullUrl.count() = 6 and\nentry.fullUrl.isDistinct() and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean).count() = 1" ]
+       ] ;
+       fhir:StructureMap.group.rule.target [
+         fhir:index -1 ;
+         fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+         fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+         fhir:StructureMap.group.rule.target.element [ fhir:value "type" ] ;
+         fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+         fhir:StructureMap.group.rule.target.parameter [
+           fhir:index -1 ;
+           fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "collection" ]
+         ]
+       ] ;
+       fhir:StructureMap.group.rule.rule [
+         fhir:index -1 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "CopyVerifiedContext" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index -1 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+           fhir:StructureMap.group.rule.source.element [ fhir:value "entry" ] ;
+           fhir:StructureMap.group.rule.source.variable [ fhir:value "registryEntry" ] ;
+           fhir:StructureMap.group.rule.source.condition [ fhir:value "resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization" ]
+         ] ;
+         fhir:StructureMap.group.rule.target [
+           fhir:index -1 ;
+           fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+           fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+           fhir:StructureMap.group.rule.target.element [ fhir:value "entry" ] ;
+           fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+           fhir:StructureMap.group.rule.target.parameter [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "registryEntry" ]
+           ]
+         ]
+       ], [
+         fhir:index -1 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "AuthorizeAllergy" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index -1 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+           fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean) = true" ] ;
+           fhir:StructureMap.group.rule.source.check [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept).count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').count() = 1 and\nentry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept).count() = 1 and\n(entry.fullUrl contains entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)).not()" ]
+         ] ;
+         fhir:StructureMap.group.rule.target [
+           fhir:index -1 ;
+           fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+           fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+           fhir:StructureMap.group.rule.target.element [ fhir:value "entry" ] ;
+           fhir:StructureMap.group.rule.target.variable [ fhir:value "ae" ]
+         ] ;
+         fhir:StructureMap.group.rule.rule [
+           fhir:index -1 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "CreateAllergy" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "ae" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "fullUrl" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+             ], [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)" ]
+             ]
+           ], [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "ae" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "resource" ] ;
+             fhir:StructureMap.group.rule.target.variable [ fhir:value "allergy" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "AllergyIntolerance" ]
+             ]
+           ] ;
+           fhir:StructureMap.group.rule.rule [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "DeclareProfile" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "meta" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "am" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Meta" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "ProfileCanonical" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "am" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "profile" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "MapClinicalAssessment" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "identifier" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier)" ]
+               ]
+             ], [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "code" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept)" ]
+               ]
+             ], [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "clinicalStatus" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept)" ]
+               ]
+             ], [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "verificationStatus" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept)" ]
+               ]
+             ]
+           ], [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "MapPatient" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "patient" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "patientRef" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Reference" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "SetPatientReference" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "patientRef" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "reference" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.where(resource is Patient).fullUrl.toString()" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "MapEncounter" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "encounter" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "encounterRef" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Reference" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "SetEncounterReference" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "encounterRef" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "reference" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.where(resource is Encounter).fullUrl.toString()" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "MapAsserter" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "asserter" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "asserterRef" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Reference" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "SetAsserterReference" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "asserterRef" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "reference" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.where(resource is Practitioner).fullUrl.toString()" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index -1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "CreateReaction" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-manifestation').answer.value.ofType(string).where($this.hasValue() and $this != '').exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "allergy" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "reaction" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "rx" ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "MapReactionDate" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "rx" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "onset" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).toString().toDateTime()" ]
+                 ]
+               ]
+             ], [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "MapComplaint" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string).exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "rx" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "description" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string)" ]
+                 ]
+               ]
+             ], [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "MapSeverity" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe').exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "rx" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "severity" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe')" ]
+                 ]
+               ]
+             ], [
+               fhir:index -1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "SelectResponse" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+                 fhir:StructureMap.group.rule.source.element [ fhir:value "entry" ] ;
+                 fhir:StructureMap.group.rule.source.variable [ fhir:value "qe" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "resource is QuestionnaireResponse" ]
+               ] ;
+               fhir:StructureMap.group.rule.rule [
+                 fhir:index -1 ;
+                 fhir:StructureMap.group.rule.name [ fhir:value "GetResponse" ] ;
+                 fhir:StructureMap.group.rule.source [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.source.context [ fhir:value "qe" ] ;
+                   fhir:StructureMap.group.rule.source.type [ fhir:value "QuestionnaireResponse" ] ;
+                   fhir:StructureMap.group.rule.source.element [ fhir:value "resource" ] ;
+                   fhir:StructureMap.group.rule.source.variable [ fhir:value "qr" ]
+                 ] ;
+                 fhir:StructureMap.group.rule.rule [
+                   fhir:index -1 ;
+                   fhir:StructureMap.group.rule.name [ fhir:value "SelectReactionGroup" ] ;
+                   fhir:StructureMap.group.rule.source [
+                     fhir:index -1 ;
+                     fhir:StructureMap.group.rule.source.context [ fhir:value "qr" ] ;
+                     fhir:StructureMap.group.rule.source.element [ fhir:value "item" ] ;
+                     fhir:StructureMap.group.rule.source.variable [ fhir:value "rg" ] ;
+                     fhir:StructureMap.group.rule.source.condition [ fhir:value "linkId = 'aefi-reaction'" ]
+                   ] ;
+                   fhir:StructureMap.group.rule.rule [
+                     fhir:index -1 ;
+                     fhir:StructureMap.group.rule.name [ fhir:value "SelectManifestationItem" ] ;
+                     fhir:StructureMap.group.rule.source [
+                       fhir:index -1 ;
+                       fhir:StructureMap.group.rule.source.context [ fhir:value "rg" ] ;
+                       fhir:StructureMap.group.rule.source.element [ fhir:value "item" ] ;
+                       fhir:StructureMap.group.rule.source.variable [ fhir:value "mi" ] ;
+                       fhir:StructureMap.group.rule.source.condition [ fhir:value "linkId = 'reaction-manifestation'" ]
+                     ] ;
+                     fhir:StructureMap.group.rule.rule [
+                       fhir:index -1 ;
+                       fhir:StructureMap.group.rule.name [ fhir:value "MapEachManifestation" ] ;
+                       fhir:StructureMap.group.rule.source [
+                         fhir:index -1 ;
+                         fhir:StructureMap.group.rule.source.context [ fhir:value "mi" ] ;
+                         fhir:StructureMap.group.rule.source.element [ fhir:value "answer" ] ;
+                         fhir:StructureMap.group.rule.source.variable [ fhir:value "ma" ] ;
+                         fhir:StructureMap.group.rule.source.condition [ fhir:value "value.ofType(string).where($this.hasValue() and $this != '').exists()" ]
+                       ] ;
+                       fhir:StructureMap.group.rule.target [
+                         fhir:index -1 ;
+                         fhir:StructureMap.group.rule.target.context [ fhir:value "rx" ] ;
+                         fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                         fhir:StructureMap.group.rule.target.element [ fhir:value "manifestation" ] ;
+                         fhir:StructureMap.group.rule.target.variable [ fhir:value "mc" ] ;
+                         fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+                         fhir:StructureMap.group.rule.target.parameter [
+                           fhir:index -1 ;
+                           fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+                         ]
+                       ] ;
+                       fhir:StructureMap.group.rule.rule [
+                         fhir:index -1 ;
+                         fhir:StructureMap.group.rule.name [ fhir:value "SetManifestationText" ] ;
+                         fhir:StructureMap.group.rule.source [
+                           fhir:index -1 ;
+                           fhir:StructureMap.group.rule.source.context [ fhir:value "ma" ] ;
+                           fhir:StructureMap.group.rule.source.type [ fhir:value "string" ] ;
+                           fhir:StructureMap.group.rule.source.element [ fhir:value "value" ] ;
+                           fhir:StructureMap.group.rule.source.variable [ fhir:value "manifestationText" ]
+                         ] ;
+                         fhir:StructureMap.group.rule.target [
+                           fhir:index -1 ;
+                           fhir:StructureMap.group.rule.target.context [ fhir:value "mc" ] ;
+                           fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                           fhir:StructureMap.group.rule.target.element [ fhir:value "text" ] ;
+                           fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                           fhir:StructureMap.group.rule.target.parameter [
+                             fhir:index -1 ;
+                             fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "manifestationText" ]
+                           ]
+                         ]
+                       ]
+                     ]
+                   ]
+                 ]
+               ]
+             ]
+           ]
+         ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-aefi-questionnaire-map.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

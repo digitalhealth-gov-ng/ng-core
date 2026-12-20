@@ -1,0 +1,475 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Bundle/NgCatchupVaccinationBundle01> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "NgCatchupVaccinationBundle01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:Bundle.type [ fhir:value "transaction"] ;
+  fhir:Bundle.timestamp [ fhir:value "2027-04-10T09:30:00+01:00"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000001" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000001> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Patient" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Ffhir-ig.digitalhealth.gov.ng%2Fidentifier%2Fbirth-cert%7CNPC-DEMO-IMM-001" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000002" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000002> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Practitioner" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fpractitioner%7CDEMO-VACCINATOR-001" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000003" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000003> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Organization" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Ffacility%7CDEMO-PHC-001" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000004" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000004> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Location" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Flocation%7CDEMO-PHC-001-IMM" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000005" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000005> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Encounter" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fencounter%7CDEMO-IMM-001-CATCHUP-W14" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000006" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000006> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Immunization" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fimmunization%7CDEMO-IMM-001-CATCHUP-W14-PENTA3" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000007" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000007> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Immunization" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fimmunization%7CDEMO-IMM-001-CATCHUP-W14-OPV3" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000008" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:40000000-0000-4000-8000-000000000008> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Immunization" ] ;
+       fhir:Bundle.entry.request.ifNoneExist [ fhir:value "identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fimmunization%7CDEMO-IMM-001-CATCHUP-W14-PCV3" ]
+     ]
+  ] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000001> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupChild01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.lastUpdated [ fhir:value "2026-12-12T09:00:00+01:00"^^xsd:dateTime ] ;
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_NgImmCatchupChild01\"> </a>Ada Okafor, female, born 1 December 2026. Birth certificate: NPC-DEMO-IMM-001. Caregiver: Ngozi Okafor.</div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs" ] ;
+         fhir:Coding.code [ fhir:value "BIRTHCERT" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert" ] ;
+     fhir:Identifier.value [ fhir:value "NPC-DEMO-IMM-001" ]
+  ] ;
+  fhir:Patient.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Patient.name [
+     fhir:index -1 ;
+     fhir:HumanName.family [ fhir:value "Okafor" ] ;
+     fhir:HumanName.given [
+       fhir:value "Ada" ;
+       fhir:index -1
+     ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "female"] ;
+  fhir:Patient.birthDate [ fhir:value "2026-12-01"^^xsd:date] ;
+  fhir:Patient.contact [
+     fhir:index -1 ;
+     fhir:Patient.contact.name [
+       fhir:HumanName.family [ fhir:value "Okafor" ] ;
+       fhir:HumanName.given [
+         fhir:value "Ngozi" ;
+         fhir:index -1
+       ]
+     ]
+  ] ;
+  fhir:Patient.managingOrganization [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000003" ]
+  ] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000002> a fhir:Practitioner ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupPractitioner01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Practitioner_NgImmCatchupPractitioner01\"> </a>Mary Eze, vaccinator.</div>"
+  ] ;
+  fhir:Practitioner.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/practitioner" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-VACCINATOR-001" ]
+  ] ;
+  fhir:Practitioner.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Practitioner.name [
+     fhir:index -1 ;
+     fhir:HumanName.family [ fhir:value "Eze" ] ;
+     fhir:HumanName.given [
+       fhir:value "Mary" ;
+       fhir:index -1
+     ]
+  ] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000003> a fhir:Organization ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupFacility01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Organization_NgImmCatchupFacility01\"> </a>Example Primary Health Centre.</div>"
+  ] ;
+  fhir:Organization.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/facility" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-PHC-001" ]
+  ] ;
+  fhir:Organization.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Organization.name [ fhir:value "Example Primary Health Centre"] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000004> a fhir:Location ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupLocation01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Location_NgImmCatchupLocation01\"> </a>Immunization room at Example Primary Health Centre.</div>"
+  ] ;
+  fhir:Location.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/location" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-PHC-001-IMM" ]
+  ] ;
+  fhir:Location.status [ fhir:value "active"] ;
+  fhir:Location.name [ fhir:value "Example PHC Immunization Room"] ;
+  fhir:Location.mode [ fhir:value "instance"] ;
+  fhir:Location.managingOrganization [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000003" ]
+  ] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000005> a fhir:Encounter ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupEncounter01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_NgImmCatchupEncounter01\"> </a>catch-up vaccination encounter for Ada Okafor on 10 April 2027.</div>"
+  ] ;
+  fhir:Encounter.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/encounter" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-IMM-001-CATCHUP-W14" ]
+  ] ;
+  fhir:Encounter.status [ fhir:value "finished"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "AMB" ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000001" ]
+  ] ;
+  fhir:Encounter.participant [
+     fhir:index -1 ;
+     fhir:Encounter.participant.individual [
+       fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000002" ]
+     ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2027-04-10T09:00:00+01:00"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2027-04-10T09:30:00+01:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Encounter.location [
+     fhir:index -1 ;
+     fhir:Encounter.location.location [
+       fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000004" ]
+     ]
+  ] ;
+  fhir:Encounter.serviceProvider [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000003" ]
+  ] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000006> a fhir:Immunization ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupPenta301"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Immunization_NgImmCatchupPenta301\"> </a>Pentavalent 3 administered to Ada Okafor at the catch-up visit.</div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination" ] ;
+     fhir:Extension.valueBoolean [ fhir:value "true"^^xsd:boolean ]
+  ] ;
+  fhir:Immunization.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/immunization" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-IMM-001-CATCHUP-W14-PENTA3" ]
+  ] ;
+  fhir:Immunization.status [ fhir:value "completed"] ;
+  fhir:Immunization.vaccineCode [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs" ] ;
+       fhir:Coding.code [ fhir:value "IMMZ.Z.DE14" ] ;
+       fhir:Coding.display [ fhir:value "Pentavalent 3" ]
+     ]
+  ] ;
+  fhir:Immunization.patient [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000001" ]
+  ] ;
+  fhir:Immunization.encounter [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000005" ]
+  ] ;
+  fhir:Immunization.occurrenceDateTime [ fhir:value "2027-04-10T09:10:00+01:00"^^xsd:dateTime] ;
+  fhir:Immunization.primarySource [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Immunization.location [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000004" ]
+  ] ;
+  fhir:Immunization.lotNumber [ fhir:value "DEMO-PENTA-003"] ;
+  fhir:Immunization.doseQuantity [
+     fhir:Quantity.value [ fhir:value "0.5"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "mL" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "mL" ]
+  ] ;
+  fhir:Immunization.performer [
+     fhir:index -1 ;
+     fhir:Immunization.performer.actor [
+       fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000002" ]
+     ]
+  ] ;
+  fhir:Immunization.note [
+     fhir:index -1 ;
+     fhir:Annotation.text [ fhir:value "Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10." ]
+  ] ;
+  fhir:Immunization.protocolApplied [
+     fhir:index -1 ;
+     fhir:Immunization.protocolApplied.doseNumberPositiveInt [ fhir:value "3"^^xsd:positiveInteger ]
+  ] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000007> a fhir:Immunization ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupOPV301"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Immunization_NgImmCatchupOPV301\"> </a>Oral Polio Vaccine (OPV 3) administered to Ada Okafor at the catch-up visit.</div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination" ] ;
+     fhir:Extension.valueBoolean [ fhir:value "true"^^xsd:boolean ]
+  ] ;
+  fhir:Immunization.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/immunization" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-IMM-001-CATCHUP-W14-OPV3" ]
+  ] ;
+  fhir:Immunization.status [ fhir:value "completed"] ;
+  fhir:Immunization.vaccineCode [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs" ] ;
+       fhir:Coding.code [ fhir:value "IMMZ.Z.DE13" ] ;
+       fhir:Coding.display [ fhir:value "Oral Polio Vaccine (OPV 3)" ]
+     ]
+  ] ;
+  fhir:Immunization.patient [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000001" ]
+  ] ;
+  fhir:Immunization.encounter [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000005" ]
+  ] ;
+  fhir:Immunization.occurrenceDateTime [ fhir:value "2027-04-10T09:12:00+01:00"^^xsd:dateTime] ;
+  fhir:Immunization.primarySource [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Immunization.location [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000004" ]
+  ] ;
+  fhir:Immunization.lotNumber [ fhir:value "DEMO-OPV-003"] ;
+  fhir:Immunization.doseQuantity [
+     fhir:Quantity.value [ fhir:value "2"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "drops" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "[drp]" ]
+  ] ;
+  fhir:Immunization.performer [
+     fhir:index -1 ;
+     fhir:Immunization.performer.actor [
+       fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000002" ]
+     ]
+  ] ;
+  fhir:Immunization.note [
+     fhir:index -1 ;
+     fhir:Annotation.text [ fhir:value "Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10." ]
+  ] ;
+  fhir:Immunization.protocolApplied [
+     fhir:index -1 ;
+     fhir:Immunization.protocolApplied.doseNumberPositiveInt [ fhir:value "3"^^xsd:positiveInteger ]
+  ] .
+
+<urn:uuid:40000000-0000-4000-8000-000000000008> a fhir:Immunization ;
+  fhir:Resource.id [ fhir:value "NgImmCatchupPCV301"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Immunization_NgImmCatchupPCV301\"> </a>Pneumococcal Conjugate Vaccine (PCV 3) administered to Ada Okafor at the catch-up visit.</div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination" ] ;
+     fhir:Extension.valueBoolean [ fhir:value "true"^^xsd:boolean ]
+  ] ;
+  fhir:Immunization.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/immunization" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-IMM-001-CATCHUP-W14-PCV3" ]
+  ] ;
+  fhir:Immunization.status [ fhir:value "completed"] ;
+  fhir:Immunization.vaccineCode [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs" ] ;
+       fhir:Coding.code [ fhir:value "IMMZ.Z.DE15" ] ;
+       fhir:Coding.display [ fhir:value "Pneumococcal Conjugate Vaccine (PCV 3)" ]
+     ]
+  ] ;
+  fhir:Immunization.patient [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000001" ]
+  ] ;
+  fhir:Immunization.encounter [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000005" ]
+  ] ;
+  fhir:Immunization.occurrenceDateTime [ fhir:value "2027-04-10T09:15:00+01:00"^^xsd:dateTime] ;
+  fhir:Immunization.primarySource [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Immunization.location [
+     fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000004" ]
+  ] ;
+  fhir:Immunization.lotNumber [ fhir:value "DEMO-PCV-003"] ;
+  fhir:Immunization.doseQuantity [
+     fhir:Quantity.value [ fhir:value "0.5"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "mL" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "mL" ]
+  ] ;
+  fhir:Immunization.performer [
+     fhir:index -1 ;
+     fhir:Immunization.performer.actor [
+       fhir:Reference.reference [ fhir:value "urn:uuid:40000000-0000-4000-8000-000000000002" ]
+     ]
+  ] ;
+  fhir:Immunization.note [
+     fhir:index -1 ;
+     fhir:Annotation.text [ fhir:value "Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10." ]
+  ] ;
+  fhir:Immunization.protocolApplied [
+     fhir:index -1 ;
+     fhir:Immunization.protocolApplied.doseNumberPositiveInt [ fhir:value "3"^^xsd:positiveInteger ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Bundle/NgCatchupVaccinationBundle01.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

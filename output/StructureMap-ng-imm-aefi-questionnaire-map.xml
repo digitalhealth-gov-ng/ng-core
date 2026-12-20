@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StructureMap xmlns="http://hl7.org/fhir">
+  <id value="ng-imm-aefi-questionnaire-map"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: StructureMap ng-imm-aefi-questionnaire-map</b></p><a name="ng-imm-aefi-questionnaire-map"> </a><a name="hcng-imm-aefi-questionnaire-map"> </a><pre class="fml">
+<b>map</b><span style="color: navy"> &quot;</span>https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-aefi-questionnaire-map<span style="color: navy">&quot; = &quot;</span>NgImmAEFIQuestionnaireMap<span style="color: navy">&quot;
+
+</span><span style="color: navy">// </span><span style="color: green">Transforms a completed IMMZ.J response and trusted assessment context into a collection Bundle; generates an allergy record only when clinically justified.</span>
+
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/bundle.html" title="Bundle">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style="color: navy">&quot; </span><b>alias </b>SourceBundle <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/bundle.html" title="Bundle">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style="color: navy">&quot; </span><b>alias </b>OutputBundle <b>as </b><b>target</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/questionnaireresponse.html" title="QuestionnaireResponse">http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse</a><span style="color: navy">&quot; </span><b>alias </b>QuestionnaireResponse <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/parameters.html" title="Parameters">http://hl7.org/fhir/StructureDefinition/Parameters</a><span style="color: navy">&quot; </span><b>alias </b>Context <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-patient.html" title="NG Patient">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient</a><span style="color: navy">&quot; </span><b>alias </b>NgPatient <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-practitioner.html" title="NG Practitioner">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner</a><span style="color: navy">&quot; </span><b>alias </b>NgPractitioner <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-encounter.html" title="NG Encounter">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter</a><span style="color: navy">&quot; </span><b>alias </b>NgEncounter <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-location.html" title="NG Location">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location</a><span style="color: navy">&quot; </span><b>alias </b>NgLocation <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-organization.html" title="NG Organization">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization</a><span style="color: navy">&quot; </span><b>alias </b>NgOrganization <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-allergy-intolerance.html" title="NG Allergy Intolerance">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0</a><span style="color: navy">&quot; </span><b>alias </b>NgAllergyIntolerance <b>as </b><b>produced</b>
+
+<b>group </b>Extract<span style="color: navy">(</span><b>source</b> <span style="color: maroon">src</span><span style="color: navy"> : </span>SourceBundle, <b>target</b> <span style="color: maroon">tgt</span><span style="color: navy"> : </span>OutputBundle<span style="color: navy">)</span><span style="color: navy"> {
+</span>  src<b> check </b><span style="color: navy">(</span>type = 'collection' and
+entry.count() = 7 and
+entry.resource.ofType(QuestionnaireResponse).count() = 1 and
+entry.resource.ofType(Parameters).count() = 1 and
+entry.resource.ofType(Patient).count() = 1 and
+entry.resource.ofType(Practitioner).count() = 1 and
+entry.resource.ofType(Encounter).count() = 1 and
+entry.resource.ofType(Location).count() = 1 and
+entry.resource.ofType(Organization).count() = 1 and
+entry.resource.ofType(QuestionnaireResponse).status = 'completed' and
+entry.where(resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization).fullUrl.count() = 6 and
+entry.fullUrl.isDistinct() and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean).count() = 1<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>tgt.type = <span style="color: blue">'collection'</span><b> then</b><span style="color: navy"> {
+</span>    src.entry<b> as </b><span style="color: maroon">registryEntry</span><b> where </b><span style="color: navy">(</span>resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>tgt.entry = <span style="color: maroon">registryEntry</span> <i>&quot;CopyVerifiedContext&quot;</i><span style="color: navy">;</span>
+    src<b> where </b><span style="color: navy">(</span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean) = true<span style="color: navy">)</span><b> check </b><span style="color: navy">(</span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri).count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier).count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept).count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept).count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').count() = 1 and
+entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept).count() = 1 and
+(entry.fullUrl contains entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)).not()<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>tgt.entry<b> as </b><span style="color: maroon">ae</span><b> then</b><span style="color: navy"> {
+</span>      src<span style="color: navy"><b> -&gt; </b></span> ae.fullUrl = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)<span style="color: navy">)</span><span style="color: navy">, </span> ae.resource = <b>create</b><span style="color: navy">(</span><span style="color: blue">'AllergyIntolerance'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">allergy</span><b> then</b><span style="color: navy"> {
+</span>        src<span style="color: navy"><b> -&gt; </b></span>allergy.meta = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Meta'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">am</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>am.profile = <span style="color: blue">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0'</span> <i>&quot;ProfileCanonical&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;DeclareProfile&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span> allergy.identifier = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier)<span style="color: navy">)</span><span style="color: navy">, </span> allergy.code = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept)<span style="color: navy">)</span><span style="color: navy">, </span> allergy.clinicalStatus = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept)<span style="color: navy">)</span><span style="color: navy">, </span> allergy.verificationStatus = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept)<span style="color: navy">)</span> <i>&quot;MapClinicalAssessment&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>allergy.patient = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">patientRef</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>patientRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Patient).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;SetPatientReference&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;MapPatient&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>allergy.encounter = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">encounterRef</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>encounterRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Encounter).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;SetEncounterReference&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;MapEncounter&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>allergy.asserter = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">asserterRef</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>asserterRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Practitioner).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;SetAsserterReference&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;MapAsserter&quot;</i><span style="color: navy">;</span>
+        src<b> where </b><span style="color: navy">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-manifestation').answer.value.ofType(string).where($this.hasValue() and $this != '').exists()<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>allergy.reaction<b> as </b><span style="color: maroon">rx</span><b> then</b><span style="color: navy"> {
+</span>          src<b> where </b><span style="color: navy">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).exists()<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>rx.onset = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).toString().toDateTime()<span style="color: navy">)</span> <i>&quot;MapReactionDate&quot;</i><span style="color: navy">;</span>
+          src<b> where </b><span style="color: navy">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string).exists()<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>rx.description = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string)<span style="color: navy">)</span> <i>&quot;MapComplaint&quot;</i><span style="color: navy">;</span>
+          src<b> where </b><span style="color: navy">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe').exists()<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>rx.severity = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe')<span style="color: navy">)</span> <i>&quot;MapSeverity&quot;</i><span style="color: navy">;</span>
+          src.entry<b> as </b><span style="color: maroon">qe</span><b> where </b><span style="color: navy">(</span>resource is QuestionnaireResponse<span style="color: navy">)</span><b> then</b><span style="color: navy"> {
+</span>            qe.resource<span style="color: navy"> : </span>QuestionnaireResponse<b> as </b><span style="color: maroon">qr</span><b> then</b><span style="color: navy"> {
+</span>              qr.item<b> as </b><span style="color: maroon">rg</span><b> where </b><span style="color: navy">(</span>linkId = 'aefi-reaction'<span style="color: navy">)</span><b> then</b><span style="color: navy"> {
+</span>                rg.item<b> as </b><span style="color: maroon">mi</span><b> where </b><span style="color: navy">(</span>linkId = 'reaction-manifestation'<span style="color: navy">)</span><b> then</b><span style="color: navy"> {
+</span>                  mi.answer<b> as </b><span style="color: maroon">ma</span><b> where </b><span style="color: navy">(</span>value.ofType(string).where($this.hasValue() and $this != '').exists()<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>rx.manifestation = <b>create</b><span style="color: navy">(</span><span style="color: blue">'CodeableConcept'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">mc</span><b> then</b><span style="color: navy"> {
+</span>                    ma.value<span style="color: navy"> : </span>string<b> as </b><span style="color: maroon">manifestationText</span><span style="color: navy"><b> -&gt; </b></span>mc.text = <span style="color: maroon">manifestationText</span> <i>&quot;SetManifestationText&quot;</i><span style="color: navy">;</span>
+                  <span style="color: navy">}</span> <i>&quot;MapEachManifestation&quot;</i><span style="color: navy">;</span>
+                <span style="color: navy">}</span> <i>&quot;SelectManifestationItem&quot;</i><span style="color: navy">;</span>
+              <span style="color: navy">}</span> <i>&quot;SelectReactionGroup&quot;</i><span style="color: navy">;</span>
+            <span style="color: navy">}</span> <i>&quot;GetResponse&quot;</i><span style="color: navy">;</span>
+          <span style="color: navy">}</span> <i>&quot;SelectResponse&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;CreateReaction&quot;</i><span style="color: navy">;</span>
+      <span style="color: navy">}</span> <i>&quot;CreateAllergy&quot;</i><span style="color: navy">;</span>
+    <span style="color: navy">}</span> <i>&quot;AuthorizeAllergy&quot;</i><span style="color: navy">;</span>
+  <span style="color: navy">}</span> <i>&quot;ValidateContext&quot;</i><span style="color: navy">;</span>
+<span style="color: navy">}
+
+</span></pre></div>
+  </text>
+  <url value="https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-aefi-questionnaire-map"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113884.3.9944.1.43.1"/>
+  </identifier>
+  <version value="0.1.0"/>
+  <name value="NgImmAEFIQuestionnaireMap"/>
+  <title value="NG IMMZ.J Manage AEFI Extraction"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-20T08:09:15+01:00"/>
+  <publisher value="NDHI"/>
+  <contact>
+    <name value="NDHI"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://digitalhealth.gov.ng"/>
+    </telecom>
+  </contact>
+  <description value="Transforms a completed IMMZ.J response and trusted assessment context into a collection Bundle; generates an allergy record only when clinically justified."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="NG"/>
+      <display value="Nigeria"/>
+    </coding>
+  </jurisdiction>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/Bundle"/>
+    <mode value="source"/>
+    <alias value="SourceBundle"/>
+  </structure>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/Bundle"/>
+    <mode value="target"/>
+    <alias value="OutputBundle"/>
+  </structure>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse"/>
+    <mode value="source"/>
+    <alias value="QuestionnaireResponse"/>
+  </structure>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/Parameters"/>
+    <mode value="source"/>
+    <alias value="Context"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"/>
+    <mode value="source"/>
+    <alias value="NgPatient"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner"/>
+    <mode value="source"/>
+    <alias value="NgPractitioner"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter"/>
+    <mode value="source"/>
+    <alias value="NgEncounter"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location"/>
+    <mode value="source"/>
+    <alias value="NgLocation"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization"/>
+    <mode value="source"/>
+    <alias value="NgOrganization"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0"/>
+    <mode value="produced"/>
+    <alias value="NgAllergyIntolerance"/>
+  </structure>
+  <group>
+    <name value="Extract"/>
+    <typeMode value="none"/>
+    <input>
+      <name value="src"/>
+      <type value="SourceBundle"/>
+      <mode value="source"/>
+    </input>
+    <input>
+      <name value="tgt"/>
+      <type value="OutputBundle"/>
+      <mode value="target"/>
+    </input>
+    <rule>
+      <name value="ValidateContext"/>
+      <source>
+        <context value="src"/>
+        <check value="type = 'collection' and&#xA;entry.count() = 7 and&#xA;entry.resource.ofType(QuestionnaireResponse).count() = 1 and&#xA;entry.resource.ofType(Parameters).count() = 1 and&#xA;entry.resource.ofType(Patient).count() = 1 and&#xA;entry.resource.ofType(Practitioner).count() = 1 and&#xA;entry.resource.ofType(Encounter).count() = 1 and&#xA;entry.resource.ofType(Location).count() = 1 and&#xA;entry.resource.ofType(Organization).count() = 1 and&#xA;entry.resource.ofType(QuestionnaireResponse).status = 'completed' and&#xA;entry.where(resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization).fullUrl.count() = 6 and&#xA;entry.fullUrl.isDistinct() and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean).count() = 1"/>
+      </source>
+      <target>
+        <context value="tgt"/>
+        <contextType value="variable"/>
+        <element value="type"/>
+        <transform value="copy"/>
+        <parameter>
+          <valueString value="collection"/>
+        </parameter>
+      </target>
+      <rule>
+        <name value="CopyVerifiedContext"/>
+        <source>
+          <context value="src"/>
+          <element value="entry"/>
+          <variable value="registryEntry"/>
+          <condition value="resource is QuestionnaireResponse or resource is Patient or resource is Practitioner or resource is Encounter or resource is Location or resource is Organization"/>
+        </source>
+        <target>
+          <context value="tgt"/>
+          <contextType value="variable"/>
+          <element value="entry"/>
+          <transform value="copy"/>
+          <parameter>
+            <valueId value="registryEntry"/>
+          </parameter>
+        </target>
+      </rule>
+      <rule>
+        <name value="AuthorizeAllergy"/>
+        <source>
+          <context value="src"/>
+          <condition value="entry.resource.ofType(Parameters).parameter.where(name = 'allergy-authorized').value.ofType(boolean) = true"/>
+          <check value="entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri).count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier).count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept).count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept).count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').count() = 1 and&#xA;entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept).count() = 1 and&#xA;(entry.fullUrl contains entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)).not()"/>
+        </source>
+        <target>
+          <context value="tgt"/>
+          <contextType value="variable"/>
+          <element value="entry"/>
+          <variable value="ae"/>
+        </target>
+        <rule>
+          <name value="CreateAllergy"/>
+          <source>
+            <context value="src"/>
+          </source>
+          <target>
+            <context value="ae"/>
+            <contextType value="variable"/>
+            <element value="fullUrl"/>
+            <transform value="evaluate"/>
+            <parameter>
+              <valueId value="src"/>
+            </parameter>
+            <parameter>
+              <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'allergy-full-url').value.ofType(uri)"/>
+            </parameter>
+          </target>
+          <target>
+            <context value="ae"/>
+            <contextType value="variable"/>
+            <element value="resource"/>
+            <variable value="allergy"/>
+            <transform value="create"/>
+            <parameter>
+              <valueString value="AllergyIntolerance"/>
+            </parameter>
+          </target>
+          <rule>
+            <name value="DeclareProfile"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="meta"/>
+              <variable value="am"/>
+              <transform value="create"/>
+              <parameter>
+                <valueString value="Meta"/>
+              </parameter>
+            </target>
+            <rule>
+              <name value="ProfileCanonical"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="am"/>
+                <contextType value="variable"/>
+                <element value="profile"/>
+                <transform value="copy"/>
+                <parameter>
+                  <valueString value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-allergy-intolerance|0.1.0"/>
+                </parameter>
+              </target>
+            </rule>
+          </rule>
+          <rule>
+            <name value="MapClinicalAssessment"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="identifier"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'allergy-identifier').value.ofType(Identifier)"/>
+              </parameter>
+            </target>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="code"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'allergy-substance').value.ofType(CodeableConcept)"/>
+              </parameter>
+            </target>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="clinicalStatus"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'allergy-clinical-status').value.ofType(CodeableConcept)"/>
+              </parameter>
+            </target>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="verificationStatus"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'allergy-verification-status').value.ofType(CodeableConcept)"/>
+              </parameter>
+            </target>
+          </rule>
+          <rule>
+            <name value="MapPatient"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="patient"/>
+              <variable value="patientRef"/>
+              <transform value="create"/>
+              <parameter>
+                <valueString value="Reference"/>
+              </parameter>
+            </target>
+            <rule>
+              <name value="SetPatientReference"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="patientRef"/>
+                <contextType value="variable"/>
+                <element value="reference"/>
+                <transform value="evaluate"/>
+                <parameter>
+                  <valueId value="src"/>
+                </parameter>
+                <parameter>
+                  <valueString value="entry.where(resource is Patient).fullUrl.toString()"/>
+                </parameter>
+              </target>
+            </rule>
+          </rule>
+          <rule>
+            <name value="MapEncounter"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="encounter"/>
+              <variable value="encounterRef"/>
+              <transform value="create"/>
+              <parameter>
+                <valueString value="Reference"/>
+              </parameter>
+            </target>
+            <rule>
+              <name value="SetEncounterReference"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="encounterRef"/>
+                <contextType value="variable"/>
+                <element value="reference"/>
+                <transform value="evaluate"/>
+                <parameter>
+                  <valueId value="src"/>
+                </parameter>
+                <parameter>
+                  <valueString value="entry.where(resource is Encounter).fullUrl.toString()"/>
+                </parameter>
+              </target>
+            </rule>
+          </rule>
+          <rule>
+            <name value="MapAsserter"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="asserter"/>
+              <variable value="asserterRef"/>
+              <transform value="create"/>
+              <parameter>
+                <valueString value="Reference"/>
+              </parameter>
+            </target>
+            <rule>
+              <name value="SetAsserterReference"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="asserterRef"/>
+                <contextType value="variable"/>
+                <element value="reference"/>
+                <transform value="evaluate"/>
+                <parameter>
+                  <valueId value="src"/>
+                </parameter>
+                <parameter>
+                  <valueString value="entry.where(resource is Practitioner).fullUrl.toString()"/>
+                </parameter>
+              </target>
+            </rule>
+          </rule>
+          <rule>
+            <name value="CreateReaction"/>
+            <source>
+              <context value="src"/>
+              <condition value="entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-manifestation').answer.value.ofType(string).where($this.hasValue() and $this != '').exists()"/>
+            </source>
+            <target>
+              <context value="allergy"/>
+              <contextType value="variable"/>
+              <element value="reaction"/>
+              <variable value="rx"/>
+            </target>
+            <rule>
+              <name value="MapReactionDate"/>
+              <source>
+                <context value="src"/>
+                <condition value="entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).exists()"/>
+              </source>
+              <target>
+                <context value="rx"/>
+                <contextType value="variable"/>
+                <element value="onset"/>
+                <transform value="evaluate"/>
+                <parameter>
+                  <valueId value="src"/>
+                </parameter>
+                <parameter>
+                  <valueString value="entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-date').answer.value.ofType(date).toString().toDateTime()"/>
+                </parameter>
+              </target>
+            </rule>
+            <rule>
+              <name value="MapComplaint"/>
+              <source>
+                <context value="src"/>
+                <condition value="entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string).exists()"/>
+              </source>
+              <target>
+                <context value="rx"/>
+                <contextType value="variable"/>
+                <element value="description"/>
+                <transform value="evaluate"/>
+                <parameter>
+                  <valueId value="src"/>
+                </parameter>
+                <parameter>
+                  <valueString value="entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'complaint').answer.value.ofType(string)"/>
+                </parameter>
+              </target>
+            </rule>
+            <rule>
+              <name value="MapSeverity"/>
+              <source>
+                <context value="src"/>
+                <condition value="entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe').exists()"/>
+              </source>
+              <target>
+                <context value="rx"/>
+                <contextType value="variable"/>
+                <element value="severity"/>
+                <transform value="evaluate"/>
+                <parameter>
+                  <valueId value="src"/>
+                </parameter>
+                <parameter>
+                  <valueString value="entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'aefi-reaction').item.where(linkId = 'reaction-severity').answer.value.ofType(Coding).code.where($this = 'mild' or $this = 'moderate' or $this = 'severe')"/>
+                </parameter>
+              </target>
+            </rule>
+            <rule>
+              <name value="SelectResponse"/>
+              <source>
+                <context value="src"/>
+                <element value="entry"/>
+                <variable value="qe"/>
+                <condition value="resource is QuestionnaireResponse"/>
+              </source>
+              <rule>
+                <name value="GetResponse"/>
+                <source>
+                  <context value="qe"/>
+                  <type value="QuestionnaireResponse"/>
+                  <element value="resource"/>
+                  <variable value="qr"/>
+                </source>
+                <rule>
+                  <name value="SelectReactionGroup"/>
+                  <source>
+                    <context value="qr"/>
+                    <element value="item"/>
+                    <variable value="rg"/>
+                    <condition value="linkId = 'aefi-reaction'"/>
+                  </source>
+                  <rule>
+                    <name value="SelectManifestationItem"/>
+                    <source>
+                      <context value="rg"/>
+                      <element value="item"/>
+                      <variable value="mi"/>
+                      <condition value="linkId = 'reaction-manifestation'"/>
+                    </source>
+                    <rule>
+                      <name value="MapEachManifestation"/>
+                      <source>
+                        <context value="mi"/>
+                        <element value="answer"/>
+                        <variable value="ma"/>
+                        <condition value="value.ofType(string).where($this.hasValue() and $this != '').exists()"/>
+                      </source>
+                      <target>
+                        <context value="rx"/>
+                        <contextType value="variable"/>
+                        <element value="manifestation"/>
+                        <variable value="mc"/>
+                        <transform value="create"/>
+                        <parameter>
+                          <valueString value="CodeableConcept"/>
+                        </parameter>
+                      </target>
+                      <rule>
+                        <name value="SetManifestationText"/>
+                        <source>
+                          <context value="ma"/>
+                          <type value="string"/>
+                          <element value="value"/>
+                          <variable value="manifestationText"/>
+                        </source>
+                        <target>
+                          <context value="mc"/>
+                          <contextType value="variable"/>
+                          <element value="text"/>
+                          <transform value="copy"/>
+                          <parameter>
+                            <valueId value="manifestationText"/>
+                          </parameter>
+                        </target>
+                      </rule>
+                    </rule>
+                  </rule>
+                </rule>
+              </rule>
+            </rule>
+          </rule>
+        </rule>
+      </rule>
+    </rule>
+  </group>
+</StructureMap>

@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StructureMap xmlns="http://hl7.org/fhir">
+  <id value="ng-imm-defaulter-tracking-map"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: StructureMap ng-imm-defaulter-tracking-map</b></p><a name="ng-imm-defaulter-tracking-map"> </a><a name="hcng-imm-defaulter-tracking-map"> </a><pre class="fml">
+<b>map</b><span style="color: navy"> &quot;</span>https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-defaulter-tracking-map<span style="color: navy">&quot; = &quot;</span>NgImmDefaulterTrackingMap<span style="color: navy">&quot;
+
+</span><span style="color: navy">// </span><span style="color: green">Transforms a completed IMMZ.F form and verified follow-up context into a new NgEncounter and reuses registered patient, practitioner, location and organization.</span>
+
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/bundle.html" title="Bundle">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style="color: navy">&quot; </span><b>alias </b>SourceBundle <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/bundle.html" title="Bundle">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style="color: navy">&quot; </span><b>alias </b>OutputBundle <b>as </b><b>target</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/questionnaireresponse.html" title="QuestionnaireResponse">http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse</a><span style="color: navy">&quot; </span><b>alias </b>QR <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="http://hl7.org/fhir/R4/parameters.html" title="Parameters">http://hl7.org/fhir/StructureDefinition/Parameters</a><span style="color: navy">&quot; </span><b>alias </b>Context <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-patient.html" title="NG Patient">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient</a><span style="color: navy">&quot; </span><b>alias </b>NgPatient <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-practitioner.html" title="NG Practitioner">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner</a><span style="color: navy">&quot; </span><b>alias </b>NgPractitioner <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-location.html" title="NG Location">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location</a><span style="color: navy">&quot; </span><b>alias </b>NgLocation <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-organization.html" title="NG Organization">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization</a><span style="color: navy">&quot; </span><b>alias </b>NgOrganization <b>as </b><b>source</b>
+<b>uses</b><span style="color: navy"> &quot;</span><a href="StructureDefinition-ng-encounter.html" title="NG Encounter">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter</a><span style="color: navy">&quot; </span><b>alias </b>NgEncounter <b>as </b><b>produced</b>
+
+<b>group </b>Extract<span style="color: navy">(</span><b>source</b> <span style="color: maroon">src</span><span style="color: navy"> : </span>SourceBundle, <b>target</b> <span style="color: maroon">tgt</span><span style="color: navy"> : </span>OutputBundle<span style="color: navy">)</span><span style="color: navy"> {
+</span>  src<b> check </b><span style="color: navy">(</span>(type = 'collection') and (entry.count() = 6) and (entry.fullUrl.count() = 6) and (entry.fullUrl.isDistinct()) and (entry.fullUrl.all(toString().startsWith('urn:uuid:') or toString().startsWith('https://') or toString().startsWith('http://'))) and (entry.request.empty()) and (entry.response.empty()) and (entry.search.empty()) and (entry.resource.ofType(QuestionnaireResponse).count() = 1) and (entry.resource.ofType(Parameters).count() = 1) and (entry.resource.ofType(Patient).count() = 1) and (entry.resource.ofType(Practitioner).count() = 1) and (entry.resource.ofType(Location).count() = 1) and (entry.resource.ofType(Organization).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).status = 'completed') and (entry.resource.ofType(QuestionnaireResponse).questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-defaulter-tracker-questionnaire|0.1.0') and (entry.resource.ofType(QuestionnaireResponse).subject.reference = entry.where(resource is Patient).fullUrl) and (entry.resource.ofType(QuestionnaireResponse).encounter.empty()) and (entry.resource.ofType(QuestionnaireResponse).authored.exists()) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-name').answer.value.ofType(string).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).system = 'http://hl7.org/fhir/administrative-gender') and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).code = entry.resource.ofType(Patient).gender) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-age-months').answer.value.ofType(integer).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-age-months').answer.value.ofType(integer) &gt;= 0) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'missed-appointment').exists()) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'missed-appointment').all(item.where(linkId = 'missed-immunizations').answer.value.ofType(Coding).exists() and item.where(linkId = 'missed-due-date').answer.value.ofType(date).count() = 1)) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').value.ofType(boolean).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').value.ofType(boolean) = true) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri).toString().startsWith('urn:uuid:')) and ((entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri) in entry.fullUrl).not()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).system.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).value.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).system.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).code.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).start.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).end.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).start &lt;= entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).end)<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>tgt.type = <span style="color: blue">'collection'</span><b> then</b><span style="color: navy"> {
+</span>    src.entry<b> as </b><span style="color: maroon">registryEntry</span><b> where </b><span style="color: navy">(</span>resource is Patient or resource is Practitioner or resource is Location or resource is Organization<span style="color: navy">)</span><span style="color: navy"><b> -&gt; </b></span>tgt.entry = <span style="color: maroon">registryEntry</span> <i>&quot;CopyVerifiedRegistryEntries&quot;</i><span style="color: navy">;</span>
+    src<span style="color: navy"><b> -&gt; </b></span>tgt.entry<b> as </b><span style="color: maroon">ee</span><b> then</b><span style="color: navy"> {
+</span>      src<span style="color: navy"><b> -&gt; </b></span> ee.fullUrl = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri)<span style="color: navy">)</span><span style="color: navy">, </span> ee.resource = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Encounter'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">enc</span><b> then</b><span style="color: navy"> {
+</span>        src<span style="color: navy"><b> -&gt; </b></span>enc.meta = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Meta'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">emeta</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>emeta.profile = <span style="color: blue">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter'</span> <i>&quot;SetEncounterProfile&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;DeclareNationalProfile&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span> enc.status = <span style="color: blue">'finished'</span><span style="color: navy">, </span> enc.identifier = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier)<span style="color: navy">)</span><span style="color: navy">, </span> enc.class = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding)<span style="color: navy">)</span><span style="color: navy">, </span> enc.period = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period)<span style="color: navy">)</span> <i>&quot;SetEncounterFacts&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.subject = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.resource.ofType(QuestionnaireResponse).subject<span style="color: navy">)</span> <i>&quot;MapPatientSubject&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.participant<b> as </b><span style="color: maroon">participant</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>participant.individual = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">workerRef</span><b> then</b><span style="color: navy"> {
+</span>            src<span style="color: navy"><b> -&gt; </b></span>workerRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Practitioner).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;LinkWorker&quot;</i><span style="color: navy">;</span>
+          <span style="color: navy">}</span> <i>&quot;CreateWorkerReference&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;CreateParticipant&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.location<b> as </b><span style="color: maroon">encLoc</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>encLoc.location = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">locRef</span><b> then</b><span style="color: navy"> {
+</span>            src<span style="color: navy"><b> -&gt; </b></span>locRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Location).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;LinkLocation&quot;</i><span style="color: navy">;</span>
+          <span style="color: navy">}</span> <i>&quot;CreateLocationReference&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;CreateEncounterLocation&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.serviceProvider = <b>create</b><span style="color: navy">(</span><span style="color: blue">'Reference'</span><span style="color: navy">)</span><b> as </b><span style="color: maroon">orgRef</span><b> then</b><span style="color: navy"> {
+</span>          src<span style="color: navy"><b> -&gt; </b></span>orgRef.reference = evaluate<span style="color: navy">(</span>src<span style="color: navy">, </span>entry.where(resource is Organization).fullUrl.toString()<span style="color: navy">)</span> <i>&quot;LinkOrganization&quot;</i><span style="color: navy">;</span>
+        <span style="color: navy">}</span> <i>&quot;CreateServiceProvider&quot;</i><span style="color: navy">;</span>
+        src<span style="color: navy"><b> -&gt; </b></span>enc.reasonCode = <b>cc</b><span style="color: navy">(</span><span style="color: blue">'Immunization defaulter follow-up'</span><span style="color: navy">)</span> <i>&quot;SetFollowupReason&quot;</i><span style="color: navy">;</span>
+      <span style="color: navy">}</span> <i>&quot;CreateEncounter&quot;</i><span style="color: navy">;</span>
+    <span style="color: navy">}</span> <i>&quot;CreateEncounterEntry&quot;</i><span style="color: navy">;</span>
+  <span style="color: navy">}</span> <i>&quot;ValidateAndExtract&quot;</i><span style="color: navy">;</span>
+<span style="color: navy">}
+
+</span></pre></div>
+  </text>
+  <url value="https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-defaulter-tracking-map"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113884.3.9944.1.43.3"/>
+  </identifier>
+  <version value="0.1.0"/>
+  <name value="NgImmDefaulterTrackingMap"/>
+  <title value="NG IMMZ.F Defaulter Tracking Extraction"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-20T08:09:15+01:00"/>
+  <publisher value="NDHI"/>
+  <contact>
+    <name value="NDHI"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://digitalhealth.gov.ng"/>
+    </telecom>
+  </contact>
+  <description value="Transforms a completed IMMZ.F form and verified follow-up context into a new NgEncounter and reuses registered patient, practitioner, location and organization."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="NG"/>
+      <display value="Nigeria"/>
+    </coding>
+  </jurisdiction>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/Bundle"/>
+    <mode value="source"/>
+    <alias value="SourceBundle"/>
+  </structure>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/Bundle"/>
+    <mode value="target"/>
+    <alias value="OutputBundle"/>
+  </structure>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse"/>
+    <mode value="source"/>
+    <alias value="QR"/>
+  </structure>
+  <structure>
+    <url value="http://hl7.org/fhir/StructureDefinition/Parameters"/>
+    <mode value="source"/>
+    <alias value="Context"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"/>
+    <mode value="source"/>
+    <alias value="NgPatient"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner"/>
+    <mode value="source"/>
+    <alias value="NgPractitioner"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location"/>
+    <mode value="source"/>
+    <alias value="NgLocation"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization"/>
+    <mode value="source"/>
+    <alias value="NgOrganization"/>
+  </structure>
+  <structure>
+    <url value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter"/>
+    <mode value="produced"/>
+    <alias value="NgEncounter"/>
+  </structure>
+  <group>
+    <name value="Extract"/>
+    <typeMode value="none"/>
+    <input>
+      <name value="src"/>
+      <type value="SourceBundle"/>
+      <mode value="source"/>
+    </input>
+    <input>
+      <name value="tgt"/>
+      <type value="OutputBundle"/>
+      <mode value="target"/>
+    </input>
+    <rule>
+      <name value="ValidateAndExtract"/>
+      <source>
+        <context value="src"/>
+        <check value="(type = 'collection') and (entry.count() = 6) and (entry.fullUrl.count() = 6) and (entry.fullUrl.isDistinct()) and (entry.fullUrl.all(toString().startsWith('urn:uuid:') or toString().startsWith('https://') or toString().startsWith('http://'))) and (entry.request.empty()) and (entry.response.empty()) and (entry.search.empty()) and (entry.resource.ofType(QuestionnaireResponse).count() = 1) and (entry.resource.ofType(Parameters).count() = 1) and (entry.resource.ofType(Patient).count() = 1) and (entry.resource.ofType(Practitioner).count() = 1) and (entry.resource.ofType(Location).count() = 1) and (entry.resource.ofType(Organization).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).status = 'completed') and (entry.resource.ofType(QuestionnaireResponse).questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-defaulter-tracker-questionnaire|0.1.0') and (entry.resource.ofType(QuestionnaireResponse).subject.reference = entry.where(resource is Patient).fullUrl) and (entry.resource.ofType(QuestionnaireResponse).encounter.empty()) and (entry.resource.ofType(QuestionnaireResponse).authored.exists()) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-name').answer.value.ofType(string).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).system = 'http://hl7.org/fhir/administrative-gender') and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).code = entry.resource.ofType(Patient).gender) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-age-months').answer.value.ofType(integer).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'client-information').item.where(linkId = 'client-age-months').answer.value.ofType(integer) &gt;= 0) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'missed-appointment').exists()) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'missed-appointment').all(item.where(linkId = 'missed-immunizations').answer.value.ofType(Coding).exists() and item.where(linkId = 'missed-due-date').answer.value.ofType(date).count() = 1)) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').value.ofType(boolean).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'followup-confirmed').value.ofType(boolean) = true) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri).toString().startsWith('urn:uuid:')) and ((entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri) in entry.fullUrl).not()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).system.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier).value.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).system.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding).code.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).start.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).end.exists()) and (entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).start &lt;= entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period).end)"/>
+      </source>
+      <target>
+        <context value="tgt"/>
+        <contextType value="variable"/>
+        <element value="type"/>
+        <transform value="copy"/>
+        <parameter>
+          <valueString value="collection"/>
+        </parameter>
+      </target>
+      <rule>
+        <name value="CopyVerifiedRegistryEntries"/>
+        <source>
+          <context value="src"/>
+          <element value="entry"/>
+          <variable value="registryEntry"/>
+          <condition value="resource is Patient or resource is Practitioner or resource is Location or resource is Organization"/>
+        </source>
+        <target>
+          <context value="tgt"/>
+          <contextType value="variable"/>
+          <element value="entry"/>
+          <transform value="copy"/>
+          <parameter>
+            <valueId value="registryEntry"/>
+          </parameter>
+        </target>
+      </rule>
+      <rule>
+        <name value="CreateEncounterEntry"/>
+        <source>
+          <context value="src"/>
+        </source>
+        <target>
+          <context value="tgt"/>
+          <contextType value="variable"/>
+          <element value="entry"/>
+          <variable value="ee"/>
+        </target>
+        <rule>
+          <name value="CreateEncounter"/>
+          <source>
+            <context value="src"/>
+          </source>
+          <target>
+            <context value="ee"/>
+            <contextType value="variable"/>
+            <element value="fullUrl"/>
+            <transform value="evaluate"/>
+            <parameter>
+              <valueId value="src"/>
+            </parameter>
+            <parameter>
+              <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'encounter-full-url').value.ofType(uri)"/>
+            </parameter>
+          </target>
+          <target>
+            <context value="ee"/>
+            <contextType value="variable"/>
+            <element value="resource"/>
+            <variable value="enc"/>
+            <transform value="create"/>
+            <parameter>
+              <valueString value="Encounter"/>
+            </parameter>
+          </target>
+          <rule>
+            <name value="DeclareNationalProfile"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="meta"/>
+              <variable value="emeta"/>
+              <transform value="create"/>
+              <parameter>
+                <valueString value="Meta"/>
+              </parameter>
+            </target>
+            <rule>
+              <name value="SetEncounterProfile"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="emeta"/>
+                <contextType value="variable"/>
+                <element value="profile"/>
+                <transform value="copy"/>
+                <parameter>
+                  <valueString value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter"/>
+                </parameter>
+              </target>
+            </rule>
+          </rule>
+          <rule>
+            <name value="SetEncounterFacts"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="status"/>
+              <transform value="copy"/>
+              <parameter>
+                <valueString value="finished"/>
+              </parameter>
+            </target>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="identifier"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'encounter-identifier').value.ofType(Identifier)"/>
+              </parameter>
+            </target>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="class"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'encounter-class').value.ofType(Coding)"/>
+              </parameter>
+            </target>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="period"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(Parameters).parameter.where(name = 'encounter-period').value.ofType(Period)"/>
+              </parameter>
+            </target>
+          </rule>
+          <rule>
+            <name value="MapPatientSubject"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="subject"/>
+              <transform value="evaluate"/>
+              <parameter>
+                <valueId value="src"/>
+              </parameter>
+              <parameter>
+                <valueString value="entry.resource.ofType(QuestionnaireResponse).subject"/>
+              </parameter>
+            </target>
+          </rule>
+          <rule>
+            <name value="CreateParticipant"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="participant"/>
+              <variable value="participant"/>
+            </target>
+            <rule>
+              <name value="CreateWorkerReference"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="participant"/>
+                <contextType value="variable"/>
+                <element value="individual"/>
+                <variable value="workerRef"/>
+                <transform value="create"/>
+                <parameter>
+                  <valueString value="Reference"/>
+                </parameter>
+              </target>
+              <rule>
+                <name value="LinkWorker"/>
+                <source>
+                  <context value="src"/>
+                </source>
+                <target>
+                  <context value="workerRef"/>
+                  <contextType value="variable"/>
+                  <element value="reference"/>
+                  <transform value="evaluate"/>
+                  <parameter>
+                    <valueId value="src"/>
+                  </parameter>
+                  <parameter>
+                    <valueString value="entry.where(resource is Practitioner).fullUrl.toString()"/>
+                  </parameter>
+                </target>
+              </rule>
+            </rule>
+          </rule>
+          <rule>
+            <name value="CreateEncounterLocation"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="location"/>
+              <variable value="encLoc"/>
+            </target>
+            <rule>
+              <name value="CreateLocationReference"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="encLoc"/>
+                <contextType value="variable"/>
+                <element value="location"/>
+                <variable value="locRef"/>
+                <transform value="create"/>
+                <parameter>
+                  <valueString value="Reference"/>
+                </parameter>
+              </target>
+              <rule>
+                <name value="LinkLocation"/>
+                <source>
+                  <context value="src"/>
+                </source>
+                <target>
+                  <context value="locRef"/>
+                  <contextType value="variable"/>
+                  <element value="reference"/>
+                  <transform value="evaluate"/>
+                  <parameter>
+                    <valueId value="src"/>
+                  </parameter>
+                  <parameter>
+                    <valueString value="entry.where(resource is Location).fullUrl.toString()"/>
+                  </parameter>
+                </target>
+              </rule>
+            </rule>
+          </rule>
+          <rule>
+            <name value="CreateServiceProvider"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="serviceProvider"/>
+              <variable value="orgRef"/>
+              <transform value="create"/>
+              <parameter>
+                <valueString value="Reference"/>
+              </parameter>
+            </target>
+            <rule>
+              <name value="LinkOrganization"/>
+              <source>
+                <context value="src"/>
+              </source>
+              <target>
+                <context value="orgRef"/>
+                <contextType value="variable"/>
+                <element value="reference"/>
+                <transform value="evaluate"/>
+                <parameter>
+                  <valueId value="src"/>
+                </parameter>
+                <parameter>
+                  <valueString value="entry.where(resource is Organization).fullUrl.toString()"/>
+                </parameter>
+              </target>
+            </rule>
+          </rule>
+          <rule>
+            <name value="SetFollowupReason"/>
+            <source>
+              <context value="src"/>
+            </source>
+            <target>
+              <context value="enc"/>
+              <contextType value="variable"/>
+              <element value="reasonCode"/>
+              <transform value="cc"/>
+              <parameter>
+                <valueString value="Immunization defaulter follow-up"/>
+              </parameter>
+            </target>
+          </rule>
+        </rule>
+      </rule>
+    </rule>
+  </group>
+</StructureMap>

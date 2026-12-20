@@ -1,0 +1,774 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>NG TB Index Patient Contact Investigation Questionnaire - Nigeria Core - FHIR Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<style>
+/* Nigeria National Green Theme - Primary: Nigerian Green (#008751) | Secondary: Deep Green (#005B36) | Neutral: White (#FFFFFF) */
+:root {
+  --ig-status-text-color: #004D2D;
+  --navbar-bg-color: #004D2D;
+  --footer-bg-color: #004D2D;
+  --footer-container-bg-color: #005B36;
+  --stripe-bg-color: #FFFFFF;
+
+  --btn-hover-color:  #005B36;
+  --btn-active-color: #009B5E;
+  --btn-text-color: #FFFFFF;
+  --btn-gradient-start-color: #00A86B;
+  --btn-gradient-end-color: #008751;
+
+  --link-color: #005B36;
+  --link-hover-color: #008751;
+
+  --publish-box-bg-color: #EAF7F0;
+  --publish-box-border: 1px solid #008751;
+  --toc-box-bg-color: #EAF7F0;
+  --toc-box-border: 1px solid #008751;
+
+  --stu-note-background-color: #F3FBF6;
+  --stu-note-border-left-color: #6CC59A;
+
+  --footer-hyperlink-text-color: #B7E4CC;
+  --footer-highlight-text-color: #FFFFFF;
+}
+</style>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"32.56"}
+    h3,h4,h5,h6{--heading-prefix:"32.56"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        
+    <div id="logo">
+      <a data-no-external="true" href="index.html">
+        <img height="70" alt="Nigeria Digital Health" src="coat_of_arms.png"/>
+      </a>
+    </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Nigeria Core - FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Nigeria flag" src="../assets/images/nga.svg" height="16" title="Nigeria"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Conformance <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="general.html">General Requirements</a></li>
+      <li><a href="clinical-notes.html">General Clinical Notes</a></li>
+      <li><a href="provenance.html">Basic Provenance</a></li>
+      <li><a href="functional-non-functional.html">EMR Functional n Non-Func. Req.</a></li>
+      <li><a href="nhmis.html">Relationship with NHMIS</a></li>
+      <li><a href="registries.html">Registries &amp; Shared Services</a></li>
+      <li><a href="other-igs.html">Relationship with Other IGs</a></li>
+      <li><a href="security.html">Security</a></li>
+    </ul>
+  </li>
+
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      FHIR Artefacts (L3)<b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
+      <li><a href="artifacts.html?types=CodeSystem,ValueSet,ConceptMap,NamingSystem">Terminologies</a></li>
+      <li><a href="artifacts.html">All FHIR Artefacts</a></li>
+      <li><a href="ng-ps.html">NG Patient Summary</a></li>
+      <li><a href="tb-artefacts.html">TB</a></li>
+      <li><a href="">Malaria</a></li>
+      <li><a href="">MNCH</a></li>
+      <li><a href="">Community Health</a></li>
+      <li><a href="">Laboratory &amp; Imaging</a></li>
+      <li><a href="">Referral</a></li>
+      <li><a href="">Reporting &amp; Analytics</a></li>
+
+      <li><a href="">Verifiable Digital Health Certificate</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Downloads &amp; Change Logs <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="downloads.html">Downloads</a></li>
+      <li><a href="change-log.html">Change Logs &amp; Versioning</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Digital Adaptation Kits (L2) <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="immunization.html">Immunization DAK</a></li>
+    </ul>
+  </li>
+
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>NG TB Index Patient Contact Investigation Questionnaire</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-valueset -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Nigeria Core - FHIR Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir-ig.digitalhealth.gov.ng/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-tb-index-patient-contact-investigation-questionnaire.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-tb-index-patient-contact-investigation-questionnaire.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-tb-index-patient-contact-investigation-questionnaire.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">Questionnaire: NG TB Index Patient Contact Investigation Questionnaire
+
+  </h2>
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.1.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-08-18
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">NgTBIndexPatientContactInvestigationQuestionnaire</span></td>
+    </tr>
+
+    <tr>
+      <td colspan="6">
+        <i>Other Identifiers:</i> OID:2.16.840.1.113884.3.9944.1.35.15
+      </td>
+    </tr>
+
+
+
+
+  </table>
+
+<div data-fhir="generated">
+<p>Questionnaire representing the NTBLCP/TB 10 TB Index Patient Contact Investigation Form.</p>
+
+</div>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <div id="tabs">
+    <ul>
+      <li>
+        <a href="#tabs-tree">Tree view</a>
+      </li>
+      <li>
+        <a href="#tabs-sample">Sample Rendering</a>
+      </li>
+      <li>
+        <a href="#tabs-logic">Form Logic</a>
+      </li>
+    </ul>
+    <a name="tabs-tree"> </a>
+    <div id="tabs-tree">
+      <div id="tbl-tree">
+        <div id="tbl-tree-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p><a name="ng-tb-index-patient-contact-investigation-questionnaire"> </a><a name="hcng-tb-index-patient-contact-investigation-questionnaire"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-tb-questionnaire.html">NG TB Questionnaire</a></p></div><b>Structure</b>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qtree=ng-tb-index-patient-contact-investigation-questionnaire" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Text for the item">Text</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Minimum and Maximum # of times the item can appear in the instance">Cardinality</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The type of the item">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_q_root.gif" alt="" style="background-color: white; background-color: inherit" title="QuestionnaireRoot" class="hierarchy"/> NgTBIndexPatientContactInvestigationQuestionnaire</td>
+<td style="" class="hierarchy xhtCellBorder1">Questionnaire representing the NTBLCP/TB 10 TB Index Patient Contact Investigation Form.</td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Questionnaire</td>
+<td style="" class="hierarchy xhtCellBorder1">https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire#0.1.0</td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.contact-investigator-information" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / </span>contact-investigator-information</td>
+<td style="" class="hierarchy xhtCellBorder1">Part A - Contact Investigator Information</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aaa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.contact-investigator-name" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contact-investigator-information / </span>contact-investigator-name</td>
+<td style="" class="hierarchy xhtCellBorder1">Name of TB Contact Investigator</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.contact-investigator-designation" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contact-investigator-information / </span>contact-investigator-designation</td>
+<td style="" class="hierarchy xhtCellBorder1">Designation of TB Contact Investigator</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.contact-investigator-designation">4 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aac" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.other-investigator-designation" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contact-investigator-information / </span>other-investigator-designation</td>
+<td style="" class="hierarchy xhtCellBorder1">Specify other TB Contact Investigator designation</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.contact-investigator-designation">contact-investigator-designation</a> = Other</span></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aad" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.contact-investigator-phone" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contact-investigator-information / </span>contact-investigator-phone</td>
+<td style="" class="hierarchy xhtCellBorder1">Phone number of TB Contact Investigator</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aae" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.contact-tracing-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contact-investigator-information / </span>contact-tracing-date</td>
+<td style="" class="hierarchy xhtCellBorder1">Date contact tracing conducted</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-ab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.index-case-information" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / </span>index-case-information</td>
+<td style="" class="hierarchy xhtCellBorder1">Part B - Index Case Information</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aba" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.index-patient-name" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / index-case-information / </span>index-patient-name</td>
+<td style="" class="hierarchy xhtCellBorder1">Name of Index TB Patient</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-abb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.index-case-lgatb-registration-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / index-case-information / </span>index-case-lgatb-registration-number</td>
+<td style="" class="hierarchy xhtCellBorder1">LGATB registration number of index case</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-abc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.number-household-contacts" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: white; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / index-case-information / </span>number-household-contacts</td>
+<td style="" class="hierarchy xhtCellBorder1">Number of household contacts</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-abd" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.type-of-tb" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / index-case-information / </span>type-of-tb</td>
+<td style="" class="hierarchy xhtCellBorder1">Type of TB</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.type-of-tb">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-abe" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.contact-tracing-consent" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / index-case-information / </span>contact-tracing-consent</td>
+<td style="" class="hierarchy xhtCellBorder1">Consent for contact tracing</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.contact-tracing-consent">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-abf" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.index-patient-address" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / index-case-information / </span>index-patient-address</td>
+<td style="" class="hierarchy xhtCellBorder1">Address of index TB patient</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-abg" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.index-patient-phone" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / index-case-information / </span>index-patient-phone</td>
+<td style="" class="hierarchy xhtCellBorder1">Phone number of index TB patient</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-ac" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" id="item.contacts" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / </span>contacts</td>
+<td style="" class="hierarchy xhtCellBorder1">Parts C-E - Household Contact Investigation</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-aca" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck001.png)" id="item.contact" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / </span>contact</td>
+<td style="" class="hierarchy xhtCellBorder1">Household contact</td>
+<td style="" class="hierarchy xhtCellBorder1">1..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acaa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" id="item.contact-serial-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>contact-serial-number</td>
+<td style="" class="hierarchy xhtCellBorder1">Serial number</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acab" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" id="item.contact-name" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>contact-name</td>
+<td style="" class="hierarchy xhtCellBorder1">Name of contact, surname first</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acac" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" id="item.contact-age" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>contact-age</td>
+<td style="" class="hierarchy xhtCellBorder1">Age</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acad" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" id="item.contact-sex" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>contact-sex</td>
+<td style="" class="hierarchy xhtCellBorder1">Sex</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.contact-sex">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acae" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" id="item.contact-phone-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>contact-phone-number</td>
+<td style="" class="hierarchy xhtCellBorder1">Phone number</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acaf" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" id="item.relationship-with-index-case" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>relationship-with-index-case</td>
+<td style="" class="hierarchy xhtCellBorder1">Relationship with index case</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acag" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0011.png)" id="item.tb-symptom-checklist" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>tb-symptom-checklist</td>
+<td style="" class="hierarchy xhtCellBorder1">Part D - TB Symptom Checklist</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acaga" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00110.png)" id="item.cough" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / tb-symptom-checklist / </span>cough</td>
+<td style="" class="hierarchy xhtCellBorder1">Cough for 2 weeks or more</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acagb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00110.png)" id="item.cough-plhiv-note" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-display.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="display" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / tb-symptom-checklist / </span>cough-plhiv-note</td>
+<td style="" class="hierarchy xhtCellBorder1">For a person living with HIV, cough of any duration is considered presumptive TB.</td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-display">display</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acagc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00110.png)" id="item.weight-loss" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / tb-symptom-checklist / </span>weight-loss</td>
+<td style="" class="hierarchy xhtCellBorder1">Weight loss of 3 kg or more in one month, or appreciable weight loss described by the contact</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acagd" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00110.png)" id="item.night-sweats" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / tb-symptom-checklist / </span>night-sweats</td>
+<td style="" class="hierarchy xhtCellBorder1">Night sweats</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acage" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00100.png)" id="item.fever" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / tb-symptom-checklist / </span>fever</td>
+<td style="" class="hierarchy xhtCellBorder1">Fever</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acah" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0001.png)" id="item.contact-investigation-outcome" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / </span>contact-investigation-outcome</td>
+<td style="" class="hierarchy xhtCellBorder1">Part E - Contact Investigation Outcome and Actions</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acaha" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00010.png)" id="item.presumptive-tb-identified" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / contact-investigation-outcome / </span>presumptive-tb-identified</td>
+<td style="" class="hierarchy xhtCellBorder1">Presumptive TB case identified</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acahb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00010.png)" id="item.presumptive-tb-referred" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / contact-investigation-outcome / </span>presumptive-tb-referred</td>
+<td style="" class="hierarchy xhtCellBorder1">Presumptive TB case referred for diagnosis</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acahc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00010.png)" id="item.sputum-samples-collected" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / contact-investigation-outcome / </span>sputum-samples-collected</td>
+<td style="" class="hierarchy xhtCellBorder1">Sputum samples collected</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-tb-index-patient-contact-investigation-questionnaire-acahd" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00000.png)" id="item.tb-diagnosed" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgTBIndexPatientContactInvestigationQuestionnaire / contacts / contact / contact-investigation-outcome / </span>tb-diagnosed</td>
+<td style="" class="hierarchy xhtCellBorder1">TB diagnosed</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table><hr/><p><b>Options Sets</b></p><a name="opt-item.contact-investigator-designation"> </a><p><b>Answer options for contact-investigator-designation </b></p>
+<ul><li style="font-size: 11px">Community Volunteer (CV)</li>
+<li style="font-size: 11px">Community TB Worker (CTW)</li>
+<li style="font-size: 11px">Healthcare Worker (HCW)</li>
+<li style="font-size: 11px">Other</li></ul><a name="opt-item.type-of-tb"> </a><p><b>Answer options for type-of-tb </b></p>
+<ul><li style="font-size: 11px">DS-TB</li>
+<li style="font-size: 11px">DR-TB</li></ul><a name="opt-item.contact-tracing-consent"> </a><p><b>Answer options for contact-tracing-consent </b></p>
+<ul><li style="font-size: 11px">Agreed</li>
+<li style="font-size: 11px">Declined</li></ul><a name="opt-item.contact-sex"> </a><p><b>Answer options for contact-sex </b></p>
+<ul><li style="font-size: 11px">http://hl7.org/fhir/administrative-gender#male ("Male")</li>
+<li style="font-size: 11px">http://hl7.org/fhir/administrative-gender#female ("Female")</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-sample"> </a>
+    <div id="tabs-sample">
+      <div id="tbl-sample">
+        <div id="tbl-sample-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-tb-questionnaire.html">NG TB Questionnaire</a></p></div>
+<div><div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: contact-investigator-information">Part A - Contact Investigator Information</span><span style="color: red" title="Mandatory">*</span></b></p></div><div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-investigator-information</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: contact-investigator-name">Name of TB Contact Investigator</span><span style="color: red" title="Mandatory">*</span> <input size="60" name="contact-investigator-name" placeholder="String" type="text" aria-label="Name of TB Contact Investigator"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-investigator-name</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: contact-investigator-designation">Designation of TB Contact Investigator</span><span style="color: red" title="Mandatory">*</span><select size="1" name="contact-investigator-designation" aria-label="Designation of TB Contact Investigator"><option value="Community Volunteer (CV)" selected="false">Community Volunteer (CV)</option><option value="Community TB Worker (CTW)" selected="false">Community TB Worker (CTW)</option><option value="Healthcare Worker (HCW)" selected="false">Healthcare Worker (HCW)</option><option value="Other" selected="false">Other</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-investigator-designation</li><li style="font-size: 10px"><a href="#item.contact-investigator-designation">Answers: 4 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: other-investigator-designation">Specify other TB Contact Investigator designation</span> <input size="60" name="other-investigator-designation" placeholder="String" type="text" aria-label="Specify other TB Contact Investigator designation"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-investigator-designation</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: contact-investigator-phone">Phone number of TB Contact Investigator</span> <input size="60" name="contact-investigator-phone" placeholder="String" type="text" aria-label="Phone number of TB Contact Investigator"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-investigator-phone</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: contact-tracing-date">Date contact tracing conducted</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="contact-tracing-date" placeholder="Date" type="date" aria-label="Date contact tracing conducted"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-tracing-date</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: index-case-information">Part B - Index Case Information</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: index-case-information</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: index-patient-name">Name of Index TB Patient</span><span style="color: red" title="Mandatory">*</span> <input size="60" name="index-patient-name" placeholder="String" type="text" aria-label="Name of Index TB Patient"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: index-patient-name</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: index-case-lgatb-registration-number">LGATB registration number of index case</span> <input size="60" name="index-case-lgatb-registration-number" placeholder="String" type="text" aria-label="LGATB registration number of index case"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: index-case-lgatb-registration-number</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: number-household-contacts">Number of household contacts</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="number-household-contacts" placeholder="Integer" type="number" aria-label="Number of household contacts"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: number-household-contacts</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: type-of-tb">Type of TB</span><span style="color: red" title="Mandatory">*</span><select size="1" name="type-of-tb" aria-label="Type of TB"><option value="DS-TB" selected="false">DS-TB</option><option value="DR-TB" selected="false">DR-TB</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: type-of-tb</li><li style="font-size: 10px"><a href="#item.type-of-tb">Answers: 2 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: contact-tracing-consent">Consent for contact tracing</span><span style="color: red" title="Mandatory">*</span><select size="1" name="contact-tracing-consent" aria-label="Consent for contact tracing"><option value="Agreed" selected="false">Agreed</option><option value="Declined" selected="false">Declined</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-tracing-consent</li><li style="font-size: 10px"><a href="#item.contact-tracing-consent">Answers: 2 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: index-patient-address">Address of index TB patient</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: index-patient-address</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: index-patient-phone">Phone number of index TB patient</span> <input size="60" name="index-patient-phone" placeholder="String" type="text" aria-label="Phone number of index TB patient"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: index-patient-phone</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: contacts">Parts C-E - Household Contact Investigation</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contacts</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><b><span title="linkId: contact">Household contact</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: contact-serial-number">Serial number</span> <input size="10" name="contact-serial-number" placeholder="Integer" type="number" aria-label="Serial number"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-serial-number</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: contact-name">Name of contact, surname first</span><span style="color: red" title="Mandatory">*</span> <input size="60" name="contact-name" placeholder="String" type="text" aria-label="Name of contact, surname first"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-name</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: contact-age">Age</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="contact-age" placeholder="Integer" type="number" aria-label="Age"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-age</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: contact-sex">Sex</span><span style="color: red" title="Mandatory">*</span><select size="1" name="contact-sex" aria-label="Sex"><option value="http://hl7.org/fhir/administrative-gender#male" selected="false">Male</option><option value="http://hl7.org/fhir/administrative-gender#female" selected="false">Female</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-sex</li><li style="font-size: 10px"><a href="#item.contact-sex">Answers: 2 options</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: contact-phone-number">Phone number</span> <input size="60" name="contact-phone-number" placeholder="String" type="text" aria-label="Phone number"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-phone-number</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: relationship-with-index-case">Relationship with index case</span> <input size="60" name="relationship-with-index-case" placeholder="String" type="text" aria-label="Relationship with index case"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: relationship-with-index-case</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><b><span title="linkId: tb-symptom-checklist">Part D - TB Symptom Checklist</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: tb-symptom-checklist</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: cough">Cough for 2 weeks or more</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="cough" placeholder="Boolean" type="checkbox" aria-label="Cough for 2 weeks or more"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: cough</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: cough-plhiv-note">For a person living with HIV, cough of any duration is considered presumptive TB.</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: cough-plhiv-note</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: weight-loss">Weight loss of 3 kg or more in one month, or appreciable weight loss described by the contact</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="weight-loss" placeholder="Boolean" type="checkbox" aria-label="Weight loss of 3 kg or more in one month, or appreciable weight loss described by the contact"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: weight-loss</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: night-sweats">Night sweats</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="night-sweats" placeholder="Boolean" type="checkbox" aria-label="Night sweats"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: night-sweats</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: fever">Fever</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="fever" placeholder="Boolean" type="checkbox" aria-label="Fever"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: fever</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><b><span title="linkId: contact-investigation-outcome">Part E - Contact Investigation Outcome and Actions</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contact-investigation-outcome</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: presumptive-tb-identified">Presumptive TB case identified</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="presumptive-tb-identified" placeholder="Boolean" type="checkbox" aria-label="Presumptive TB case identified"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: presumptive-tb-identified</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: presumptive-tb-referred">Presumptive TB case referred for diagnosis</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="presumptive-tb-referred" placeholder="Boolean" type="checkbox" aria-label="Presumptive TB case referred for diagnosis"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: presumptive-tb-referred</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: sputum-samples-collected">Sputum samples collected</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="sputum-samples-collected" placeholder="Boolean" type="checkbox" aria-label="Sputum samples collected"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: sputum-samples-collected</li></ul></div></div>
+<div style="width: 870px; border-top: 1px #eeeeee solid; margin-left: 30px"><div style="display: inline-block; width: 470px"><p><span title="linkId: tb-diagnosed">TB diagnosed</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="tb-diagnosed" placeholder="Boolean" type="checkbox" aria-label="TB diagnosed"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: tb-diagnosed</li></ul></div></div></div></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-logic"> </a>
+    <div id="tabs-logic">
+      <div id="tbl-logic">
+        <div id="tbl-logic-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-tb-questionnaire.html">NG TB Questionnaire</a></p></div>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qlogic=ng-tb-index-patient-contact-investigation-questionnaire" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> contact-investigator-information</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-aa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contact-investigator-information / </span>contact-investigator-name</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-ab" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contact-investigator-information / </span>contact-investigator-designation</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.contact-investigator-designation">4 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-ac" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contact-investigator-information / </span>other-investigator-designation</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-ad" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contact-investigator-information / </span>contact-investigator-phone</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-ae" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contact-investigator-information / </span>contact-tracing-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-b" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> index-case-information</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-ba" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">index-case-information / </span>index-patient-name</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-bb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">index-case-information / </span>index-case-lgatb-registration-number</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-bc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">index-case-information / </span>number-household-contacts</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-bd" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">index-case-information / </span>type-of-tb</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.type-of-tb">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-be" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">index-case-information / </span>contact-tracing-consent</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.contact-tracing-consent">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-bf" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">index-case-information / </span>index-patient-address</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-bg" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">index-case-information / </span>index-patient-phone</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-c" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> contacts</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-ca" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / </span>contact</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-caa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: white; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>contact-serial-number</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>contact-name</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cac" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: white; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>contact-age</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cad" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>contact-sex</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.contact-sex">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cae" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>contact-phone-number</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-caf" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>relationship-with-index-case</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cag" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck011.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>tb-symptom-checklist</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-caga" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / tb-symptom-checklist / </span>cough</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cagb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-display.png" alt="" style="background-color: white; background-color: inherit" title="display" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / tb-symptom-checklist / </span>cough-plhiv-note</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cagc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / tb-symptom-checklist / </span>weight-loss</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cagd" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / tb-symptom-checklist / </span>night-sweats</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cage" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0100.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / tb-symptom-checklist / </span>fever</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cah" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck001.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / </span>contact-investigation-outcome</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-caha" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / contact-investigation-outcome / </span>presumptive-tb-identified</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cahb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / contact-investigation-outcome / </span>presumptive-tb-referred</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cahc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / contact-investigation-outcome / </span>sputum-samples-collected</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-tb-index-patient-contact-investigation-questionnaire-cahd" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0000.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">contacts / contact / contact-investigation-outcome / </span>tb-diagnosed</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="2" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <a name="test"> </a>
+  <h3>Test this Questionnaire</h3>
+  <div data-fhir="generated"><p>Try this questionnaire out:</p>
+<ul><li><a href="http://hl7.me/lhcformviewer/?lfv=latest&amp;s=default&amp;qCanonical=https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-tb-index-patient-contact-investigation-questionnaire&amp;pID=ng.gov.digitalhealth.fhir-ig&amp;pVersion=0.1.0">NLM Forms Library</a></li></ul></div>
+
+  <a name="responses"> </a>
+  <h3>Responses for this Questionnaire</h3>
+  
+  
+    <ul>
+ <li><a href="QuestionnaireResponse-NgTBIndexPatientContactInvestigationQuestionnaireResponseExample.html">Fictional contact-investigation response with three household contacts and different screening outcomes.</a></li>
+</ul>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/tabs.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  
+          Package ng.gov.digitalhealth.fhir-ig#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-20 08:09:00 +0100">
+    2026-12-20
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -1,0 +1,174 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Composition/NgImmUpdatedComposition01> a fhir:Composition ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "NgImmUpdatedComposition01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-composition" ;
+       fhir:index 0 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-composition>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Updated immunization summary for Ada Okafor, authored by Mary Eze on 10 April 2027 at Example Primary Health Centre. Seven recorded administrations; completeness of the overall vaccination schedule is not established.</div>"
+  ] ;
+  fhir:Composition.identifier [
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/composition" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-IMM-001-SUMMARY-20270410" ]
+  ] ;
+  fhir:Composition.status [ fhir:value "final"] ;
+  fhir:Composition.type [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a loinc:60591-5 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "60591-5" ]
+     ]
+  ] ;
+  fhir:Composition.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000002" ]
+  ] ;
+  fhir:Composition.date [ fhir:value "2027-04-10T10:00:00+01:00"^^xsd:dateTime] ;
+  fhir:Composition.author [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000003" ]
+  ] ;
+  fhir:Composition.title [ fhir:value "Updated Child Immunization Summary"] ;
+  fhir:Composition.custodian [
+     fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000004" ]
+  ] ;
+  fhir:Composition.section [
+     fhir:index 0 ;
+     fhir:Composition.section.title [ fhir:value "Problems" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:11450-4 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "11450-4" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Problem information unavailable.</div>"
+     ] ;
+     fhir:Composition.section.emptyReason [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/list-empty-reason" ] ;
+         fhir:Coding.code [ fhir:value "unavailable" ]
+       ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Composition.section.title [ fhir:value "Allergies and Intolerances" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:48765-2 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "48765-2" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Allergy information unavailable.</div>"
+     ] ;
+     fhir:Composition.section.emptyReason [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/list-empty-reason" ] ;
+         fhir:Coding.code [ fhir:value "unavailable" ]
+       ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:Composition.section.title [ fhir:value "Medications" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:10160-0 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "10160-0" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Medication information unavailable.</div>"
+     ] ;
+     fhir:Composition.section.emptyReason [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/list-empty-reason" ] ;
+         fhir:Coding.code [ fhir:value "unavailable" ]
+       ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:Composition.section.title [ fhir:value "Immunization History" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:11369-6 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "11369-6" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>1 December 2026: BCG birth dose.</p><p>9 February 2027: Pentavalent 2, OPV 2 and PCV 2.</p><p>10 April 2027: catch-up Pentavalent 3, OPV 3 and PCV 3, following the missed 9 March appointment and home visit on 8 April.</p><p>Seven documented administrations. Other doses are not established by this summary.</p></div>"
+     ] ;
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000005" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000006" ]
+     ], [
+       fhir:index 2 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000007" ]
+     ], [
+       fhir:index 3 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000008" ]
+     ], [
+       fhir:index 4 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000009" ]
+     ], [
+       fhir:index 5 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000010" ]
+     ], [
+       fhir:index 6 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000011" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:Composition.section.title [ fhir:value "Plan of Care" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:18776-5 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "18776-5" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Follow-up activity completed on 8 April 2027; child attended on 10 April and received the three recorded catch-up doses. Reconcile the remaining vaccination history and schedule before determining overall immunization status.</div>"
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Composition/NgImmUpdatedComposition01.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

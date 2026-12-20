@@ -13,6 +13,7 @@
     <sch:title>f:Immunization</sch:title>
     <sch:rule context="f:Immunization">
       <sch:assert test="count(f:extension[@url = 'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-next-dose-date']) &lt;= 1">extension with URL = 'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-next-dose-date': maximum cardinality of 'extension' is 1</sch:assert>
+      <sch:assert test="count(f:extension[@url = 'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination']) &lt;= 1">extension with URL = 'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:identifier) &lt;= 1">identifier: maximum cardinality of 'identifier' is 1</sch:assert>
       <sch:assert test="count(f:doseQuantity) &gt;= 1">doseQuantity: minimum cardinality of 'doseQuantity' is 1</sch:assert>
       <sch:assert test="count(f:reaction) &lt;= 5">reaction: maximum cardinality of 'reaction' is 5</sch:assert>

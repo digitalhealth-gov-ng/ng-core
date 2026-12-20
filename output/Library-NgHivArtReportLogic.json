@@ -3,16 +3,16 @@
   "id" : "NgHivArtReportLogic",
   "text" : {
     "status" : "extensions",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b style=\"color: maroon\">Exception parsing generated Narrative (see /var/folders/pl/d3d0hyl563v5psz22n2bxwrw0000gn/T/liquid-68611df0-0d30-47b3-8258-a2dd9f768ece.html): Malformed XHTML: Found &quot;&lt;/code&gt;&quot; expecting &quot;&lt;/DateTime&gt;&quot; at line 185 column 8</b></p></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\">\n  <table class=\"narrative-table\">\n    <tbody>\n<tr>\n\n\n<th colspan=\"2\" scope=\"row\" class=\"row-header\"><a name=\"metadata\"> </a>Metadata</th>\n\n\n</tr>\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Title</th>\n\n\n\n<td class=\"content-container\">Nigeria HIV and ART Monthly Report Template</td>\n\n\n</tr>\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Version</th>\n\n\n\n<td class=\"content-container\">0.1.0</td>\n\n\n</tr>\n\n\n\n\n\n\n\n  \n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Identifier</th>\n\n\n\n<td class=\"content-container\">urn:oid:2.16.840.1.113884.3.9944.1.28.1</td>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Status</th>\n\n\n\n<td class=\"content-container\">Draft</td>\n\n\n</tr>\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Experimental</th>\n\n\n\n<td class=\"content-container\">true</td>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Jurisdiction</th>\n\n\n\n<td class=\"content-container\">\n    Nigeria\n\n\n</td>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Steward (Publisher)</th>\n\n\n\n<td class=\"content-container\">NDHI</td>\n\n\n</tr>\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Steward Contact</th>\n\n\n\n<td class=\"content-container\">NDHI</td>\n\n\n</tr>\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Description</th>\n\n\n\n<td class=\"content-container\"><div><p>Demonstration patient-based outpatient attendance and female attendee criteria for a HIV Measure.</p>\n</div></td>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Type</th>\n\n\n\n<td class=\"content-container\">\n    <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-library-type.html\">http://terminology.hl7.org/CodeSystem/library-type</a>#logic-library\n\n\n</td>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th colspan=\"2\" scope=\"row\" class=\"row-header\"><a name=\"parameters\"> </a>Parameters</th>\n\n\n</tr>\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Parameter</th>\n\n\n\n<td class=\"content-container\">None</td>\n\n\n</tr>\n\n\n\n\n\n\n\n\n  <tr>\n\n\n<th colspan=\"2\" scope=\"row\" class=\"row-header\">Library Content</th>\n\n\n</tr>\n  \n    \n    <tr>\n      <th scope=\"row\" class=\"row-header\">CQL Content</th>\n      <td>\n        <a name=\"cql-content\"> </a>\n        <pre style=\"border: none;\" class=\"content-container highlight language-cql\"><code class=\"language-cql\">library NgNHMISMonthlyLogic version '1.0.0'\n\nusing FHIR version '4.0.1'\ninclude FHIRHelpers version '4.0.1' called FHIRHelpers\n\nparameter &quot;Measurement Period&quot; Interval&lt;DateTime&gt;\n\ncontext Patient\n\n// Illustrative logic only: completed outpatient encounters associated with a patient.\ndefine &quot;Completed Outpatient Encounters&quot;:\n  [Encounter] E\n    where E.status.value = 'finished'\n      and E.class.code.value = 'AMB'\n      and E.period.start.value during &quot;Measurement Period&quot;\n\n// Counts patients who have at least one qualifying encounter, NOT encounter visits.\ndefine &quot;Initial Population&quot;:\n  exists (&quot;Completed Outpatient Encounters&quot;)\n\ndefine &quot;Denominator&quot;:\n  &quot;Initial Population&quot;\n\n// Demonstration of a sex-disaggregated proportion among outpatient attendees.\ndefine &quot;Numerator&quot;:\n  &quot;Denominator&quot; and Patient.gender.value = 'female'\n\n// Separate standalone definition suitable for a patient demographic example.\ndefine &quot;Active Female Patient&quot;:\n  Patient.active.value = true and Patient.gender.value = 'female'\n</code></pre>\n      </td>\n    </tr>\n    \n  \n\n\n\n<tr>\n  <th colspan=\"2\" scope=\"row\" class=\"row-header\">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>\n</tr>\n\n    </tbody>\n  </table>\n</div>"
   },
   "url" : "https://fhir-ig.digitalhealth.gov.ng/Library/NgHivArtReportLogic",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.16.840.1.113884.3.9944.1.28.1"
   }],
-  "version" : "0.0.0",
+  "version" : "0.1.0",
   "name" : "NgHivArtReportLogic",
-  "title" : "Nigeria NHMIS Monthly CQL Demonstration Library",
+  "title" : "Nigeria HIV and ART Monthly Report Template",
   "status" : "draft",
   "experimental" : true,
   "type" : {
@@ -21,7 +21,7 @@
       "code" : "logic-library"
     }]
   },
-  "date" : "2026-10-21T08:15:27+01:00",
+  "date" : "2026-12-20T08:09:15+01:00",
   "publisher" : "NDHI",
   "contact" : [{
     "name" : "NDHI",
@@ -30,7 +30,7 @@
       "value" : "https://digitalhealth.gov.ng"
     }]
   }],
-  "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for an NHMIS Measure.",
+  "description" : "Demonstration patient-based outpatient attendance and female attendee criteria for a HIV Measure.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

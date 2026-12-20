@@ -1,0 +1,58 @@
+# Nigeria Core Observation Codes - Nigeria Core - FHIR Implementation Guide v0.1.0
+
+## CodeSystem: Nigeria Core Observation Codes 
+
+This Code system is referenced in the definition of the following value sets:
+
+* This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
+
+-------
+
+ [Description of the above table(s)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "CodeSystem",
+  "id" : "ng-observation-code",
+  "url" : "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-observation-code",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.16.840.1.113884.3.9944.1.16.78"
+  }],
+  "version" : "0.1.0",
+  "name" : "NgObservationCodeCS",
+  "title" : "Nigeria Core Observation Codes",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-08-02",
+  "publisher" : "NDHI",
+  "contact" : [{
+    "name" : "NDHI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://digitalhealth.gov.ng"
+    }]
+  }],
+  "description" : "Local codes used to identify Nigeria Core observations that do not\nhave an appropriate code in an established terminology.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "NG",
+      "display" : "Nigeria"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 1,
+  "concept" : [{
+    "code" : "client-registration-summary",
+    "display" : "Client registration observation summary",
+    "definition" : "A composite observation used during client registration to group selected age, pregnancy status, HIV status, and birth weight information."
+  }]
+}
+
+```
