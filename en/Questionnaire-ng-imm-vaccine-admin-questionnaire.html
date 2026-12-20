@@ -1,0 +1,625 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>NG Immunization Vaccine Administration Questionnaire - Nigeria Core - FHIR Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<style>
+/* Nigeria National Green Theme - Primary: Nigerian Green (#008751) | Secondary: Deep Green (#005B36) | Neutral: White (#FFFFFF) */
+:root {
+  --ig-status-text-color: #004D2D;
+  --navbar-bg-color: #004D2D;
+  --footer-bg-color: #004D2D;
+  --footer-container-bg-color: #005B36;
+  --stripe-bg-color: #FFFFFF;
+
+  --btn-hover-color:  #005B36;
+  --btn-active-color: #009B5E;
+  --btn-text-color: #FFFFFF;
+  --btn-gradient-start-color: #00A86B;
+  --btn-gradient-end-color: #008751;
+
+  --link-color: #005B36;
+  --link-hover-color: #008751;
+
+  --publish-box-bg-color: #EAF7F0;
+  --publish-box-border: 1px solid #008751;
+  --toc-box-bg-color: #EAF7F0;
+  --toc-box-border: 1px solid #008751;
+
+  --stu-note-background-color: #F3FBF6;
+  --stu-note-border-left-color: #6CC59A;
+
+  --footer-hyperlink-text-color: #B7E4CC;
+  --footer-highlight-text-color: #FFFFFF;
+}
+</style>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"32.54"}
+    h3,h4,h5,h6{--heading-prefix:"32.54"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        
+    <div id="logo">
+      <a data-no-external="true" href="index.html">
+        <img height="70" alt="Nigeria Digital Health" src="coat_of_arms.png"/>
+      </a>
+    </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Nigeria Core - FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Nigeria flag" src="../assets/images/nga.svg" height="16" title="Nigeria"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Conformance <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="general.html">General Requirements</a></li>
+      <li><a href="clinical-notes.html">General Clinical Notes</a></li>
+      <li><a href="provenance.html">Basic Provenance</a></li>
+      <li><a href="functional-non-functional.html">EMR Functional n Non-Func. Req.</a></li>
+      <li><a href="nhmis.html">Relationship with NHMIS</a></li>
+      <li><a href="registries.html">Registries &amp; Shared Services</a></li>
+      <li><a href="other-igs.html">Relationship with Other IGs</a></li>
+      <li><a href="security.html">Security</a></li>
+    </ul>
+  </li>
+
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      FHIR Artefacts (L3)<b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
+      <li><a href="artifacts.html?types=CodeSystem,ValueSet,ConceptMap,NamingSystem">Terminologies</a></li>
+      <li><a href="artifacts.html">All FHIR Artefacts</a></li>
+      <li><a href="ng-ps.html">NG Patient Summary</a></li>
+      <li><a href="tb-artefacts.html">TB</a></li>
+      <li><a href="">Malaria</a></li>
+      <li><a href="">MNCH</a></li>
+      <li><a href="">Community Health</a></li>
+      <li><a href="">Laboratory &amp; Imaging</a></li>
+      <li><a href="">Referral</a></li>
+      <li><a href="">Reporting &amp; Analytics</a></li>
+
+      <li><a href="">Verifiable Digital Health Certificate</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Downloads &amp; Change Logs <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="downloads.html">Downloads</a></li>
+      <li><a href="change-log.html">Change Logs &amp; Versioning</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Digital Adaptation Kits (L2) <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="immunization.html">Immunization DAK</a></li>
+    </ul>
+  </li>
+
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>NG Immunization Vaccine Administration Questionnaire</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-valueset -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Nigeria Core - FHIR Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir-ig.digitalhealth.gov.ng/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-imm-vaccine-admin-questionnaire.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-imm-vaccine-admin-questionnaire.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-imm-vaccine-admin-questionnaire.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">Questionnaire: NG Immunization Vaccine Administration Questionnaire
+
+  </h2>
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.1.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-10-16
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">NgImmVaccineAdminQuestionnaire</span></td>
+    </tr>
+
+    <tr>
+      <td colspan="6">
+        <i>Other Identifiers:</i> OID:2.16.840.1.113884.3.9944.1.35.13
+      </td>
+    </tr>
+
+
+
+
+  </table>
+
+<div data-fhir="generated">
+<p>IMMZ.D Administer Vaccine: NPHCDA core data elements and Nigeria immunization terminology.</p>
+
+</div>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <div id="tabs">
+    <ul>
+      <li>
+        <a href="#tabs-tree">Tree view</a>
+      </li>
+      <li>
+        <a href="#tabs-sample">Sample Rendering</a>
+      </li>
+      <li>
+        <a href="#tabs-logic">Form Logic</a>
+      </li>
+    </ul>
+    <a name="tabs-tree"> </a>
+    <div id="tabs-tree">
+      <div id="tbl-tree">
+        <div id="tbl-tree-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p><a name="ng-imm-vaccine-admin-questionnaire"> </a><a name="hcng-imm-vaccine-admin-questionnaire"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-imm-questionnaire.html">NG Immunization Questionnaire</a></p></div><b>Structure</b>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qtree=ng-imm-vaccine-admin-questionnaire" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Text for the item">Text</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Minimum and Maximum # of times the item can appear in the instance">Cardinality</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The type of the item">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_q_root.gif" alt="" style="background-color: white; background-color: inherit" title="QuestionnaireRoot" class="hierarchy"/> NgImmVaccineAdminQuestionnaire</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D Administer Vaccine: NPHCDA core data elements and Nigeria immunization terminology.</td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Questionnaire</td>
+<td style="" class="hierarchy xhtCellBorder1">https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire#0.1.0</td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-aa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.facility-session" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / </span>facility-session</td>
+<td style="" class="hierarchy xhtCellBorder1">Facility and immunization session</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-aaa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.facility-name" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / facility-session / </span>facility-name</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE-X1. Name of health facility</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-aab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.facility-ownership" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / facility-session / </span>facility-ownership</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE-X2. Facility type / ownership (public, private or faith-based)</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-organization-owner-vs.html">NG Location Owner</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-aac" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.session-type" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / facility-session / </span>session-type</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE-X3. Immunization session type (fixed, outreach or mobile)</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-immunization-session-type-vs.html">NG Session Type VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-ab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.vaccine-safety" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / </span>vaccine-safety</td>
+<td style="" class="hierarchy xhtCellBorder1">Vaccine selection and contraindication screening</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-aba" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.vaccine-type" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / vaccine-safety / </span>vaccine-type</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE4. Vaccine type administered or considered</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-vaccine-local-vs.html">NG Vaccine Local ValueSet</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-abb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.contraindicated" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / vaccine-safety / </span>contraindicated</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE5. Is this immunization contraindicated for this client?</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-abc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.contraindications" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / vaccine-safety / </span>contraindications</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE-X4. Contraindications to immunization (select all that apply)</td>
+<td style="" class="hierarchy xhtCellBorder1">0..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.contraindicated">contraindicated</a> = true</span><br/>Value Set: <a href="ValueSet-ng-vaccine-contraindication-vs.html">NG Vaccine Contraindication VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-ac" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" id="item.administration-details" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / </span>administration-details</td>
+<td style="" class="hierarchy xhtCellBorder1">Administration details</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-aca" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.vaccination-datetime" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-datetime.png" alt="" style="background-color: white; background-color: inherit" title="dateTime" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>vaccination-datetime</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE7. Date and time of vaccination</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-dateTime">dateTime</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-acb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.administering-center" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>administering-center</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE8. Vaccine administering centre (registered Location reference)</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-facility-type-vs.html">NG HealthFacility Type VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-acc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.vaccine-batch-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>vaccine-batch-number</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE9. Manufacturer vaccine batch / lot number</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-acd" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.vaccine-expiration-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>vaccine-expiration-date</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE10. Vaccine expiration date (last day of month if month/year only)</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-ace" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.administration-site" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>administration-site</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE11. Body site where vaccine was administered</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.administration-site">5 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-acf" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.administration-route" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>administration-route</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE12. Route of vaccine administration</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-immunization-route-vs.html">NG-Imm Vaccine Route VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-acg" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.administered-dose-quantity" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-quantity.png" alt="" style="background-color: white; background-color: inherit" title="quantity" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>administered-dose-quantity</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE13. Dose quantity administered (positive quantity with unit)</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-quantity">quantity</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-imm-vaccine-admin-questionnaire-ach" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" id="item.administering-health-worker-id" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgImmVaccineAdminQuestionnaire / administration-details / </span>administering-health-worker-id</td>
+<td style="" class="hierarchy xhtCellBorder1">IMMZ.D.DE14. Identifier of administering health worker</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table><hr/><p><b>Options Sets</b></p><a name="opt-item.administration-site"> </a><p><b>Answer options for administration-site </b></p>
+<ul><li style="font-size: 11px">Right upper arm</li>
+<li style="font-size: 11px">Left upper arm</li>
+<li style="font-size: 11px">Mouth</li>
+<li style="font-size: 11px">Antero lateral aspect of right thigh</li>
+<li style="font-size: 11px">Antero lateral aspect of left thigh</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-sample"> </a>
+    <div id="tabs-sample">
+      <div id="tbl-sample">
+        <div id="tbl-sample-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-imm-questionnaire.html">NG Immunization Questionnaire</a></p></div>
+<div><div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: facility-session">Facility and immunization session</span></b></p></div><div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: facility-session</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE-X1: <span title="linkId: facility-name">Name of health facility</span> <input size="60" name="facility-name" placeholder="String" type="text" aria-label="Name of health facility"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: facility-name</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE-X2: <span title="linkId: facility-ownership">Facility type / ownership (public, private or faith-based)</span><select size="1" name="facility-ownership" aria-label="Facility type / ownership (public, private or faith-based)"><option value="public" selected="false">Public Health Institution Location</option><option value="private" selected="false">Private Health Institution Location</option><option value="faith-based" selected="false">Faith-based Institution Locations such as churches, musques, and traditional homes</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: facility-ownership</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-organization-owner-vs.html">NG Location Owner</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE-X3: <span title="linkId: session-type">Immunization session type (fixed, outreach or mobile)</span><select size="1" name="session-type" aria-label="Immunization session type (fixed, outreach or mobile)"><option value="fixed" selected="false">Fixed session</option><option value="outreach" selected="false">Outreach session</option><option value="mobile" selected="false">Mobile session</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: session-type</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-immunization-session-type-vs.html">NG Session Type VS</a></li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: vaccine-safety">Vaccine selection and contraindication screening</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: vaccine-safety</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE4: <span title="linkId: vaccine-type">Vaccine type administered or considered</span><span style="color: red" title="Mandatory">*</span><select size="1" name="vaccine-type" aria-label="Vaccine type administered or considered"><option value="IMMZ.Z.DE1" selected="false">BCG birth dose</option><option value="IMMZ.Z.DE2" selected="false">HepB birth dose</option><option value="IMMZ.Z.DE3" selected="false">Polio (OPV0) birth dose</option><option value="IMMZ.Z.DE4" selected="false">Pentavalent 1</option><option value="IMMZ.Z.DE5" selected="false">Oral Polio Vaccine (OPV 1)</option><option value="IMMZ.Z.DE6" selected="false">Pneumococcal Conjugate Vaccine (PCV 1)</option><option value="IMMZ.Z.DE7" selected="false">Rotavirus 1</option><option value="IMMZ.Z.DE8" selected="false">Inactivated Polio Vaccine (IPV 1)</option><option value="IMMZ.Z.DE9" selected="false">Oral Polio Vaccine (OPV 2)</option><option value="IMMZ.Z.DE10" selected="false">Pneumococcal Conjugate Vaccine (PCV 2)</option><option value="IMMZ.Z.DE11" selected="false">Pentavalent 2</option><option value="IMMZ.Z.DE12" selected="false">Rotavirus 2</option><option value="IMMZ.Z.DE13" selected="false">Oral Polio Vaccine (OPV 3)</option><option value="IMMZ.Z.DE14" selected="false">Pentavalent 3</option><option value="IMMZ.Z.DE15" selected="false">Pneumococcal Conjugate Vaccine (PCV 3)</option><option value="IMMZ.Z.DE16" selected="false">Rotavirus 3</option><option value="IMMZ.Z.DE17" selected="false">Inactivated Polio Vaccine (IPV 2)</option><option value="IMMZ.Z.DE18" selected="false">Malaria 1</option><option value="IMMZ.Z.DE19" selected="false">Vitamin A 1</option><option value="IMMZ.Z.DE20" selected="false">Malaria 2</option><option value="IMMZ.Z.DE21" selected="false">Malaria 3</option><option value="IMMZ.Z.DE22" selected="false">Measles Rubella (MR 1)</option><option value="IMMZ.Z.DE23" selected="false">Yellow Fever</option><option value="IMMZ.Z.DE24" selected="false">Meningitis</option><option value="IMMZ.Z.DE25" selected="false">Vitamin A 2</option><option value="IMMZ.Z.DE26" selected="false">Measles Rubella (MR 2)</option><option value="IMMZ.Z.DE27" selected="false">Malaria 4</option><option value="IMMZ.Z.DE28" selected="false">Tetanus Diphtheria</option><option value="IMMZ.Z.DE29" selected="false">Human PapillomaVirus (HPV)</option><option value="IMMZ.Z.DE30" selected="false">Date LLIN was provided</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: vaccine-type</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-vaccine-local-vs.html">NG Vaccine Local ValueSet</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE5: <span title="linkId: contraindicated">Is this immunization contraindicated for this client?</span> <input size="1" name="contraindicated" placeholder="Boolean" type="checkbox" aria-label="Is this immunization contraindicated for this client?"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contraindicated</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE-X4: <span title="linkId: contraindications">Contraindications to immunization (select all that apply)</span><select size="1" name="contraindications" aria-label="Contraindications to immunization (select all that apply)"><option value="immuno" selected="false">Immunocompromised</option><option value="severe-aefi" selected="false">severe AEFI</option><option value="anaphylactic" selected="false">Anaphylactic reactions</option><option value="hiv" selected="false">HIV positive</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: contraindications</li><li style="font-size: 10px">Enable When: todo</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-vaccine-contraindication-vs.html">NG Vaccine Contraindication VS</a></li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: administration-details">Administration details</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: administration-details</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE7: <span title="linkId: vaccination-datetime">Date and time of vaccination</span> <input size="25" name="vaccination-datetime" placeholder="Date Time" type="datetime-local" aria-label="Date and time of vaccination"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: vaccination-datetime</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE8: <span title="linkId: administering-center">Vaccine administering centre (registered Location reference)</span><select size="1" name="administering-center" aria-label="Vaccine administering centre (registered Location reference)"><option value="outreach" selected="false">Outreach Post</option><option value="phc-center-l1" selected="false">PHC Center Level 1</option><option value="phc-center-l2" selected="false">PHC Center Level 2</option><option value="phc-center-l3" selected="false">PHC Center Level 3</option><option value="hospital" selected="false">Secondary Hospital</option><option value="tertiary" selected="false">Tertiary Facility</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: administering-center</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-facility-type-vs.html">NG HealthFacility Type VS</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE9: <span title="linkId: vaccine-batch-number">Manufacturer vaccine batch / lot number</span> <input size="60" name="vaccine-batch-number" placeholder="String" type="text" aria-label="Manufacturer vaccine batch / lot number"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: vaccine-batch-number</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE10: <span title="linkId: vaccine-expiration-date">Vaccine expiration date (last day of month if month/year only)</span> <input size="10" name="vaccine-expiration-date" placeholder="Date" type="date" aria-label="Vaccine expiration date (last day of month if month/year only)"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: vaccine-expiration-date</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE11: <span title="linkId: administration-site">Body site where vaccine was administered</span><select size="1" name="administration-site" aria-label="Body site where vaccine was administered"><option value="Right upper arm" selected="false">Right upper arm</option><option value="Left upper arm" selected="false">Left upper arm</option><option value="Mouth" selected="false">Mouth</option><option value="Antero lateral aspect of right thigh" selected="false">Antero lateral aspect of right thigh</option><option value="Antero lateral aspect of left thigh" selected="false">Antero lateral aspect of left thigh</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: administration-site</li><li style="font-size: 10px"><a href="#item.administration-site">Answers: 5 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE12: <span title="linkId: administration-route">Route of vaccine administration</span><select size="1" name="administration-route" aria-label="Route of vaccine administration"><option value="oral" selected="false">Administered orally, by mouth</option><option value="intradermal" selected="false">Administered intradermally</option><option value="intramuscular" selected="false">Administered directly into a muscle</option><option value="subcutaneous" selected="false">Administered under the skin</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: administration-route</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-immunization-route-vs.html">NG-Imm Vaccine Route VS</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE13: <span title="linkId: administered-dose-quantity">Dose quantity administered (positive quantity with unit)</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: administered-dose-quantity</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>IMMZ.D.DE14: <span title="linkId: administering-health-worker-id">Identifier of administering health worker</span> <input size="60" name="administering-health-worker-id" placeholder="String" type="text" aria-label="Identifier of administering health worker"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: administering-health-worker-id</li></ul></div></div></div></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-logic"> </a>
+    <div id="tabs-logic">
+      <div id="tbl-logic">
+        <div id="tbl-logic-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-imm-questionnaire.html">NG Immunization Questionnaire</a></p></div>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qlogic=ng-imm-vaccine-admin-questionnaire" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> facility-session</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-aa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">facility-session / </span>facility-name</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-ab" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">facility-session / </span>facility-ownership</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-organization-owner-vs.html">NG Location Owner</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-ac" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">facility-session / </span>session-type</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-immunization-session-type-vs.html">NG Session Type VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-b" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> vaccine-safety</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-ba" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">vaccine-safety / </span>vaccine-type</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-vaccine-local-vs.html">NG Vaccine Local ValueSet</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-bb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">vaccine-safety / </span>contraindicated</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-bc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">vaccine-safety / </span>contraindications</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet<br/>Value Set: <a href="ValueSet-ng-vaccine-contraindication-vs.html">NG Vaccine Contraindication VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-c" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> administration-details</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-ca" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-datetime.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="dateTime" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>vaccination-datetime</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-cb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>administering-center</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-facility-type-vs.html">NG HealthFacility Type VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-cc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>vaccine-batch-number</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-cd" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>vaccine-expiration-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-ce" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>administration-site</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.administration-site">5 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-cf" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>administration-route</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-immunization-route-vs.html">NG-Imm Vaccine Route VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-cg" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-quantity.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="quantity" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>administered-dose-quantity</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-imm-vaccine-admin-questionnaire-ch" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">administration-details / </span>administering-health-worker-id</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="2" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <a name="test"> </a>
+  <h3>Test this Questionnaire</h3>
+  <div data-fhir="generated"><p>Try this questionnaire out:</p>
+<ul><li><a href="http://hl7.me/lhcformviewer/?lfv=latest&amp;s=default&amp;qCanonical=https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire&amp;pID=ng.gov.digitalhealth.fhir-ig&amp;pVersion=0.1.0">NLM Forms Library</a></li></ul></div>
+
+  <a name="responses"> </a>
+  <h3>Responses for this Questionnaire</h3>
+  
+  
+    <ul>
+ <li><a href="QuestionnaireResponse-ng-imm-vaccine-admin-questionnaire-response.html">Fictional IMMZ.D form recording a Pentavalent 1 dose at a fixed public PHC session, with batch, administration site, route, dose and administering worker.</a></li>
+</ul>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/tabs.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  
+          Package ng.gov.digitalhealth.fhir-ig#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-20 08:09:00 +0100">
+    2026-12-20
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

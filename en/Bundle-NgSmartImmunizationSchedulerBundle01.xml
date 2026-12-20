@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="NgSmartImmunizationSchedulerBundle01"/>
+  <language value="en"/>
+  <type value="transaction"/>
+  <timestamp value="2027-04-17T09:00:00+01:00"/>
+  <entry>
+    <fullUrl value="urn:uuid:80000000-0000-4000-8000-000000000001"/>
+    <resource>
+      <Patient>
+        <id value="NgSmartImmChild01"/>
+        <meta>
+          <lastUpdated value="2026-12-01T09:00:00+01:00"/>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Patient_NgSmartImmChild01"> </a><p class="res-header-id"><b>Generated Narrative: Patient NgSmartImmChild01</b></p><a name="NgSmartImmChild01"> </a><a name="hcNgSmartImmChild01"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Last updated: 2026-12-01 09:00:00+0100</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-patient.html">NG Patient</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Ada Okafor  Female, DoB: 2026-12-01 ( birthcert: NgNationalInsuranceNumber#NPC-DEMO-IMM-001)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Record is active">Active:</td><td colspan="3">true</td></tr></table></div>
+        </text>
+        <identifier>
+          <type>
+            <coding>
+              <system value="https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs"/>
+              <code value="BIRTHCERT"/>
+            </coding>
+          </type>
+          <system value="https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert"/>
+          <value value="NPC-DEMO-IMM-001"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <family value="Okafor"/>
+          <given value="Ada"/>
+        </name>
+        <gender value="female"/>
+        <birthDate value="2026-12-01"/>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Ffhir-ig.digitalhealth.gov.ng%2Fidentifier%2Fbirth-cert%7CNPC-DEMO-IMM-001"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:80000000-0000-4000-8000-000000000002"/>
+    <resource>
+      <ImmunizationRecommendation>
+        <id value="NgSmartImmRecommendation01"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization-recommendation"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="ImmunizationRecommendation_NgSmartImmRecommendation01"> </a><p class="res-header-id"><b>Generated Narrative: ImmunizationRecommendation NgSmartImmRecommendation01</b></p><a name="NgSmartImmRecommendation01"> </a><a name="hcNgSmartImmRecommendation01"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-immunization-recommendation.html">NG ImmunizationRecommendation</a></p></div><p><b>identifier</b>: <code>https://example.org/identifiers/immunization-recommendation</code>/DEMO-IMM-001-IPV2-20270417</p><p><b>patient</b>: <a href="Bundle-NgSmartImmunizationSchedulerBundle01.html#urn-uuid-80000000-0000-4000-8000-000000000001">Ada Okafor  Female, DoB: 2026-12-01 ( birthcert: NgNationalInsuranceNumber#NPC-DEMO-IMM-001)</a></p><p><b>date</b>: 2027-04-17 09:00:00+0100</p><blockquote><p><b>recommendation</b></p><p><b>vaccineCode</b>: <span title="Codes:{https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs IMMZ.Z.DE17}">Inactivated Polio Vaccine (IPV 2)</span></p><p><b>forecastStatus</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/immunization-recommendation-status overdue}">Overdue</span></p><h3>DateCriterions</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Code</b></td><td><b>Value</b></td></tr><tr><td style="display: none">*</td><td><span title="Codes:{http://loinc.org 30980-7}">Date vaccine due</span></td><td>2027-03-09</td></tr></table><p><b>doseNumber</b>: 2</p></blockquote></div>
+        </text>
+        <identifier>
+          <system value="https://example.org/identifiers/immunization-recommendation"/>
+          <value value="DEMO-IMM-001-IPV2-20270417"/>
+        </identifier>
+        <patient>
+          <reference value="urn:uuid:80000000-0000-4000-8000-000000000001"/>
+        </patient>
+        <date value="2027-04-17T09:00:00+01:00"/>
+        <recommendation>
+          <vaccineCode>
+            <coding>
+              <system value="https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs"/>
+              <code value="IMMZ.Z.DE17"/>
+            </coding>
+          </vaccineCode>
+          <forecastStatus>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/immunization-recommendation-status"/>
+              <code value="overdue"/>
+            </coding>
+          </forecastStatus>
+          <dateCriterion>
+            <code>
+              <coding>
+                <system value="http://loinc.org"/>
+                <code value="30980-7"/>
+              </coding>
+            </code>
+            <value value="2027-03-09"/>
+          </dateCriterion>
+          <doseNumberPositiveInt value="2"/>
+        </recommendation>
+      </ImmunizationRecommendation>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="ImmunizationRecommendation"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fimmunization-recommendation%7CDEMO-IMM-001-IPV2-20270417"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:80000000-0000-4000-8000-000000000003"/>
+    <resource>
+      <Appointment>
+        <id value="NgSmartImmAppointment01"/>
+        <meta>
+          <profile value="https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-appointment"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Appointment_NgSmartImmAppointment01"> </a><p class="res-header-id"><b>Generated Narrative: Appointment NgSmartImmAppointment01</b></p><a name="NgSmartImmAppointment01"> </a><a name="hcNgSmartImmAppointment01"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-appointment.html">NG Appointment</a></p></div><p><b>identifier</b>: <code>https://example.org/identifiers/appointment</code>/DEMO-IMM-001-IPV2-APT01</p><p><b>status</b>: Proposed</p><p><b>description</b>: Catch-up vaccination appointment for IPV 2</p><p><b>supportingInformation</b>: <a href="Bundle-NgSmartImmunizationSchedulerBundle01.html#urn-uuid-80000000-0000-4000-8000-000000000002">ImmunizationRecommendation: identifier = https://example.org/identifiers/immunization-recommendation#DEMO-IMM-001-IPV2-20270417; date = 2027-04-17 09:00:00+0100</a></p><p><b>created</b>: 2027-04-17 09:00:00+0100</p><h3>Participants</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Actor</b></td><td><b>Status</b></td></tr><tr><td style="display: none">*</td><td><a href="Bundle-NgSmartImmunizationSchedulerBundle01.html#urn-uuid-80000000-0000-4000-8000-000000000001">Ada Okafor  Female, DoB: 2026-12-01 ( birthcert: NgNationalInsuranceNumber#NPC-DEMO-IMM-001)</a></td><td>Needs Action</td></tr></table><p><b>requestedPeriod</b>: 2027-04-19 09:00:00+0100 --&gt; 2027-04-19 09:30:00+0100</p></div>
+        </text>
+        <identifier>
+          <system value="https://example.org/identifiers/appointment"/>
+          <value value="DEMO-IMM-001-IPV2-APT01"/>
+        </identifier>
+        <status value="proposed"/>
+        <description value="Catch-up vaccination appointment for IPV 2"/>
+        <supportingInformation>
+          <reference value="urn:uuid:80000000-0000-4000-8000-000000000002"/>
+        </supportingInformation>
+        <created value="2027-04-17T09:00:00+01:00"/>
+        <participant>
+          <actor>
+            <reference value="urn:uuid:80000000-0000-4000-8000-000000000001"/>
+          </actor>
+          <status value="needs-action"/>
+        </participant>
+        <requestedPeriod>
+          <start value="2027-04-19T09:00:00+01:00"/>
+          <end value="2027-04-19T09:30:00+01:00"/>
+        </requestedPeriod>
+      </Appointment>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Appointment"/>
+      <ifNoneExist value="identifier=https%3A%2F%2Fexample.org%2Fidentifiers%2Fappointment%7CDEMO-IMM-001-IPV2-APT01"/>
+    </request>
+  </entry>
+</Bundle>

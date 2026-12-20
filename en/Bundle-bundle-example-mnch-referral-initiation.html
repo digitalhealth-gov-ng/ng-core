@@ -1,0 +1,356 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>MNCH Referral Initiation — NG IPS Document Bundle - Nigeria Core - FHIR Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<style>
+/* Nigeria National Green Theme - Primary: Nigerian Green (#008751) | Secondary: Deep Green (#005B36) | Neutral: White (#FFFFFF) */
+:root {
+  --ig-status-text-color: #004D2D;
+  --navbar-bg-color: #004D2D;
+  --footer-bg-color: #004D2D;
+  --footer-container-bg-color: #005B36;
+  --stripe-bg-color: #FFFFFF;
+
+  --btn-hover-color:  #005B36;
+  --btn-active-color: #009B5E;
+  --btn-text-color: #FFFFFF;
+  --btn-gradient-start-color: #00A86B;
+  --btn-gradient-end-color: #008751;
+
+  --link-color: #005B36;
+  --link-hover-color: #008751;
+
+  --publish-box-bg-color: #EAF7F0;
+  --publish-box-border: 1px solid #008751;
+  --toc-box-bg-color: #EAF7F0;
+  --toc-box-border: 1px solid #008751;
+
+  --stu-note-background-color: #F3FBF6;
+  --stu-note-border-left-color: #6CC59A;
+
+  --footer-hyperlink-text-color: #B7E4CC;
+  --footer-highlight-text-color: #FFFFFF;
+}
+</style>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"32.496"}
+    h3,h4,h5,h6{--heading-prefix:"32.496"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        
+    <div id="logo">
+      <a data-no-external="true" href="index.html">
+        <img height="70" alt="Nigeria Digital Health" src="coat_of_arms.png"/>
+      </a>
+    </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Nigeria Core - FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Nigeria flag" src="../assets/images/nga.svg" height="16" title="Nigeria"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Conformance <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="general.html">General Requirements</a></li>
+      <li><a href="clinical-notes.html">General Clinical Notes</a></li>
+      <li><a href="provenance.html">Basic Provenance</a></li>
+      <li><a href="functional-non-functional.html">EMR Functional n Non-Func. Req.</a></li>
+      <li><a href="nhmis.html">Relationship with NHMIS</a></li>
+      <li><a href="registries.html">Registries &amp; Shared Services</a></li>
+      <li><a href="other-igs.html">Relationship with Other IGs</a></li>
+      <li><a href="security.html">Security</a></li>
+    </ul>
+  </li>
+
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      FHIR Artefacts (L3)<b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
+      <li><a href="artifacts.html?types=CodeSystem,ValueSet,ConceptMap,NamingSystem">Terminologies</a></li>
+      <li><a href="artifacts.html">All FHIR Artefacts</a></li>
+      <li><a href="ng-ps.html">NG Patient Summary</a></li>
+      <li><a href="tb-artefacts.html">TB</a></li>
+      <li><a href="">Malaria</a></li>
+      <li><a href="">MNCH</a></li>
+      <li><a href="">Community Health</a></li>
+      <li><a href="">Laboratory &amp; Imaging</a></li>
+      <li><a href="">Referral</a></li>
+      <li><a href="">Reporting &amp; Analytics</a></li>
+
+      <li><a href="">Verifiable Digital Health Certificate</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Downloads &amp; Change Logs <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="downloads.html">Downloads</a></li>
+      <li><a href="change-log.html">Change Logs &amp; Versioning</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Digital Adaptation Kits (L2) <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="immunization.html">Immunization DAK</a></li>
+    </ul>
+  </li>
+
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>MNCH Referral Initiation — NG IPS Document Bundle</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-instance-base -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Nigeria Core - FHIR Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir-ig.digitalhealth.gov.ng/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
+
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="Bundle-bundle-example-mnch-referral-initiation.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Bundle-bundle-example-mnch-referral-initiation.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Bundle-bundle-example-mnch-referral-initiation.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+
+
+  <a name="root"> </a>
+
+
+
+  <h2 id="root">Example Bundle: MNCH Referral Initiation — NG IPS Document Bundle</h2>
+
+
+  <p></p>
+
+
+
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <div data-fhir="generated"><div style="border: 1px solid maroon; padding: 10px; background-color: #f2faf9; min-height: 160px;"><p><b>Document Details</b></p><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation"> </a><a name="hcbundle-example-mnch-referral-initiation"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-ips-bundle.html">Bundle NG-SHR - Shared Health Records - (IPS)</a></p><p>Final Document at 2026-12-16 09:15:00+0100 by <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000003">Mary Eze (https://example.org/identifier/mnch-demo-clinician#DEMO-CLINICIAN-001)</a> for <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000002">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</a> </p></div></div><hr/><div style="border: 1px solid maroon; padding: 10px; background-color: #f2faf9; min-height: 160px;"><p><b>Document Subject</b></p><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-patient"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-patient"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Last updated: 2026-12-16 09:00:00+0100; Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-patient.html">NG Patient</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="Record is active">Active:</td><td colspan="3">true</td></tr></table></div><hr/><div style="border: 1px solid maroon; padding: 10px; background-color: #f2faf9; min-height: 160px;"><p><b>Document Content</b></p><p><b>MNCH referral initiation (synthetic example).</b> Amara Okafor is receiving antenatal care at Example Primary Health Centre. The referring clinician Mary Eze initiated a referral to Example General Hospital for specialist obstetric assessment. The receiving facility has not acknowledged the referral.</p><hr/><div><h3>Active clinical problems</h3></div><p>Documented active hypertension in a patient receiving antenatal care.</p><div><h3>Allergies and intolerances</h3></div><p>Allergy information was not available in the referral extract.</p><div><h3>Medication summary</h3></div><p>Medication information was not available in the referral extract.</p><div><h3>Pregnancy status</h3></div><p>Current pregnancy status: pregnant. Gestational age and previous pregnancy outcomes are not included in this extract.</p><div><h3>Vital signs</h3></div><p>Blood pressure recorded at 08:55 on 16 December 2026: 152/98 mmHg (synthetic).</p><div><h3>Referral plan of care</h3></div><p>Referral order DEMO-MNCH-REF-001 is active for specialist obstetric assessment at Example General Hospital. Coordinate handover and confirm receipt.</p><div><h3>Patient tasks and follow-up activities</h3></div><p>Referral coordination task DEMO-MNCH-TASK-001 has been requested. Acknowledgment by the receiving facility remains pending. No completed referral outcome is recorded.</p></div><hr/><h3>Additional Resources Included in Document</h3><a name="urn-uuid-61000000-0000-4000-8000-000000000002"> </a><a name="Patient_mnch-referral-patient"> </a><a name="hcPatient_mnch-referral-patient"> </a><hr/><p>Entry 2 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000002</p><p>Resource Patient:</p><blockquote><p class="res-header-id"/><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Last updated: 2026-12-16 09:00:00+0100; Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-patient.html">NG Patient</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="Record is active">Active:</td><td colspan="3">true</td></tr></table></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000003"> </a><a name="Practitioner_mnch-referral-practitioner"> </a><a name="hcPractitioner_mnch-referral-practitioner"> </a><hr/><p>Entry 3 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000003</p><p>Resource Practitioner:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-practitioner"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-practitioner"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-practitioner.html">NG Practitioner</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Mary Eze (https://example.org/identifier/mnch-demo-clinician#DEMO-CLINICIAN-001)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="Record is active">Active:</td><td colspan="3">true</td></tr></table></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000004"> </a><a name="Organization_mnch-referral-receiving-facility"> </a><a name="hcOrganization_mnch-referral-receiving-facility"> </a><hr/><p>Entry 4 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000004</p><p>Resource Organization:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-receiving-facility"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-receiving-facility"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-organization.html">NG Organization</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Example General Hospital (synthetic) (Healthcare Provider) (https://example.org/identifier/mnch-demo-facility#DEMO-GH-001)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="Record is active">Active:</td><td colspan="3">true</td></tr><tr><td style="background-color: #f3f5da" title="The kind(s) of organization that this is">Type:</td><td colspan="3"><span title="Codes:{http://terminology.hl7.org/CodeSystem/organization-type prov}">Healthcare Provider</span></td></tr></table></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000005"> </a><a name="Condition_mnch-referral-condition"> </a><a name="hcCondition_mnch-referral-condition"> </a><hr/><p>Entry 5 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000005</p><p>Resource Condition:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-condition"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-condition"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-condition.html">NG Condition</a></p></div><p><b>clinicalStatus</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}">Active</span></p><p><b>verificationStatus</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}">Confirmed</span></p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-category problem-list-item}">Problem List Item</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 38341003}">Hypertension in a patient receiving antenatal care</span></p><p><b>subject</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000002">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</a></p><p><b>recordedDate</b>: 2026-12-16 09:00:00+0100</p><p><b>recorder</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000003">Mary Eze (https://example.org/identifier/mnch-demo-clinician#DEMO-CLINICIAN-001)</a></p></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000006"> </a><a name="Observation_mnch-referral-pregnancy-status"> </a><a name="hcObservation_mnch-referral-pregnancy-status"> </a><hr/><p>Entry 6 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000006</p><p>Resource Observation:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-pregnancy-status"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-pregnancy-status"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-observation-pregnancy-status.html">NG Pregnancy Status Observation</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category social-history}">Social History</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 82810-3}">Pregnancy status</span></p><p><b>subject</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000002">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</a></p><p><b>effective</b>: 2026-12-16 08:55:00+0100</p><p><b>performer</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000003">Mary Eze (https://example.org/identifier/mnch-demo-clinician#DEMO-CLINICIAN-001)</a></p><p><b>value</b>: <span title="Codes:{https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-pregnancy-status-cs pregnant}">Pregnant</span></p></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000007"> </a><a name="Observation_mnch-referral-blood-pressure"> </a><a name="hcObservation_mnch-referral-blood-pressure"> </a><hr/><p>Entry 7 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000007</p><p>Resource Observation:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-blood-pressure"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-blood-pressure"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/R4/bp.html">Observation Blood Pressure Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}">Vital Signs</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 85354-9}">Blood pressure panel with all children optional</span></p><p><b>subject</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000002">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</a></p><p><b>effective</b>: 2026-12-16 08:55:00+0100</p><p><b>performer</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000003">Mary Eze (https://example.org/identifier/mnch-demo-clinician#DEMO-CLINICIAN-001)</a></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 8480-6}">Systolic blood pressure</span></p><p><b>value</b>: 152 mmHg<span style="background: LightGoldenRodYellow"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 8462-4}">Diastolic blood pressure</span></p><p><b>value</b>: 98 mmHg<span style="background: LightGoldenRodYellow"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000009"> </a><a name="CarePlan_mnch-referral-care-plan"> </a><a name="hcCarePlan_mnch-referral-care-plan"> </a><hr/><p>Entry 8 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000009</p><p>Resource CarePlan:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-care-plan"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-care-plan"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-care-plan.html">NG CarePlan</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Plan</p><p><b>title</b>: MNCH referral coordination plan</p><p><b>description</b>: Document the referral, arrange handover and obtain confirmation of receipt from the receiving facility.</p><p><b>subject</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000002">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</a></p><p><b>created</b>: 2026-12-16 09:12:00+0100</p><p><b>addresses</b>: No display for CarePlan.addresses  (reference: -&gt;Condition Hypertension in a patient receiving antenatal care)</p><blockquote><p><b>activity</b></p></blockquote></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000010"> </a><a name="Task_mnch-referral-task"> </a><a name="hcTask_mnch-referral-task"> </a><hr/><p>Entry 9 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000010</p><p>Resource Task:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-task"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-task"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-task.html">NG Task</a></p></div><p><b>identifier</b>: <code>https://example.org/identifier/mnch-demo-task</code>/DEMO-MNCH-TASK-001</p><p><b>status</b>: Requested</p><p><b>businessStatus</b>: <span title="Codes:">Referral initiated; receiving facility acknowledgment pending</span></p><p><b>intent</b>: Order</p><p><b>priority</b>: Urgent</p><p><b>code</b>: <span title="Codes:">Coordinate maternal referral and handover</span></p><p><b>description</b>: </p><div><p>Receive the referral request, coordinate handover and record the subsequent referral outcome.</p>
+</div><p><b>focus</b>: No display for Task.focus  (value[x]: -&gt;ServiceRequest Specialist obstetric assessment)</p><p><b>for</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000002">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</a></p><p><b>authoredOn</b>: 2026-12-16 09:12:00+0100</p><p><b>lastModified</b>: 2026-12-16 09:12:00+0100</p><p><b>requester</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000003">Mary Eze (https://example.org/identifier/mnch-demo-clinician#DEMO-CLINICIAN-001)</a></p><p><b>owner</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000004">Example General Hospital (synthetic) (Healthcare Provider) (https://example.org/identifier/mnch-demo-facility#DEMO-GH-001)</a></p></blockquote><a name="urn-uuid-61000000-0000-4000-8000-000000000008"> </a><a name="ServiceRequest_mnch-referral-service-request"> </a><a name="hcServiceRequest_mnch-referral-service-request"> </a><hr/><p>Entry 10 - fullUrl = urn:uuid:61000000-0000-4000-8000-000000000008</p><p>Resource ServiceRequest:</p><blockquote><p class="res-header-id"/><a name="bundle-example-mnch-referral-initiation/mnch-referral-service-request"> </a><a name="hcbundle-example-mnch-referral-initiation/mnch-referral-service-request"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-service-request.html">NG ServiceRequest</a></p></div><p><b>identifier</b>: <code>https://example.org/identifier/mnch-demo-referral</code>/DEMO-MNCH-REF-001</p><p><b>status</b>: Active</p><p><b>intent</b>: Order</p><p><b>priority</b>: Urgent</p><p><b>code</b>: No display for ServiceRequest.code  (concept: Specialist obstetric assessment)</p><p><b>subject</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000002">Amara Okafor  Female, DoB: 1998-04-12 ( mrn: DEMO-MNCH-0001)</a></p><p><b>authoredOn</b>: 2026-12-16 09:10:00+0100</p><p><b>requester</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000003">Mary Eze (https://example.org/identifier/mnch-demo-clinician#DEMO-CLINICIAN-001)</a></p><p><b>performer</b>: <a href="Bundle-bundle-example-mnch-referral-initiation.html#urn-uuid-61000000-0000-4000-8000-000000000004">Example General Hospital (synthetic) (Healthcare Provider) (https://example.org/identifier/mnch-demo-facility#DEMO-GH-001)</a></p><p><b>supportingInfo</b>: </p><ul><li>No display for ServiceRequest.supportingInfo  (reference: -&gt;Observation Pregnancy status)</li><li>No display for ServiceRequest.supportingInfo  (reference: -&gt;Observation Blood pressure panel with all children optional)</li></ul><p><b>note</b>: </p><blockquote><div><p>Referral initiated by Mary Eze at Example Primary Health Centre (synthetic), for assessment at Example General Hospital. Receipt and assessment have not yet been confirmed.</p>
+</div></blockquote></blockquote></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  
+          Package ng.gov.digitalhealth.fhir-ig#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-20 08:09:00 +0100">
+    2026-12-20
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

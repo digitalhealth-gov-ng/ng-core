@@ -1,0 +1,840 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>NG HIV Enhanced Adherence Counselling Form Questionnaire - Nigeria Core - FHIR Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<style>
+/* Nigeria National Green Theme - Primary: Nigerian Green (#008751) | Secondary: Deep Green (#005B36) | Neutral: White (#FFFFFF) */
+:root {
+  --ig-status-text-color: #004D2D;
+  --navbar-bg-color: #004D2D;
+  --footer-bg-color: #004D2D;
+  --footer-container-bg-color: #005B36;
+  --stripe-bg-color: #FFFFFF;
+
+  --btn-hover-color:  #005B36;
+  --btn-active-color: #009B5E;
+  --btn-text-color: #FFFFFF;
+  --btn-gradient-start-color: #00A86B;
+  --btn-gradient-end-color: #008751;
+
+  --link-color: #005B36;
+  --link-hover-color: #008751;
+
+  --publish-box-bg-color: #EAF7F0;
+  --publish-box-border: 1px solid #008751;
+  --toc-box-bg-color: #EAF7F0;
+  --toc-box-border: 1px solid #008751;
+
+  --stu-note-background-color: #F3FBF6;
+  --stu-note-border-left-color: #6CC59A;
+
+  --footer-hyperlink-text-color: #B7E4CC;
+  --footer-highlight-text-color: #FFFFFF;
+}
+</style>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"32.47"}
+    h3,h4,h5,h6{--heading-prefix:"32.47"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        
+    <div id="logo">
+      <a data-no-external="true" href="index.html">
+        <img height="70" alt="Nigeria Digital Health" src="coat_of_arms.png"/>
+      </a>
+    </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Nigeria Core - FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Nigeria flag" src="../assets/images/nga.svg" height="16" title="Nigeria"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Conformance <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="general.html">General Requirements</a></li>
+      <li><a href="clinical-notes.html">General Clinical Notes</a></li>
+      <li><a href="provenance.html">Basic Provenance</a></li>
+      <li><a href="functional-non-functional.html">EMR Functional n Non-Func. Req.</a></li>
+      <li><a href="nhmis.html">Relationship with NHMIS</a></li>
+      <li><a href="registries.html">Registries &amp; Shared Services</a></li>
+      <li><a href="other-igs.html">Relationship with Other IGs</a></li>
+      <li><a href="security.html">Security</a></li>
+    </ul>
+  </li>
+
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      FHIR Artefacts (L3)<b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="hiv-artefacts.html">HIV Program Artefacts</a></li>
+      <li><a href="immunization-artefacts.html">Immunization Artefacts</a></li>
+      <li><a href="artifacts.html?types=CodeSystem,ValueSet,ConceptMap,NamingSystem">Terminologies</a></li>
+      <li><a href="artifacts.html">All FHIR Artefacts</a></li>
+      <li><a href="ng-ps.html">NG Patient Summary</a></li>
+      <li><a href="tb-artefacts.html">TB</a></li>
+      <li><a href="">Malaria</a></li>
+      <li><a href="">MNCH</a></li>
+      <li><a href="">Community Health</a></li>
+      <li><a href="">Laboratory &amp; Imaging</a></li>
+      <li><a href="">Referral</a></li>
+      <li><a href="">Reporting &amp; Analytics</a></li>
+
+      <li><a href="">Verifiable Digital Health Certificate</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Downloads &amp; Change Logs <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="downloads.html">Downloads</a></li>
+      <li><a href="change-log.html">Change Logs &amp; Versioning</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+    </ul>
+  </li>
+
+  <li class="dropdown">
+    <a href="" data-toggle="dropdown" class="dropdown-toggle">
+      Digital Adaptation Kits (L2) <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="immunization.html">Immunization DAK</a></li>
+    </ul>
+  </li>
+
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>NG HIV Enhanced Adherence Counselling Form Questionnaire</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-valueset -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Nigeria Core - FHIR Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir-ig.digitalhealth.gov.ng/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-hiv-eac-form-questionnaire.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-hiv-eac-form-questionnaire.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-ng-hiv-eac-form-questionnaire.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">Questionnaire: NG HIV Enhanced Adherence Counselling Form Questionnaire
+
+  </h2>
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-eac-form-questionnaire<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-eac-form-questionnaire"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.1.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-eac-form-questionnaire|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-07-28
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">NgHivEacFormQuestionnaire</span></td>
+    </tr>
+
+    <tr>
+      <td colspan="6">
+        <i>Other Identifiers:</i> OID:2.16.840.1.113884.3.9944.1.35.5
+      </td>
+    </tr>
+
+
+
+
+  </table>
+
+<div data-fhir="generated">
+<p>Questionnaire representing the Nigeria Enhanced Adherence Counselling Form revised November 2025.</p>
+
+</div>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <div id="tabs">
+    <ul>
+      <li>
+        <a href="#tabs-tree">Tree view</a>
+      </li>
+      <li>
+        <a href="#tabs-sample">Sample Rendering</a>
+      </li>
+      <li>
+        <a href="#tabs-logic">Form Logic</a>
+      </li>
+    </ul>
+    <a name="tabs-tree"> </a>
+    <div id="tabs-tree">
+      <div id="tbl-tree">
+        <div id="tbl-tree-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p><a name="ng-hiv-eac-form-questionnaire"> </a><a name="hcng-hiv-eac-form-questionnaire"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-hiv-questionnaire.html">NG HIV Questionnaire</a></p></div><b>Structure</b>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qtree=ng-hiv-eac-form-questionnaire" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Text for the item">Text</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Minimum and Maximum # of times the item can appear in the instance">Cardinality</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The type of the item">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_q_root.gif" alt="" style="background-color: white; background-color: inherit" title="QuestionnaireRoot" class="hierarchy"/> NgHivEacFormQuestionnaire</td>
+<td style="" class="hierarchy xhtCellBorder1">Questionnaire representing the Nigeria Enhanced Adherence Counselling Form revised November 2025.</td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Questionnaire</td>
+<td style="" class="hierarchy xhtCellBorder1">https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-eac-form-questionnaire#0.1.0</td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.client-information" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / </span>client-information</td>
+<td style="" class="hierarchy xhtCellBorder1">Client information</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aaa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.client-unique-id" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>client-unique-id</td>
+<td style="" class="hierarchy xhtCellBorder1">1.. Client unique ID</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.age" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>age</td>
+<td style="" class="hierarchy xhtCellBorder1">2.. Age in years, or months if younger than one year</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aac" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.age-unit" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>age-unit</td>
+<td style="" class="hierarchy xhtCellBorder1">Age unit</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.age-unit">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aad" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.sex" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>sex</td>
+<td style="" class="hierarchy xhtCellBorder1">3.. Sex</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-gender-vs.html">NG Gender or Sex VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aae" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.phone-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>phone-number</td>
+<td style="" class="hierarchy xhtCellBorder1">4.. Phone number</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aaf" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.facility-name" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>facility-name</td>
+<td style="" class="hierarchy xhtCellBorder1">5.. Facility name</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aag" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.hospital-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>hospital-number</td>
+<td style="" class="hierarchy xhtCellBorder1">6.. Hospital number</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aah" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.current-arv-regimen" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>current-arv-regimen</td>
+<td style="" class="hierarchy xhtCellBorder1">7.. Current ARV regimen code or description</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aai" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.art-initiation-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>art-initiation-date</td>
+<td style="" class="hierarchy xhtCellBorder1">8.. Date of ART initiation</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aaj" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.current-viral-load-result" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>current-viral-load-result</td>
+<td style="" class="hierarchy xhtCellBorder1">9.. Current viral load result in copies/mL</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aak" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.current-viral-load-result-received-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / client-information / </span>current-viral-load-result-received-date</td>
+<td style="" class="hierarchy xhtCellBorder1">10.. Date current viral load result was received</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-ab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.enhanced-adherence-counselling-sessions" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / </span>enhanced-adherence-counselling-sessions</td>
+<td style="" class="hierarchy xhtCellBorder1">Enhanced adherence counselling sessions</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aba" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck101.png)" id="item.eac-session" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / </span>eac-session</td>
+<td style="" class="hierarchy xhtCellBorder1">Enhanced adherence counselling session</td>
+<td style="" class="hierarchy xhtCellBorder1">1..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abaa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.eac-session-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>eac-session-number</td>
+<td style="" class="hierarchy xhtCellBorder1">EAC session number</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-given-vs.html">NG HIV EAC Given ValueSet</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abab" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.eac-session-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>eac-session-date</td>
+<td style="" class="hierarchy xhtCellBorder1">11/16.. Date of EAC session</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abac" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.adherence" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>adherence</td>
+<td style="" class="hierarchy xhtCellBorder1">12/17.. Adherence</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-adherence-vs.html">NG HIV EAC Adherence</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abad" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.missed-pharmacy-drug-pickups" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>missed-pharmacy-drug-pickups</td>
+<td style="" class="hierarchy xhtCellBorder1">13/18.. Any missed pharmacy drug pick-ups?</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abae" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.barriers" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>barriers</td>
+<td style="" class="hierarchy xhtCellBorder1">14/19.. Barriers to adherence</td>
+<td style="" class="hierarchy xhtCellBorder1">0..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-barriers-vs.html">NG HIV EAC Adherence Barriers</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abaf" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.other-barrier" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>other-barrier</td>
+<td style="" class="hierarchy xhtCellBorder1">Specify other adherence barrier</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.barriers">barriers</a> = Other barrier (NG HIV Enhanced Adherence Counselling Form Codes#barrier-other)</span></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abag" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.intervention-services" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>intervention-services</td>
+<td style="" class="hierarchy xhtCellBorder1">15/20.. Intervention services provided</td>
+<td style="" class="hierarchy xhtCellBorder1">0..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-intervention-services-vs.html">NG HIV EAC Intervention Services</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abah" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.other-intervention-service" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>other-intervention-service</td>
+<td style="" class="hierarchy xhtCellBorder1">Specify other intervention service</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.intervention-services">intervention-services</a> = Other service intervention (NG HIV Enhanced Adherence Counselling Form Codes#service-other)</span></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abai" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.intervention-tools" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>intervention-tools</td>
+<td style="" class="hierarchy xhtCellBorder1">Intervention tools provided or recommended</td>
+<td style="" class="hierarchy xhtCellBorder1">0..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-intervention-tools-vs.html">NG HIV EAC Intervention Tools</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abaj" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.other-intervention-tool" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>other-intervention-tool</td>
+<td style="" class="hierarchy xhtCellBorder1">Specify other intervention tool</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.intervention-tools">intervention-tools</a> = Other intervention tool (NG HIV Enhanced Adherence Counselling Form Codes#tool-other)</span></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abak" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.referrals" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>referrals</td>
+<td style="" class="hierarchy xhtCellBorder1">21.. Referrals made</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abal" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.follow-up-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>follow-up-date</td>
+<td style="" class="hierarchy xhtCellBorder1">22.. Follow-up date</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abam" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.session-comments" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>session-comments</td>
+<td style="" class="hierarchy xhtCellBorder1">23.. Comments describing barriers and planned interventions</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aban" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1010.png)" id="item.session-provider-name" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>session-provider-name</td>
+<td style="" class="hierarchy xhtCellBorder1">24.. Provider name</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-abao" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1000.png)" id="item.session-provider-signature" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / enhanced-adherence-counselling-sessions / eac-session / </span>session-provider-signature</td>
+<td style="" class="hierarchy xhtCellBorder1">Provider signature or signature reference</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-ac" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" id="item.post-eac-repeat-viral-load" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / </span>post-eac-repeat-viral-load</td>
+<td style="" class="hierarchy xhtCellBorder1">Repeat viral load after three consecutive months of good adherence</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aca" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.post-eac-vl-sample-collection-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>post-eac-vl-sample-collection-date</td>
+<td style="" class="hierarchy xhtCellBorder1">25.. Date post-EAC viral load sample was collected</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-acb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.repeat-viral-load-result" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: white; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>repeat-viral-load-result</td>
+<td style="" class="hierarchy xhtCellBorder1">26.. Repeat viral load result in copies/mL</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer">integer</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-acc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.repeat-viral-load-result-received-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>repeat-viral-load-result-received-date</td>
+<td style="" class="hierarchy xhtCellBorder1">27.. Date repeat viral load result was received</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-acd" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.post-eac-outcome" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>post-eac-outcome</td>
+<td style="" class="hierarchy xhtCellBorder1">28.. Post-EAC viral load outcome</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.post-eac-outcome">3 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-ace" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.post-eac-plan" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>post-eac-plan</td>
+<td style="" class="hierarchy xhtCellBorder1">29.. Post-EAC plan</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.post-eac-plan">3 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-acf" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.post-eac-plan-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>post-eac-plan-date</td>
+<td style="" class="hierarchy xhtCellBorder1">Date of post-EAC plan or action</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-acg" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.eac-monitoring-status" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>eac-monitoring-status</td>
+<td style="" class="hierarchy xhtCellBorder1">30.. EAC monitoring status</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.eac-monitoring-status">5 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-ach" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.post-eac-comments" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>post-eac-comments</td>
+<td style="" class="hierarchy xhtCellBorder1">31.. Post-EAC comments</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-aci" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.post-eac-provider-name" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>post-eac-provider-name</td>
+<td style="" class="hierarchy xhtCellBorder1">32.. Provider name</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="qt-ng-hiv-eac-form-questionnaire-acj" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" id="item.post-eac-provider-signature" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">NgHivEacFormQuestionnaire / post-eac-repeat-viral-load / </span>post-eac-provider-signature</td>
+<td style="" class="hierarchy xhtCellBorder1">Provider signature or signature reference</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table><hr/><p><b>Options Sets</b></p><a name="opt-item.age-unit"> </a><p><b>Answer options for age-unit </b></p>
+<ul><li style="font-size: 11px">Years</li>
+<li style="font-size: 11px">Months</li></ul><a name="opt-item.post-eac-outcome"> </a><p><b>Answer options for post-eac-outcome </b></p>
+<ul><li style="font-size: 11px">Undetectable (50 copies/mL or less)</li>
+<li style="font-size: 11px">Suppressed but detectable (greater than 50 and 1000 copies/mL or less)</li>
+<li style="font-size: 11px">Unsuppressed (greater than 1000 copies/mL)</li></ul><a name="opt-item.post-eac-plan"> </a><p><b>Answer options for post-eac-plan </b></p>
+<ul><li style="font-size: 11px">Remain on current regimen</li>
+<li style="font-size: 11px">Regimen switched by the switch committee</li>
+<li style="font-size: 11px">Refer to doctor for further management</li></ul><a name="opt-item.eac-monitoring-status"> </a><p><b>Answer options for eac-monitoring-status </b></p>
+<ul><li style="font-size: 11px">EAC completed</li>
+<li style="font-size: 11px">EAC stopped</li>
+<li style="font-size: 11px">Dead</li>
+<li style="font-size: 11px">Lost to follow-up</li>
+<li style="font-size: 11px">Transferred out</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-sample"> </a>
+    <div id="tabs-sample">
+      <div id="tbl-sample">
+        <div id="tbl-sample-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-hiv-questionnaire.html">NG HIV Questionnaire</a></p></div>
+<div><div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: client-information">Client information</span><span style="color: red" title="Mandatory">*</span></b></p></div><div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: client-information</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>1.: <span title="linkId: client-unique-id">Client unique ID</span><span style="color: red" title="Mandatory">*</span> <input size="60" name="client-unique-id" placeholder="String" type="text" aria-label="Client unique ID"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: client-unique-id</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>2.: <span title="linkId: age">Age in years, or months if younger than one year</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="age" placeholder="Integer" type="number" aria-label="Age in years, or months if younger than one year"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: age</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: age-unit">Age unit</span><span style="color: red" title="Mandatory">*</span><select size="1" name="age-unit" aria-label="Age unit"><option value="Years" selected="false">Years</option><option value="Months" selected="false">Months</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: age-unit</li><li style="font-size: 10px"><a href="#item.age-unit">Answers: 2 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>3.: <span title="linkId: sex">Sex</span><span style="color: red" title="Mandatory">*</span><select size="1" name="sex" aria-label="Sex"><option value="male" selected="false">Male</option><option value="female" selected="false">Female</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: sex</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-gender-vs.html">NG Gender or Sex VS</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>4.: <span title="linkId: phone-number">Phone number</span> <input size="60" name="phone-number" placeholder="String" type="text" aria-label="Phone number"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: phone-number</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>5.: <span title="linkId: facility-name">Facility name</span><span style="color: red" title="Mandatory">*</span> <input size="60" name="facility-name" placeholder="String" type="text" aria-label="Facility name"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: facility-name</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>6.: <span title="linkId: hospital-number">Hospital number</span> <input size="60" name="hospital-number" placeholder="String" type="text" aria-label="Hospital number"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: hospital-number</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>7.: <span title="linkId: current-arv-regimen">Current ARV regimen code or description</span><span style="color: red" title="Mandatory">*</span> <input size="60" name="current-arv-regimen" placeholder="String" type="text" aria-label="Current ARV regimen code or description"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: current-arv-regimen</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>8.: <span title="linkId: art-initiation-date">Date of ART initiation</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="art-initiation-date" placeholder="Date" type="date" aria-label="Date of ART initiation"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: art-initiation-date</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>9.: <span title="linkId: current-viral-load-result">Current viral load result in copies/mL</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="current-viral-load-result" placeholder="Integer" type="number" aria-label="Current viral load result in copies/mL"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: current-viral-load-result</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>10.: <span title="linkId: current-viral-load-result-received-date">Date current viral load result was received</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="current-viral-load-result-received-date" placeholder="Date" type="date" aria-label="Date current viral load result was received"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: current-viral-load-result-received-date</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: enhanced-adherence-counselling-sessions">Enhanced adherence counselling sessions</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: enhanced-adherence-counselling-sessions</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><b><span title="linkId: eac-session">Enhanced adherence counselling session</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: eac-session</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: eac-session-number">EAC session number</span><span style="color: red" title="Mandatory">*</span><select size="1" name="eac-session-number" aria-label="EAC session number"><option value="EAC-1" selected="false">EAC 1</option><option value="EAC-2" selected="false">EAC 2</option><option value="EAC-3" selected="false">EAC 3</option><option value="EAC-4" selected="false">EAC 4</option><option value="EAC-5" selected="false">EAC 5</option><option value="EAC-6" selected="false">EAC 6</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: eac-session-number</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-hiv-eac-given-vs.html">NG HIV EAC Given ValueSet</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>11/16.: <span title="linkId: eac-session-date">Date of EAC session</span><span style="color: red" title="Mandatory">*</span> <input size="10" name="eac-session-date" placeholder="Date" type="date" aria-label="Date of EAC session"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: eac-session-date</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>12/17.: <span title="linkId: adherence">Adherence</span><span style="color: red" title="Mandatory">*</span><select size="1" name="adherence" aria-label="Adherence"><option value="adherence-good" selected="false">Good</option><option value="adherence-fair" selected="false">Fair</option><option value="adherence-poor" selected="false">Poor</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: adherence</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-hiv-eac-adherence-vs.html">NG HIV EAC Adherence</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>13/18.: <span title="linkId: missed-pharmacy-drug-pickups">Any missed pharmacy drug pick-ups?</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="missed-pharmacy-drug-pickups" placeholder="Boolean" type="checkbox" aria-label="Any missed pharmacy drug pick-ups?"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: missed-pharmacy-drug-pickups</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>14/19.: <span title="linkId: barriers">Barriers to adherence</span><select size="1" name="barriers" aria-label="Barriers to adherence"><option value="barrier-forgot" selected="false">Forgot</option><option value="barrier-knowledge-beliefs" selected="false">Knowledge or beliefs</option><option value="barrier-side-effects" selected="false">Side effects</option><option value="barrier-physical-illness" selected="false">Physical illness</option><option value="barrier-substance-use" selected="false">Substance use</option><option value="barrier-depression" selected="false">Depression</option><option value="barrier-pill-burden" selected="false">Pill burden</option><option value="barrier-lost-ran-out-of-drugs" selected="false">Lost or ran out of drugs</option><option value="barrier-transport" selected="false">Transport</option><option value="barrier-child-refusing" selected="false">Child refusing</option><option value="barrier-scheduling" selected="false">Scheduling</option><option value="barrier-fear-of-disclosure" selected="false">Fear of disclosure</option><option value="barrier-family-partner" selected="false">Family or partner</option><option value="barrier-food-insecurity" selected="false">Food insecurity</option><option value="barrier-drug-stock-out" selected="false">Drug stock-out</option><option value="barrier-long-waiting-time" selected="false">Long waiting time</option><option value="barrier-stigma" selected="false">Stigma</option><option value="barrier-other" selected="false">Other barrier</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: barriers</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-hiv-eac-barriers-vs.html">NG HIV EAC Adherence Barriers</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: other-barrier">Specify other adherence barrier</span> <input size="60" name="other-barrier" placeholder="String" type="text" aria-label="Specify other adherence barrier"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-barrier</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>15/20.: <span title="linkId: intervention-services">Intervention services provided</span><select size="1" name="intervention-services" aria-label="Intervention services provided"><option value="service-education" selected="false">Education</option><option value="service-individual-counselling" selected="false">Individual counselling</option><option value="service-group-counselling" selected="false">Group counselling</option><option value="service-peer-support" selected="false">Peer support</option><option value="service-treatment-buddy" selected="false">Treatment buddy</option><option value="service-extended-drug-pick-up" selected="false">Extended drug pick-up</option><option value="service-community-art-group" selected="false">Community ART group</option><option value="service-directly-observed-therapy" selected="false">Directly observed therapy</option><option value="service-other" selected="false">Other service intervention</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: intervention-services</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-hiv-eac-intervention-services-vs.html">NG HIV EAC Intervention Services</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: other-intervention-service">Specify other intervention service</span> <input size="60" name="other-intervention-service" placeholder="String" type="text" aria-label="Specify other intervention service"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-intervention-service</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: intervention-tools">Intervention tools provided or recommended</span><select size="1" name="intervention-tools" aria-label="Intervention tools provided or recommended"><option value="tool-pill-box" selected="false">Pill box</option><option value="tool-calendar" selected="false">Calendar</option><option value="tool-incentive-calendar-paediatric" selected="false">Incentive calendar (paediatric)</option><option value="tool-arv-swallowing-instruction" selected="false">ARV swallowing instruction</option><option value="tool-written-instructions" selected="false">Written instructions</option><option value="tool-phone-call-sms" selected="false">Phone calls or SMS</option><option value="tool-alarms" selected="false">Alarms</option><option value="tool-other" selected="false">Other intervention tool</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: intervention-tools</li><li style="font-size: 10px">Answers: <a href="ValueSet-ng-hiv-eac-intervention-tools-vs.html">NG HIV EAC Intervention Tools</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: other-intervention-tool">Specify other intervention tool</span> <input size="60" name="other-intervention-tool" placeholder="String" type="text" aria-label="Specify other intervention tool"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-intervention-tool</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>21.: <span title="linkId: referrals">Referrals made</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: referrals</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>22.: <span title="linkId: follow-up-date">Follow-up date</span> <input size="10" name="follow-up-date" placeholder="Date" type="date" aria-label="Follow-up date"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: follow-up-date</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>23.: <span title="linkId: session-comments">Comments describing barriers and planned interventions</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: session-comments</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p>24.: <span title="linkId: session-provider-name">Provider name</span><span style="color: red" title="Mandatory">*</span> <input size="60" name="session-provider-name" placeholder="String" type="text" aria-label="Provider name"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: session-provider-name</li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: session-provider-signature">Provider signature or signature reference</span> <input size="60" name="session-provider-signature" placeholder="String" type="text" aria-label="Provider signature or signature reference"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: session-provider-signature</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: post-eac-repeat-viral-load">Repeat viral load after three consecutive months of good adherence</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-repeat-viral-load</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>25.: <span title="linkId: post-eac-vl-sample-collection-date">Date post-EAC viral load sample was collected</span> <input size="10" name="post-eac-vl-sample-collection-date" placeholder="Date" type="date" aria-label="Date post-EAC viral load sample was collected"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-vl-sample-collection-date</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>26.: <span title="linkId: repeat-viral-load-result">Repeat viral load result in copies/mL</span> <input size="10" name="repeat-viral-load-result" placeholder="Integer" type="number" aria-label="Repeat viral load result in copies/mL"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: repeat-viral-load-result</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>27.: <span title="linkId: repeat-viral-load-result-received-date">Date repeat viral load result was received</span> <input size="10" name="repeat-viral-load-result-received-date" placeholder="Date" type="date" aria-label="Date repeat viral load result was received"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: repeat-viral-load-result-received-date</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>28.: <span title="linkId: post-eac-outcome">Post-EAC viral load outcome</span><select size="1" name="post-eac-outcome" aria-label="Post-EAC viral load outcome"><option value="Undetectable (50 copies/mL or less)" selected="false">Undetectable (50 copies/mL or less)</option><option value="Suppressed but detectable (greater than 50 and 1000 copies/mL or less)" selected="false">Suppressed but detectable (greater than 50 and 1000 copies/mL or less)</option><option value="Unsuppressed (greater than 1000 copies/mL)" selected="false">Unsuppressed (greater than 1000 copies/mL)</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-outcome</li><li style="font-size: 10px"><a href="#item.post-eac-outcome">Answers: 3 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>29.: <span title="linkId: post-eac-plan">Post-EAC plan</span><select size="1" name="post-eac-plan" aria-label="Post-EAC plan"><option value="Remain on current regimen" selected="false">Remain on current regimen</option><option value="Regimen switched by the switch committee" selected="false">Regimen switched by the switch committee</option><option value="Refer to doctor for further management" selected="false">Refer to doctor for further management</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-plan</li><li style="font-size: 10px"><a href="#item.post-eac-plan">Answers: 3 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: post-eac-plan-date">Date of post-EAC plan or action</span> <input size="10" name="post-eac-plan-date" placeholder="Date" type="date" aria-label="Date of post-EAC plan or action"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-plan-date</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>30.: <span title="linkId: eac-monitoring-status">EAC monitoring status</span><select size="1" name="eac-monitoring-status" aria-label="EAC monitoring status"><option value="EAC completed" selected="false">EAC completed</option><option value="EAC stopped" selected="false">EAC stopped</option><option value="Dead" selected="false">Dead</option><option value="Lost to follow-up" selected="false">Lost to follow-up</option><option value="Transferred out" selected="false">Transferred out</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: eac-monitoring-status</li><li style="font-size: 10px"><a href="#item.eac-monitoring-status">Answers: 5 options</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>31.: <span title="linkId: post-eac-comments">Post-EAC comments</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-comments</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p>32.: <span title="linkId: post-eac-provider-name">Provider name</span> <input size="60" name="post-eac-provider-name" placeholder="String" type="text" aria-label="Provider name"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-provider-name</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: post-eac-provider-signature">Provider signature or signature reference</span> <input size="60" name="post-eac-provider-signature" placeholder="String" type="text" aria-label="Provider signature or signature reference"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: post-eac-provider-signature</li></ul></div></div></div></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-logic"> </a>
+    <div id="tabs-logic">
+      <div id="tbl-logic">
+        <div id="tbl-logic-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ng-hiv-questionnaire.html">NG HIV Questionnaire</a></p></div>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qlogic=ng-hiv-eac-form-questionnaire" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> client-information</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-aa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>client-unique-id</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ab" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: white; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>age</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ac" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>age-unit</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.age-unit">2 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ad" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>sex</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-gender-vs.html">NG Gender or Sex VS</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ae" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>phone-number</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-af" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>facility-name</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ag" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>hospital-number</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ah" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>current-arv-regimen</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ai" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>art-initiation-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-aj" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: white; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>current-viral-load-result</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ak" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">client-information / </span>current-viral-load-result-received-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-b" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> enhanced-adherence-counselling-sessions</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ba" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / </span>eac-session</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-baa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>eac-session-number</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-given-vs.html">NG HIV EAC Given ValueSet</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bab" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>eac-session-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bac" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>adherence</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-adherence-vs.html">NG HIV EAC Adherence</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bad" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>missed-pharmacy-drug-pickups</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bae" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>barriers</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-barriers-vs.html">NG HIV EAC Adherence Barriers</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-baf" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>other-barrier</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bag" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>intervention-services</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-intervention-services-vs.html">NG HIV EAC Intervention Services</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bah" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>other-intervention-service</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bai" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>intervention-tools</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="ValueSet-ng-hiv-eac-intervention-tools-vs.html">NG HIV EAC Intervention Tools</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-baj" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>other-intervention-tool</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bak" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>referrals</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bal" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>follow-up-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bam" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>session-comments</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ban" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>session-provider-name</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-bao" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">enhanced-adherence-counselling-sessions / eac-session / </span>session-provider-signature</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-c" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> post-eac-repeat-viral-load</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ca" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>post-eac-vl-sample-collection-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-cb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-integer.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="integer" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>repeat-viral-load-result</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-cc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>repeat-viral-load-result-received-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-cd" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>post-eac-outcome</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.post-eac-outcome">3 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ce" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>post-eac-plan</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.post-eac-plan">3 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-cf" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>post-eac-plan-date</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-cg" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>eac-monitoring-status</td>
+<td style="" class="hierarchy xhtCellBorder1">Options: <a href="#item.eac-monitoring-status">5 options</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ch" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>post-eac-comments</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-ci" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>post-eac-provider-name</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-ng-hiv-eac-form-questionnaire-cj" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">post-eac-repeat-viral-load / </span>post-eac-provider-signature</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="2" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <a name="test"> </a>
+  <h3>Test this Questionnaire</h3>
+  <div data-fhir="generated"><p>Try this questionnaire out:</p>
+<ul><li><a href="http://hl7.me/lhcformviewer/?lfv=latest&amp;s=default&amp;qCanonical=https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-hiv-eac-form-questionnaire&amp;pID=ng.gov.digitalhealth.fhir-ig&amp;pVersion=0.1.0">NLM Forms Library</a></li></ul></div>
+
+  <a name="responses"> </a>
+  <h3>Responses for this Questionnaire</h3>
+  
+  
+    <ul>
+ <li><a href="QuestionnaireResponse-NgHivEacFormQuestionnaireResponse.html">Fictional completed EAC response showing three counselling sessions, improving adherence and a suppressed post-EAC viral-load result.</a></li>
+</ul>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/tabs.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://digitalhealth.gov.ng">NDHI</a>.  
+          Package ng.gov.digitalhealth.fhir-ig#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-20 08:09:00 +0100">
+    2026-12-20
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

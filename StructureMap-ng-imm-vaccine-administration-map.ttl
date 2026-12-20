@@ -1,0 +1,758 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-vaccine-administration-map> a fhir:StructureMap ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ng-imm-vaccine-administration-map"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: StructureMap ng-imm-vaccine-administration-map</b></p><a name=\"ng-imm-vaccine-administration-map\"> </a><a name=\"hcng-imm-vaccine-administration-map\"> </a><pre class=\"fml\">&#xD;\n<b>map</b><span style=\"color: navy\"> \"</span>https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-vaccine-administration-map<span style=\"color: navy\">\" = \"</span>NgImmVaccineAdministrationMap<span style=\"color: navy\">\"&#xD;\n&#xD;\n</span><span style=\"color: navy\">// </span><span style=\"color: green\">Extracts confirmed administrations from a context-enriched Bundle into an NgImmunization and copies verified registry and encounter entries into a collection Bundle.</span>&#xD;\n&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/bundle.html\" title=\"Bundle\">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style=\"color: navy\">\" </span><b>alias </b>SourceBundle <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/bundle.html\" title=\"Bundle\">http://hl7.org/fhir/StructureDefinition/Bundle</a><span style=\"color: navy\">\" </span><b>alias </b>OutputBundle <b>as </b><b>target</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/questionnaireresponse.html\" title=\"QuestionnaireResponse\">http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse</a><span style=\"color: navy\">\" </span><b>alias </b>QR <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/parameters.html\" title=\"Parameters\">http://hl7.org/fhir/StructureDefinition/Parameters</a><span style=\"color: navy\">\" </span><b>alias </b>Context <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-patient.html\" title=\"NG Patient\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient</a><span style=\"color: navy\">\" </span><b>alias </b>NgPatient <b>as </b><b>produced</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-location.html\" title=\"NG Location\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location</a><span style=\"color: navy\">\" </span><b>alias </b>NgLocation <b>as </b><b>produced</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-practitioner.html\" title=\"NG Practitioner\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner</a><span style=\"color: navy\">\" </span><b>alias </b>NgPractitioner <b>as </b><b>produced</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-encounter.html\" title=\"NG Encounter\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter</a><span style=\"color: navy\">\" </span><b>alias </b>NgEncounter <b>as </b><b>produced</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-organization.html\" title=\"NG Organization\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization</a><span style=\"color: navy\">\" </span><b>alias </b>NgOrganization <b>as </b><b>produced</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-immunization.html\" title=\"NG Immunization\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization</a><span style=\"color: navy\">\" </span><b>alias </b>NgImmunization <b>as </b><b>produced</b>&#xD;\n&#xD;\n<b>group </b>Extract<span style=\"color: navy\">(</span><b>source</b> <span style=\"color: maroon\">src</span><span style=\"color: navy\"> : </span>SourceBundle, <b>target</b> <span style=\"color: maroon\">tgt</span><span style=\"color: navy\"> : </span>OutputBundle<span style=\"color: navy\">)</span><span style=\"color: navy\"> {&#xD;\n</span>  src<b> check </b><span style=\"color: navy\">(</span>type = 'collection' and entry.resource.ofType(QuestionnaireResponse).count() = 1 and entry.resource.ofType(Parameters).count() = 1 and entry.resource.ofType(Patient).count() = 1 and entry.where(resource is Patient).fullUrl.count() = 1 and entry.resource.ofType(Location).count() = 1 and entry.where(resource is Location).fullUrl.count() = 1 and entry.resource.ofType(Practitioner).count() = 1 and entry.where(resource is Practitioner).fullUrl.count() = 1 and entry.resource.ofType(Encounter).count() = 1 and entry.where(resource is Encounter).fullUrl.count() = 1 and entry.resource.ofType(Organization).count() = 1 and entry.where(resource is Organization).fullUrl.count() = 1 and entry.resource.ofType(Parameters).parameter.where(name = 'administration-confirmed').value.ofType(boolean) = true and entry.resource.ofType(Parameters).parameter.where(name = 'vaccine-product-verified').value.ofType(boolean) = true and entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri).count() = 1 and entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier).count() = 1 and entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier).system.exists() and entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier).value.exists() and entry.resource.ofType(QuestionnaireResponse).status = 'completed' and (entry.resource.ofType(QuestionnaireResponse).questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire' or entry.resource.ofType(QuestionnaireResponse).questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire|0.1.0') and entry.resource.ofType(QuestionnaireResponse).subject.reference = entry.where(resource is Patient).fullUrl and entry.resource.ofType(QuestionnaireResponse).encounter.reference = entry.where(resource is Encounter).fullUrl and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'contraindicated').answer.value.ofType(boolean) = false and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'vaccine-type').answer.value.ofType(Coding).count() = 1 and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccination-datetime').answer.value.ofType(dateTime).count() = 1 and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administered-dose-quantity').answer.value.ofType(Quantity).count() = 1 and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administered-dose-quantity').answer.value.ofType(Quantity).value &gt; 0 and entry.resource.ofType(Encounter).subject.reference = entry.where(resource is Patient).fullUrl and entry.resource.ofType(Encounter).location.location.reference = entry.where(resource is Location).fullUrl and entry.resource.ofType(Encounter).serviceProvider.reference = entry.where(resource is Organization).fullUrl and entry.where(resource is Practitioner).fullUrl.subsetOf(entry.resource.ofType(Encounter).participant.individual.reference) and entry.fullUrl.isDistinct() and (entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri) in entry.fullUrl).not() and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administering-health-worker-id').answer.value.ofType(string).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'worker-identifier-system').value.ofType(uri).count() = 1) and ((entry.resource.ofType(Parameters).parameter.where(name = 'worker-identifier-system').value.ofType(uri).toString() &amp; '|' &amp; entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administering-health-worker-id').answer.value.ofType(string)) in entry.resource.ofType(Practitioner).identifier.select(system.toString() &amp; '|' &amp; value)) and (entry.request.empty() and entry.response.empty() and entry.search.empty()) and (entry.resource.ofType(Parameters).parameter.where(name = 'administration-confirmed').value.ofType(boolean).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'vaccine-product-verified').value.ofType(boolean).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'contraindicated').answer.value.ofType(boolean).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-batch-number').answer.value.count() &lt;= 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-expiration-date').answer.value.count() &lt;= 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-site').answer.value.count() &lt;= 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-route').answer.value.count() &lt;= 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').count() &lt;= 1) and ((entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').empty() or entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').value.ofType(boolean).count() = 1)) and (entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').count() &lt;= 1) and ((entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').empty() or entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').value.ofType(boolean).count() = 1)) and (entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri).toString().startsWith('urn:uuid:'))<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.type = <span style=\"color: blue\">'collection'</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>    src.entry<b> as </b><span style=\"color: maroon\">entry</span><b> where </b><span style=\"color: navy\">(</span>resource is Patient or resource is Location or resource is Practitioner or resource is Encounter or resource is Organization<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.entry = <span style=\"color: maroon\">entry</span> <i>\"copyRegistryEntries\"</i><span style=\"color: navy\">;</span>&#xD;\n    src<span style=\"color: navy\"><b> -&gt; </b></span>tgt.entry<b> as </b><span style=\"color: maroon\">ie</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>      src<span style=\"color: navy\"><b> -&gt; </b></span> ie.fullUrl = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri)<span style=\"color: navy\">)</span><span style=\"color: navy\">, </span> ie.resource = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Immunization'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">imm</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>        src<span style=\"color: navy\"><b> -&gt; </b></span>imm.meta = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Meta'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">metaImmProfile</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>metaImmProfile.profile = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization'</span> <i>\"ImmProfileUri\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"ImmProfile\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span> imm.status = <span style=\"color: blue\">'completed'</span><span style=\"color: navy\">, </span> imm.identifier = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier)<span style=\"color: navy\">)</span><span style=\"color: navy\">, </span> imm.occurrence = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccination-datetime').answer.value.ofType(dateTime)<span style=\"color: navy\">)</span><span style=\"color: navy\">, </span> imm.doseQuantity = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administered-dose-quantity').answer.value.ofType(Quantity)<span style=\"color: navy\">)</span> <i>\"eventFields\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>imm.patient = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Reference'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">refPatient</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>refPatient.reference = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.where(resource is Patient).fullUrl<span style=\"color: navy\">)</span> <i>\"refPatientValue\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"refPatient\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>imm.location = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Reference'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">refLocation</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>refLocation.reference = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.where(resource is Location).fullUrl<span style=\"color: navy\">)</span> <i>\"refLocationValue\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"refLocation\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>imm.encounter = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Reference'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">refEncounter</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>refEncounter.reference = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.where(resource is Encounter).fullUrl<span style=\"color: navy\">)</span> <i>\"refEncounterValue\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"refEncounter\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>imm.performer<b> as </b><span style=\"color: maroon\">perf</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>perf.actor = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Reference'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">actor</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>            src<span style=\"color: navy\"><b> -&gt; </b></span>actor.reference = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.where(resource is Practitioner).fullUrl<span style=\"color: navy\">)</span> <i>\"performerReference\"</i><span style=\"color: navy\">;</span>&#xD;\n          <span style=\"color: navy\">}</span> <i>\"performerActor\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"performer\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<span style=\"color: navy\"><b> -&gt; </b></span>imm.vaccineCode = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">vc</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>vc.coding = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'vaccine-type').answer.value.ofType(Coding)<span style=\"color: navy\">)</span> <i>\"vaccineCoding\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"vaccineCode\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-batch-number').answer.value.ofType(string).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>imm.lotNumber = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-batch-number').answer.value.ofType(string)<span style=\"color: navy\">)</span> <i>\"vaccine-batch-number\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-expiration-date').answer.value.ofType(date).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>imm.expirationDate = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-expiration-date').answer.value.ofType(date)<span style=\"color: navy\">)</span> <i>\"vaccine-expiration-date\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-site').answer.value.ofType(string).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>imm.site = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">siteCC</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>siteCC.text = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-site').answer.value.ofType(string)<span style=\"color: navy\">)</span> <i>\"administration-siteValue\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"administration-site\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-route').answer.value.ofType(Coding).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>imm.route = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">routeCC</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span>routeCC.coding = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-route').answer.value.ofType(Coding)<span style=\"color: navy\">)</span> <i>\"administration-routeValue\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"administration-route\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').value.ofType(boolean).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>imm.primarySource = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').value.ofType(boolean)<span style=\"color: navy\">)</span> <i>\"mapPrimarySource\"</i><span style=\"color: navy\">;</span>&#xD;\n        src<b> where </b><span style=\"color: navy\">(</span>entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').value.ofType(boolean).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>imm.extension = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Extension'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">catchupExt</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          src<span style=\"color: navy\"><b> -&gt; </b></span> catchupExt.url = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination'</span><span style=\"color: navy\">, </span> catchupExt.value = evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').value.ofType(boolean)<span style=\"color: navy\">)</span> <i>\"setCatchupUrlAndValue\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"mapCatchup\"</i><span style=\"color: navy\">;</span>&#xD;\n      <span style=\"color: navy\">}</span> <i>\"createImmunization\"</i><span style=\"color: navy\">;</span>&#xD;\n    <span style=\"color: navy\">}</span> <i>\"createImmunizationEntry\"</i><span style=\"color: navy\">;</span>&#xD;\n  <span style=\"color: navy\">}</span> <i>\"validateContext\"</i><span style=\"color: navy\">;</span>&#xD;\n<span style=\"color: navy\">}&#xD;\n&#xD;\n</span></pre></div>"
+  ] ;
+  fhir:StructureMap.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-vaccine-administration-map"] ;
+  fhir:StructureMap.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113884.3.9944.1.43.5" ]
+  ] ;
+  fhir:StructureMap.version [ fhir:value "0.1.0"] ;
+  fhir:StructureMap.name [ fhir:value "NgImmVaccineAdministrationMap"] ;
+  fhir:StructureMap.title [ fhir:value "NG IMMZ.D Vaccine Administration Extraction"] ;
+  fhir:StructureMap.status [ fhir:value "draft"] ;
+  fhir:StructureMap.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:StructureMap.date [ fhir:value "2026-12-20T08:09:15+01:00"^^xsd:dateTime] ;
+  fhir:StructureMap.publisher [ fhir:value "NDHI"] ;
+  fhir:StructureMap.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "NDHI" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://digitalhealth.gov.ng" ]
+     ]
+  ] ;
+  fhir:StructureMap.description [ fhir:value "Extracts confirmed administrations from a context-enriched Bundle into an NgImmunization and copies verified registry and encounter entries into a collection Bundle."] ;
+  fhir:StructureMap.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "NG" ] ;
+       fhir:Coding.display [ fhir:value "Nigeria" ]
+     ]
+  ] ;
+  fhir:StructureMap.structure [
+     fhir:index 0 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/Bundle" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/Bundle>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "SourceBundle" ]
+  ], [
+     fhir:index 1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/Bundle" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/Bundle>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "target" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "OutputBundle" ]
+  ], [
+     fhir:index 2 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "QR" ]
+  ], [
+     fhir:index 3 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/Parameters" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/Parameters>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "Context" ]
+  ], [
+     fhir:index 4 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "produced" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgPatient" ]
+  ], [
+     fhir:index 5 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-location>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "produced" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgLocation" ]
+  ], [
+     fhir:index 6 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "produced" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgPractitioner" ]
+  ], [
+     fhir:index 7 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-encounter>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "produced" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgEncounter" ]
+  ], [
+     fhir:index 8 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "produced" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgOrganization" ]
+  ], [
+     fhir:index 9 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "produced" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgImmunization" ]
+  ] ;
+  fhir:StructureMap.group [
+     fhir:index 0 ;
+     fhir:StructureMap.group.name [ fhir:value "Extract" ] ;
+     fhir:StructureMap.group.typeMode [ fhir:value "none" ] ;
+     fhir:StructureMap.group.input [
+       fhir:index 0 ;
+       fhir:StructureMap.group.input.name [ fhir:value "src" ] ;
+       fhir:StructureMap.group.input.type [ fhir:value "SourceBundle" ] ;
+       fhir:StructureMap.group.input.mode [ fhir:value "source" ]
+     ], [
+       fhir:index 1 ;
+       fhir:StructureMap.group.input.name [ fhir:value "tgt" ] ;
+       fhir:StructureMap.group.input.type [ fhir:value "OutputBundle" ] ;
+       fhir:StructureMap.group.input.mode [ fhir:value "target" ]
+     ] ;
+     fhir:StructureMap.group.rule [
+       fhir:index 0 ;
+       fhir:StructureMap.group.rule.name [ fhir:value "validateContext" ] ;
+       fhir:StructureMap.group.rule.source [
+         fhir:index 0 ;
+         fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+         fhir:StructureMap.group.rule.source.check [ fhir:value "type = 'collection' and entry.resource.ofType(QuestionnaireResponse).count() = 1 and entry.resource.ofType(Parameters).count() = 1 and entry.resource.ofType(Patient).count() = 1 and entry.where(resource is Patient).fullUrl.count() = 1 and entry.resource.ofType(Location).count() = 1 and entry.where(resource is Location).fullUrl.count() = 1 and entry.resource.ofType(Practitioner).count() = 1 and entry.where(resource is Practitioner).fullUrl.count() = 1 and entry.resource.ofType(Encounter).count() = 1 and entry.where(resource is Encounter).fullUrl.count() = 1 and entry.resource.ofType(Organization).count() = 1 and entry.where(resource is Organization).fullUrl.count() = 1 and entry.resource.ofType(Parameters).parameter.where(name = 'administration-confirmed').value.ofType(boolean) = true and entry.resource.ofType(Parameters).parameter.where(name = 'vaccine-product-verified').value.ofType(boolean) = true and entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri).count() = 1 and entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier).count() = 1 and entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier).system.exists() and entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier).value.exists() and entry.resource.ofType(QuestionnaireResponse).status = 'completed' and (entry.resource.ofType(QuestionnaireResponse).questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire' or entry.resource.ofType(QuestionnaireResponse).questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-vaccine-admin-questionnaire|0.1.0') and entry.resource.ofType(QuestionnaireResponse).subject.reference = entry.where(resource is Patient).fullUrl and entry.resource.ofType(QuestionnaireResponse).encounter.reference = entry.where(resource is Encounter).fullUrl and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'contraindicated').answer.value.ofType(boolean) = false and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'vaccine-type').answer.value.ofType(Coding).count() = 1 and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccination-datetime').answer.value.ofType(dateTime).count() = 1 and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administered-dose-quantity').answer.value.ofType(Quantity).count() = 1 and entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administered-dose-quantity').answer.value.ofType(Quantity).value > 0 and entry.resource.ofType(Encounter).subject.reference = entry.where(resource is Patient).fullUrl and entry.resource.ofType(Encounter).location.location.reference = entry.where(resource is Location).fullUrl and entry.resource.ofType(Encounter).serviceProvider.reference = entry.where(resource is Organization).fullUrl and entry.where(resource is Practitioner).fullUrl.subsetOf(entry.resource.ofType(Encounter).participant.individual.reference) and entry.fullUrl.isDistinct() and (entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri) in entry.fullUrl).not() and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administering-health-worker-id').answer.value.ofType(string).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'worker-identifier-system').value.ofType(uri).count() = 1) and ((entry.resource.ofType(Parameters).parameter.where(name = 'worker-identifier-system').value.ofType(uri).toString() & '|' & entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administering-health-worker-id').answer.value.ofType(string)) in entry.resource.ofType(Practitioner).identifier.select(system.toString() & '|' & value)) and (entry.request.empty() and entry.response.empty() and entry.search.empty()) and (entry.resource.ofType(Parameters).parameter.where(name = 'administration-confirmed').value.ofType(boolean).count() = 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'vaccine-product-verified').value.ofType(boolean).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'contraindicated').answer.value.ofType(boolean).count() = 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-batch-number').answer.value.count() <= 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-expiration-date').answer.value.count() <= 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-site').answer.value.count() <= 1) and (entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-route').answer.value.count() <= 1) and (entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').count() <= 1) and ((entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').empty() or entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').value.ofType(boolean).count() = 1)) and (entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').count() <= 1) and ((entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').empty() or entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').value.ofType(boolean).count() = 1)) and (entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri).toString().startsWith('urn:uuid:'))" ]
+       ] ;
+       fhir:StructureMap.group.rule.target [
+         fhir:index 0 ;
+         fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+         fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+         fhir:StructureMap.group.rule.target.element [ fhir:value "type" ] ;
+         fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+         fhir:StructureMap.group.rule.target.parameter [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "collection" ]
+         ]
+       ] ;
+       fhir:StructureMap.group.rule.rule [
+         fhir:index 0 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "copyRegistryEntries" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+           fhir:StructureMap.group.rule.source.element [ fhir:value "entry" ] ;
+           fhir:StructureMap.group.rule.source.variable [ fhir:value "entry" ] ;
+           fhir:StructureMap.group.rule.source.condition [ fhir:value "resource is Patient or resource is Location or resource is Practitioner or resource is Encounter or resource is Organization" ]
+         ] ;
+         fhir:StructureMap.group.rule.target [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+           fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+           fhir:StructureMap.group.rule.target.element [ fhir:value "entry" ] ;
+           fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+           fhir:StructureMap.group.rule.target.parameter [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "entry" ]
+           ]
+         ]
+       ], [
+         fhir:index 1 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "createImmunizationEntry" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+         ] ;
+         fhir:StructureMap.group.rule.target [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+           fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+           fhir:StructureMap.group.rule.target.element [ fhir:value "entry" ] ;
+           fhir:StructureMap.group.rule.target.variable [ fhir:value "ie" ]
+         ] ;
+         fhir:StructureMap.group.rule.rule [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "createImmunization" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "ie" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "fullUrl" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'immunization-full-url').value.ofType(uri)" ]
+             ]
+           ], [
+             fhir:index 1 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "ie" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "resource" ] ;
+             fhir:StructureMap.group.rule.target.variable [ fhir:value "imm" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Immunization" ]
+             ]
+           ] ;
+           fhir:StructureMap.group.rule.rule [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "ImmProfile" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "meta" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "metaImmProfile" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Meta" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "ImmProfileUri" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "metaImmProfile" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "profile" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "eventFields" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "status" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "completed" ]
+               ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "identifier" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'administration-identifier').value.ofType(Identifier)" ]
+               ]
+             ], [
+               fhir:index 2 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "occurrence" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccination-datetime').answer.value.ofType(dateTime)" ]
+               ]
+             ], [
+               fhir:index 3 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "doseQuantity" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administered-dose-quantity').answer.value.ofType(Quantity)" ]
+               ]
+             ]
+           ], [
+             fhir:index 2 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "refPatient" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "patient" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "refPatient" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Reference" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "refPatientValue" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "refPatient" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "reference" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.where(resource is Patient).fullUrl" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 3 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "refLocation" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "location" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "refLocation" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Reference" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "refLocationValue" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "refLocation" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "reference" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.where(resource is Location).fullUrl" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 4 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "refEncounter" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "encounter" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "refEncounter" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Reference" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "refEncounterValue" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "refEncounter" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "reference" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.where(resource is Encounter).fullUrl" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 5 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "performer" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "performer" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "perf" ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "performerActor" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "perf" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "actor" ] ;
+                 fhir:StructureMap.group.rule.target.variable [ fhir:value "actor" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Reference" ]
+                 ]
+               ] ;
+               fhir:StructureMap.group.rule.rule [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.name [ fhir:value "performerReference" ] ;
+                 fhir:StructureMap.group.rule.source [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+                 ] ;
+                 fhir:StructureMap.group.rule.target [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "actor" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "reference" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                   ], [
+                     fhir:index 1 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.where(resource is Practitioner).fullUrl" ]
+                   ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 6 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "vaccineCode" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "vaccineCode" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "vc" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "vaccineCoding" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "vc" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "coding" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'vaccine-safety').item.where(linkId = 'vaccine-type').answer.value.ofType(Coding)" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 7 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "vaccine-batch-number" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-batch-number').answer.value.ofType(string).exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "lotNumber" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-batch-number').answer.value.ofType(string)" ]
+               ]
+             ]
+           ], [
+             fhir:index 8 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "vaccine-expiration-date" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-expiration-date').answer.value.ofType(date).exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "expirationDate" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'vaccine-expiration-date').answer.value.ofType(date)" ]
+               ]
+             ]
+           ], [
+             fhir:index 9 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "administration-site" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-site').answer.value.ofType(string).exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "site" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "siteCC" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "administration-siteValue" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "siteCC" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "text" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-site').answer.value.ofType(string)" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 10 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "administration-route" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-route').answer.value.ofType(Coding).exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "route" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "routeCC" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "administration-routeValue" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "routeCC" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "coding" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(QuestionnaireResponse).item.where(linkId = 'administration-details').item.where(linkId = 'administration-route').answer.value.ofType(Coding)" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 11 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "mapPrimarySource" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').value.ofType(boolean).exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "primarySource" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'primary-source').value.ofType(boolean)" ]
+               ]
+             ]
+           ], [
+             fhir:index 12 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "mapCatchup" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').value.ofType(boolean).exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "imm" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "extension" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "catchupExt" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Extension" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "setCatchupUrlAndValue" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "catchupExt" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "url" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-catchup-vaccination" ]
+                 ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "catchupExt" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "value" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "entry.resource.ofType(Parameters).parameter.where(name = 'catch-up').value.ofType(boolean)" ]
+                 ]
+               ]
+             ]
+           ]
+         ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-vaccine-administration-map.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

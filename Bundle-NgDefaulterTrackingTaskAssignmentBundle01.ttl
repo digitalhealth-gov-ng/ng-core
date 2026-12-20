@@ -1,0 +1,315 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Bundle/NgDefaulterTrackingTaskAssignmentBundle01> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "NgDefaulterTrackingTaskAssignmentBundle01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle" ;
+       fhir:index 0 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-bundle>
+     ]
+  ] ;
+  fhir:Bundle.identifier [
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000006" ]
+  ] ;
+  fhir:Bundle.type [ fhir:value "document"] ;
+  fhir:Bundle.timestamp [ fhir:value "2027-04-07T09:05:00+01:00"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000001" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:20000000-0000-4000-8000-000000000001>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000002" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:20000000-0000-4000-8000-000000000002>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000003" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:20000000-0000-4000-8000-000000000003>
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000004" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:20000000-0000-4000-8000-000000000004>
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000005" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:20000000-0000-4000-8000-000000000005>
+  ] .
+
+<urn:uuid:20000000-0000-4000-8000-000000000001> a fhir:Composition ;
+  fhir:Resource.id [ fhir:value "NgDefTaskComposition01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-composition" ;
+       fhir:index 0 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-ips-composition>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Composition_NgDefTaskComposition01\"> </a>Defaulter follow-up assignment for Ada Okafor, documented by Mary Eze at Example Primary Health Centre.</div>"
+  ] ;
+  fhir:Composition.status [ fhir:value "final"] ;
+  fhir:Composition.type [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a loinc:60591-5 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "60591-5" ]
+     ]
+  ] ;
+  fhir:Composition.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000002" ]
+  ] ;
+  fhir:Composition.date [ fhir:value "2027-04-07T09:05:00+01:00"^^xsd:dateTime] ;
+  fhir:Composition.author [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000003" ]
+  ] ;
+  fhir:Composition.title [ fhir:value "Immunization Defaulter Tracking Task Assignment"] ;
+  fhir:Composition.custodian [
+     fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000004" ]
+  ] ;
+  fhir:Composition.section [
+     fhir:index 0 ;
+     fhir:Composition.section.title [ fhir:value "Defaulter Tracking and Follow-up" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.text [ fhir:value "Immunization defaulter tracking and follow-up" ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">The 14-week visit scheduled for 9 March 2027 is not recorded. Mary Eze is assigned to follow up by 10 April 2027.</div>"
+     ] ;
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000005" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Composition.section.title [ fhir:value "Problems" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:11450-4 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "11450-4" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Problem information unavailable.</div>"
+     ] ;
+     fhir:Composition.section.emptyReason [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/list-empty-reason" ] ;
+         fhir:Coding.code [ fhir:value "unavailable" ]
+       ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:Composition.section.title [ fhir:value "Allergies and Intolerances" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:48765-2 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "48765-2" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Allergy information unavailable.</div>"
+     ] ;
+     fhir:Composition.section.emptyReason [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/list-empty-reason" ] ;
+         fhir:Coding.code [ fhir:value "unavailable" ]
+       ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:Composition.section.title [ fhir:value "Medications" ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:10160-0 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "10160-0" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Medication information unavailable.</div>"
+     ] ;
+     fhir:Composition.section.emptyReason [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/list-empty-reason" ] ;
+         fhir:Coding.code [ fhir:value "unavailable" ]
+       ]
+     ]
+  ] .
+
+<urn:uuid:20000000-0000-4000-8000-000000000002> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "NgDefTaskChild01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.lastUpdated [ fhir:value "2026-10-11T09:00:00+01:00"^^xsd:dateTime ] ;
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient" ;
+       fhir:index 0 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_NgDefTaskChild01\"> </a>Ada Okafor, born 1 December 2026. Caregiver: Ngozi Okafor. Birth certificate: NPC-DEMO-IMM-001.</div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs" ] ;
+         fhir:Coding.code [ fhir:value "BIRTHCERT" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert" ] ;
+     fhir:Identifier.value [ fhir:value "NPC-DEMO-IMM-001" ]
+  ] ;
+  fhir:Patient.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Patient.name [
+     fhir:index 0 ;
+     fhir:HumanName.family [ fhir:value "Okafor" ] ;
+     fhir:HumanName.given [
+       fhir:value "Ada" ;
+       fhir:index 0
+     ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "female"] ;
+  fhir:Patient.birthDate [ fhir:value "2026-12-01"^^xsd:date] ;
+  fhir:Patient.contact [
+     fhir:index 0 ;
+     fhir:Patient.contact.name [
+       fhir:HumanName.family [ fhir:value "Okafor" ] ;
+       fhir:HumanName.given [
+         fhir:value "Ngozi" ;
+         fhir:index 0
+       ]
+     ]
+  ] ;
+  fhir:Patient.managingOrganization [
+     fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000004" ]
+  ] .
+
+<urn:uuid:20000000-0000-4000-8000-000000000003> a fhir:Practitioner ;
+  fhir:Resource.id [ fhir:value "NgDefTaskWorker01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner" ;
+       fhir:index 0 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-practitioner>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Practitioner_NgDefTaskWorker01\"> </a>Mary Eze, designated immunization follow-up worker.</div>"
+  ] ;
+  fhir:Practitioner.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/practitioner" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-VACCINATOR-001" ]
+  ] ;
+  fhir:Practitioner.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Practitioner.name [
+     fhir:index 0 ;
+     fhir:HumanName.family [ fhir:value "Eze" ] ;
+     fhir:HumanName.given [
+       fhir:value "Mary" ;
+       fhir:index 0
+     ]
+  ] .
+
+<urn:uuid:20000000-0000-4000-8000-000000000004> a fhir:Organization ;
+  fhir:Resource.id [ fhir:value "NgDefTaskFacility01"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization" ;
+       fhir:index 0 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-organization>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Organization_NgDefTaskFacility01\"> </a>Example Primary Health Centre.</div>"
+  ] ;
+  fhir:Organization.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/facility" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-PHC-001" ]
+  ] ;
+  fhir:Organization.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Organization.name [ fhir:value "Example Primary Health Centre"] .
+
+<urn:uuid:20000000-0000-4000-8000-000000000005> a fhir:Task ;
+  fhir:Resource.id [ fhir:value "NgDefTaskAssignment01"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Task_NgDefTaskAssignment01\"> </a>Follow-up requested by Example Primary Health Centre and assigned to Mary Eze on 7 April 2027. Verify Ada Okafor's 14-week vaccination status and arrange return if indicated. Target follow-up date: 10 April 2027.</div>"
+  ] ;
+  fhir:Task.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/task" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-IMM-001-DEF-W14" ]
+  ] ;
+  fhir:Task.status [ fhir:value "requested"] ;
+  fhir:Task.intent [ fhir:value "order"] ;
+  fhir:Task.priority [ fhir:value "routine"] ;
+  fhir:Task.code [
+     fhir:CodeableConcept.text [ fhir:value "Immunization defaulter follow-up" ]
+  ] ;
+  fhir:Task.description [ fhir:value "Contact the caregiver, verify vaccination history, facilitate return for assessment and catch-up vaccination if indicated, and record the follow-up outcome."] ;
+  fhir:Task.for [
+     fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000002" ]
+  ] ;
+  fhir:Task.authoredOn [ fhir:value "2027-04-07T09:00:00+01:00"^^xsd:dateTime] ;
+  fhir:Task.lastModified [ fhir:value "2027-04-07T09:00:00+01:00"^^xsd:dateTime] ;
+  fhir:Task.requester [
+     fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000004" ]
+  ] ;
+  fhir:Task.owner [
+     fhir:Reference.reference [ fhir:value "urn:uuid:20000000-0000-4000-8000-000000000003" ]
+  ] ;
+  fhir:Task.reasonCode [
+     fhir:CodeableConcept.text [ fhir:value "No 14-week vaccination visit recorded by 7 April 2027. Verify status before classifying doses as missed." ]
+  ] ;
+  fhir:Task.input [
+     fhir:index 0 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.text [ fhir:value "Scheduled vaccination date" ]
+     ] ;
+     fhir:Task.input.valueDate [ fhir:value "2027-03-09"^^xsd:date ]
+  ], [
+     fhir:index 1 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.text [ fhir:value "Follow-up target date" ]
+     ] ;
+     fhir:Task.input.valueDate [ fhir:value "2027-04-10"^^xsd:date ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Bundle/NgDefaulterTrackingTaskAssignmentBundle01.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

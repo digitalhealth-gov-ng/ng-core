@@ -1,0 +1,1117 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-client-registration-map> a fhir:StructureMap ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ng-imm-client-registration-map"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: StructureMap ng-imm-client-registration-map</b></p><a name=\"ng-imm-client-registration-map\"> </a><a name=\"hcng-imm-client-registration-map\"> </a><pre class=\"fml\">&#xD;\n<b>map</b><span style=\"color: navy\"> \"</span>https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-client-registration-map<span style=\"color: navy\">\" = \"</span>NgImmClientRegistrationMap<span style=\"color: navy\">\"&#xD;\n&#xD;\n</span><span style=\"color: navy\">// </span><span style=\"color: green\">Extracts demographics and repeatable identifiers and caregivers into a new NgPatient candidate. Reconcile identifiers and validate before create or merge.</span>&#xD;\n&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"http://hl7.org/fhir/R4/questionnaireresponse.html\" title=\"QuestionnaireResponse\">http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse</a><span style=\"color: navy\">\" </span><b>alias </b>QR <b>as </b><b>source</b>&#xD;\n<b>uses</b><span style=\"color: navy\"> \"</span><a href=\"StructureDefinition-ng-patient.html\" title=\"NG Patient\">https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient</a><span style=\"color: navy\">\" </span><b>alias </b>NgPatient <b>as </b><b>target</b>&#xD;\n&#xD;\n<b>group </b>Extract<span style=\"color: navy\">(</span><b>source</b> <span style=\"color: maroon\">src</span><span style=\"color: navy\"> : </span>QR, <b>target</b> <span style=\"color: maroon\">tgt</span><span style=\"color: navy\"> : </span>NgPatient<span style=\"color: navy\">)</span><span style=\"color: navy\"> {&#xD;\n</span>  src<b> check </b><span style=\"color: navy\">(</span>status = 'completed' and (questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-client-reg-questionnaire' or questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-client-reg-questionnaire|0.1.0') and item.where(linkId = 'client-information').count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-full-name').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-given-name').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-family-name').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).code.where($this = 'male' or $this = 'female').exists() and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').exists() and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').all(item.where(linkId = 'client-identifier-system').answer.value.count() = 1 and item.where(linkId = 'client-identifier-value').answer.value.count() = 1) and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').where(item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/nin').count() &lt;= 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').where(item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert').count() &lt;= 1 and item.where(linkId = 'residential-address').count() &lt;= 1 and item.where(linkId = 'client-caregivers').count() &lt;= 1<span style=\"color: navy\">)</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>    src<span style=\"color: navy\"><b> -&gt; </b></span>tgt.meta = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Meta'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">metaPatientProfile</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>      src<span style=\"color: navy\"><b> -&gt; </b></span>metaPatientProfile.profile = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient'</span> <i>\"PatientProfileUri\"</i><span style=\"color: navy\">;</span>&#xD;\n      src<span style=\"color: navy\"><b> -&gt; </b></span> evaluate<span style=\"color: navy\">(</span>src<span style=\"color: navy\">, </span>now().toString()<span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">extractionTime</span><span style=\"color: navy\">, </span> metaPatientProfile.lastUpdated = <b>cast</b><span style=\"color: navy\">(</span><span style=\"color: maroon\">extractionTime</span><span style=\"color: navy\">, </span><span style=\"color: blue\">'instant'</span><span style=\"color: navy\">)</span> <i>\"candidateTimestamp\"</i><span style=\"color: navy\">;</span>&#xD;\n    <span style=\"color: navy\">}</span> <i>\"PatientProfile\"</i><span style=\"color: navy\">;</span>&#xD;\n    src.item<b> as </b><span style=\"color: maroon\">ci</span><b> where </b><span style=\"color: navy\">(</span>linkId = 'client-information'<span style=\"color: navy\">)</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>      ci<span style=\"color: navy\"><b> -&gt; </b></span>tgt.name = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'HumanName'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">pn</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>        ci<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-full-name').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>pn.text = evaluate<span style=\"color: navy\">(</span>ci<span style=\"color: navy\">, </span>item.where(linkId = 'client-full-name').answer.value<span style=\"color: navy\">)</span> <i>\"client-full-name\"</i><span style=\"color: navy\">;</span>&#xD;\n        ci<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-given-name').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>pn.given = evaluate<span style=\"color: navy\">(</span>ci<span style=\"color: navy\">, </span>item.where(linkId = 'client-given-name').answer.value<span style=\"color: navy\">)</span> <i>\"client-given-name\"</i><span style=\"color: navy\">;</span>&#xD;\n        ci<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-family-name').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>pn.family = evaluate<span style=\"color: navy\">(</span>ci<span style=\"color: navy\">, </span>item.where(linkId = 'client-family-name').answer.value<span style=\"color: navy\">)</span> <i>\"client-family-name\"</i><span style=\"color: navy\">;</span>&#xD;\n      <span style=\"color: navy\">}</span> <i>\"patientName\"</i><span style=\"color: navy\">;</span>&#xD;\n      ci<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-sex').answer.value.ofType(Coding).code.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.gender = evaluate<span style=\"color: navy\">(</span>ci<span style=\"color: navy\">, </span>item.where(linkId = 'client-sex').answer.value.ofType(Coding).code<span style=\"color: navy\">)</span> <i>\"client-sex\"</i><span style=\"color: navy\">;</span>&#xD;\n      ci<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'date-of-birth').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.birthDate = evaluate<span style=\"color: navy\">(</span>ci<span style=\"color: navy\">, </span>item.where(linkId = 'date-of-birth').answer.value<span style=\"color: navy\">)</span> <i>\"date-of-birth\"</i><span style=\"color: navy\">;</span>&#xD;\n      ci.item<b> as </b><span style=\"color: maroon\">ig</span><b> where </b><span style=\"color: navy\">(</span>linkId = 'client-identifier'<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.identifier = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Identifier'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">ident</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>        ig<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-identifier-system').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>ident.system = evaluate<span style=\"color: navy\">(</span>ig<span style=\"color: navy\">, </span>item.where(linkId = 'client-identifier-system').answer.value<span style=\"color: navy\">)</span> <i>\"client-identifier-system\"</i><span style=\"color: navy\">;</span>&#xD;\n        ig<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-identifier-value').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>ident.value = evaluate<span style=\"color: navy\">(</span>ig<span style=\"color: navy\">, </span>item.where(linkId = 'client-identifier-value').answer.value<span style=\"color: navy\">)</span> <i>\"client-identifier-value\"</i><span style=\"color: navy\">;</span>&#xD;\n        ig<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert'<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>ident.type = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">bcType</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          ig<span style=\"color: navy\"><b> -&gt; </b></span>bcType.coding = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Coding'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">bc</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>            ig<span style=\"color: navy\"><b> -&gt; </b></span> bc.system = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs'</span><span style=\"color: navy\">, </span> bc.code = <span style=\"color: blue\">'BIRTHCERT'</span><span style=\"color: navy\">, </span> bc.display = <span style=\"color: blue\">'Birth Certificate Number'</span> <i>\"birthCertificateCode\"</i><span style=\"color: navy\">;</span>&#xD;\n          <span style=\"color: navy\">}</span> <i>\"birthCertificateCoding\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"birthCertificateType\"</i><span style=\"color: navy\">;</span>&#xD;\n        ig<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/nin'<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>ident.type = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">ninType</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          ig<span style=\"color: navy\"><b> -&gt; </b></span>ninType.coding = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Coding'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">nin</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>            ig<span style=\"color: navy\"><b> -&gt; </b></span> nin.system = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs'</span><span style=\"color: navy\">, </span> nin.code = <span style=\"color: blue\">'NIN'</span><span style=\"color: navy\">, </span> nin.display = <span style=\"color: blue\">'National Identity Number of Client or Caregiver'</span> <i>\"nationalIdentifierCode\"</i><span style=\"color: navy\">;</span>&#xD;\n          <span style=\"color: navy\">}</span> <i>\"nationalIdentifierCoding\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"nationalIdentifierType\"</i><span style=\"color: navy\">;</span>&#xD;\n      <span style=\"color: navy\">}</span> <i>\"repeatIdentifier\"</i><span style=\"color: navy\">;</span>&#xD;\n    <span style=\"color: navy\">}</span> <i>\"clientInformation\"</i><span style=\"color: navy\">;</span>&#xD;\n    src.item<b> as </b><span style=\"color: maroon\">ra</span><b> where </b><span style=\"color: navy\">(</span>linkId = 'residential-address'<span style=\"color: navy\">)</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>      ra<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'residential-house-number').answer.value.exists() or item.where(linkId = 'residential-street-settlement').answer.value.exists() or item.where(linkId = 'residential-city').answer.value.exists() or item.where(linkId = 'residential-lga').answer.value.exists() or item.where(linkId = 'residential-state').answer.value.exists() or item.where(linkId = 'residential-ward').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.address = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Address'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">residentialAddr</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>        ra<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'residential-house-number').answer.value.exists() or item.where(linkId = 'residential-street-settlement').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>residentialAddr.line = evaluate<span style=\"color: navy\">(</span>ra<span style=\"color: navy\">, </span>iif(item.where(linkId = 'residential-house-number').answer.value.exists() and item.where(linkId = 'residential-street-settlement').answer.value.exists(), item.where(linkId = 'residential-house-number').answer.value &amp; ' ' &amp; item.where(linkId = 'residential-street-settlement').answer.value, item.where(linkId = 'residential-house-number').answer.value &amp; item.where(linkId = 'residential-street-settlement').answer.value)<span style=\"color: navy\">)</span> <i>\"residentialLine\"</i><span style=\"color: navy\">;</span>&#xD;\n        ra<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'residential-city').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>residentialAddr.city = evaluate<span style=\"color: navy\">(</span>ra<span style=\"color: navy\">, </span>item.where(linkId = 'residential-city').answer.value<span style=\"color: navy\">)</span> <i>\"residential-city\"</i><span style=\"color: navy\">;</span>&#xD;\n        ra<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'residential-lga').answer.value.ofType(Coding).code.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>residentialAddr.district = evaluate<span style=\"color: navy\">(</span>ra<span style=\"color: navy\">, </span>item.where(linkId = 'residential-lga').answer.value.ofType(Coding).code<span style=\"color: navy\">)</span> <i>\"residential-lga\"</i><span style=\"color: navy\">;</span>&#xD;\n        ra<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'residential-state').answer.value.ofType(Coding).code.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>residentialAddr.state = evaluate<span style=\"color: navy\">(</span>ra<span style=\"color: navy\">, </span>item.where(linkId = 'residential-state').answer.value.ofType(Coding).code<span style=\"color: navy\">)</span> <i>\"residential-state\"</i><span style=\"color: navy\">;</span>&#xD;\n        ra<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'residential-ward').answer.value.ofType(Coding).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>residentialAddr.extension = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Extension'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">residentialWardExt</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          ra<span style=\"color: navy\"><b> -&gt; </b></span> residentialWardExt.url = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-administrative-ward'</span><span style=\"color: navy\">, </span> residentialWardExt.value = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">residentialWardCC</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>            ra<span style=\"color: navy\"><b> -&gt; </b></span>residentialWardCC.coding = evaluate<span style=\"color: navy\">(</span>ra<span style=\"color: navy\">, </span>item.where(linkId = 'residential-ward').answer.value.ofType(Coding)<span style=\"color: navy\">)</span> <i>\"residentialWardCoding\"</i><span style=\"color: navy\">;</span>&#xD;\n          <span style=\"color: navy\">}</span> <i>\"residentialWardUrl\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"residentialWard\"</i><span style=\"color: navy\">;</span>&#xD;\n      <span style=\"color: navy\">}</span> <i>\"residentialAddress\"</i><span style=\"color: navy\">;</span>&#xD;\n    <span style=\"color: navy\">}</span> <i>\"residentialGroup\"</i><span style=\"color: navy\">;</span>&#xD;\n    src.item<b> as </b><span style=\"color: maroon\">cg</span><b> where </b><span style=\"color: navy\">(</span>linkId = 'client-caregivers'<span style=\"color: navy\">)</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>      cg.item<b> as </b><span style=\"color: maroon\">cg1</span><b> where </b><span style=\"color: navy\">(</span>linkId = 'caregiver' and (item.answer.value.exists())<span style=\"color: navy\">)</span><b> check </b><span style=\"color: navy\">(</span>item.where(linkId != 'caregiver-relationship').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>tgt.contact<b> as </b><span style=\"color: maroon\">contact</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>        cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-full-name').answer.value.exists() or item.where(linkId = 'caregiver-given-name').answer.value.exists() or item.where(linkId = 'caregiver-family-name').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>contact.name = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'HumanName'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">cn</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-full-name').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>cn.text = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-full-name').answer.value<span style=\"color: navy\">)</span> <i>\"caregiver-full-name\"</i><span style=\"color: navy\">;</span>&#xD;\n          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-given-name').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>cn.given = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-given-name').answer.value<span style=\"color: navy\">)</span> <i>\"caregiver-given-name\"</i><span style=\"color: navy\">;</span>&#xD;\n          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-family-name').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>cn.family = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-family-name').answer.value<span style=\"color: navy\">)</span> <i>\"caregiver-family-name\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"caregiverName\"</i><span style=\"color: navy\">;</span>&#xD;\n        cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-gsm').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>contact.telecom = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'ContactPoint'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">phone</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          cg1<span style=\"color: navy\"><b> -&gt; </b></span> phone.system = <span style=\"color: blue\">'phone'</span><span style=\"color: navy\">, </span> phone.value = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-gsm').answer.value<span style=\"color: navy\">)</span> <i>\"phoneFields\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"caregiverPhone\"</i><span style=\"color: navy\">;</span>&#xD;\n        cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-relationship').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>contact.relationship = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">rel</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          cg1<span style=\"color: navy\"><b> -&gt; </b></span>rel.coding = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-relationship').answer.value.ofType(Coding)<span style=\"color: navy\">)</span> <i>\"relationshipCoding\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"caregiverRelationship\"</i><span style=\"color: navy\">;</span>&#xD;\n        cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-address-line').answer.value.exists() or item.where(linkId = 'caregiver-street-settlement').answer.value.exists() or item.where(linkId = 'caregiver-city').answer.value.exists() or item.where(linkId = 'caregiver-lga').answer.value.exists() or item.where(linkId = 'caregiver-state').answer.value.exists() or item.where(linkId = 'caregiver-ward').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>contact.address = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Address'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">caregiverAddr</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-address-line').answer.value.exists() or item.where(linkId = 'caregiver-street-settlement').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>caregiverAddr.line = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>iif(item.where(linkId = 'caregiver-address-line').answer.value.exists() and item.where(linkId = 'caregiver-street-settlement').answer.value.exists(), item.where(linkId = 'caregiver-address-line').answer.value &amp; ' ' &amp; item.where(linkId = 'caregiver-street-settlement').answer.value, item.where(linkId = 'caregiver-address-line').answer.value &amp; item.where(linkId = 'caregiver-street-settlement').answer.value)<span style=\"color: navy\">)</span> <i>\"caregiverLine\"</i><span style=\"color: navy\">;</span>&#xD;\n          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-city').answer.value.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>caregiverAddr.city = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-city').answer.value<span style=\"color: navy\">)</span> <i>\"caregiver-city\"</i><span style=\"color: navy\">;</span>&#xD;\n          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-lga').answer.value.ofType(Coding).code.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>caregiverAddr.district = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-lga').answer.value.ofType(Coding).code<span style=\"color: navy\">)</span> <i>\"caregiver-lga\"</i><span style=\"color: navy\">;</span>&#xD;\n          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-state').answer.value.ofType(Coding).code.exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>caregiverAddr.state = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-state').answer.value.ofType(Coding).code<span style=\"color: navy\">)</span> <i>\"caregiver-state\"</i><span style=\"color: navy\">;</span>&#xD;\n          cg1<b> where </b><span style=\"color: navy\">(</span>item.where(linkId = 'caregiver-ward').answer.value.ofType(Coding).exists()<span style=\"color: navy\">)</span><span style=\"color: navy\"><b> -&gt; </b></span>caregiverAddr.extension = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'Extension'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">caregiverWardExt</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>            cg1<span style=\"color: navy\"><b> -&gt; </b></span> caregiverWardExt.url = <span style=\"color: blue\">'https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-administrative-ward'</span><span style=\"color: navy\">, </span> caregiverWardExt.value = <b>create</b><span style=\"color: navy\">(</span><span style=\"color: blue\">'CodeableConcept'</span><span style=\"color: navy\">)</span><b> as </b><span style=\"color: maroon\">caregiverWardCC</span><b> then</b><span style=\"color: navy\"> {&#xD;\n</span>              cg1<span style=\"color: navy\"><b> -&gt; </b></span>caregiverWardCC.coding = evaluate<span style=\"color: navy\">(</span>cg1<span style=\"color: navy\">, </span>item.where(linkId = 'caregiver-ward').answer.value.ofType(Coding)<span style=\"color: navy\">)</span> <i>\"caregiverWardCoding\"</i><span style=\"color: navy\">;</span>&#xD;\n            <span style=\"color: navy\">}</span> <i>\"caregiverWardUrl\"</i><span style=\"color: navy\">;</span>&#xD;\n          <span style=\"color: navy\">}</span> <i>\"caregiverWard\"</i><span style=\"color: navy\">;</span>&#xD;\n        <span style=\"color: navy\">}</span> <i>\"caregiverAddress\"</i><span style=\"color: navy\">;</span>&#xD;\n      <span style=\"color: navy\">}</span> <i>\"repeatCaregiver\"</i><span style=\"color: navy\">;</span>&#xD;\n    <span style=\"color: navy\">}</span> <i>\"caregiversGroup\"</i><span style=\"color: navy\">;</span>&#xD;\n  <span style=\"color: navy\">}</span> <i>\"validateRegistration\"</i><span style=\"color: navy\">;</span>&#xD;\n<span style=\"color: navy\">}&#xD;\n&#xD;\n</span></pre></div>"
+  ] ;
+  fhir:StructureMap.url [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-client-registration-map"] ;
+  fhir:StructureMap.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113884.3.9944.1.43.2" ]
+  ] ;
+  fhir:StructureMap.version [ fhir:value "0.1.0"] ;
+  fhir:StructureMap.name [ fhir:value "NgImmClientRegistrationMap"] ;
+  fhir:StructureMap.title [ fhir:value "NG IMMZ.C Client Registration Extraction"] ;
+  fhir:StructureMap.status [ fhir:value "draft"] ;
+  fhir:StructureMap.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:StructureMap.date [ fhir:value "2026-12-20T08:09:15+01:00"^^xsd:dateTime] ;
+  fhir:StructureMap.publisher [ fhir:value "NDHI"] ;
+  fhir:StructureMap.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "NDHI" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://digitalhealth.gov.ng" ]
+     ]
+  ] ;
+  fhir:StructureMap.description [ fhir:value "Extracts demographics and repeatable identifiers and caregivers into a new NgPatient candidate. Reconcile identifiers and validate before create or merge."] ;
+  fhir:StructureMap.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "NG" ] ;
+       fhir:Coding.display [ fhir:value "Nigeria" ]
+     ]
+  ] ;
+  fhir:StructureMap.structure [
+     fhir:index 0 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse" ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "source" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "QR" ]
+  ], [
+     fhir:index 1 ;
+     fhir:StructureMap.structure.url [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient" ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient>
+     ] ;
+     fhir:StructureMap.structure.mode [ fhir:value "target" ] ;
+     fhir:StructureMap.structure.alias [ fhir:value "NgPatient" ]
+  ] ;
+  fhir:StructureMap.group [
+     fhir:index 0 ;
+     fhir:StructureMap.group.name [ fhir:value "Extract" ] ;
+     fhir:StructureMap.group.typeMode [ fhir:value "none" ] ;
+     fhir:StructureMap.group.input [
+       fhir:index 0 ;
+       fhir:StructureMap.group.input.name [ fhir:value "src" ] ;
+       fhir:StructureMap.group.input.type [ fhir:value "QR" ] ;
+       fhir:StructureMap.group.input.mode [ fhir:value "source" ]
+     ], [
+       fhir:index 1 ;
+       fhir:StructureMap.group.input.name [ fhir:value "tgt" ] ;
+       fhir:StructureMap.group.input.type [ fhir:value "NgPatient" ] ;
+       fhir:StructureMap.group.input.mode [ fhir:value "target" ]
+     ] ;
+     fhir:StructureMap.group.rule [
+       fhir:index 0 ;
+       fhir:StructureMap.group.rule.name [ fhir:value "validateRegistration" ] ;
+       fhir:StructureMap.group.rule.source [
+         fhir:index 0 ;
+         fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+         fhir:StructureMap.group.rule.source.check [ fhir:value "status = 'completed' and (questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-client-reg-questionnaire' or questionnaire = 'https://fhir-ig.digitalhealth.gov.ng/Questionnaire/ng-imm-client-reg-questionnaire|0.1.0') and item.where(linkId = 'client-information').count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-full-name').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-given-name').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-family-name').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.count() = 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-sex').answer.value.ofType(Coding).code.where($this = 'male' or $this = 'female').exists() and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').exists() and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').all(item.where(linkId = 'client-identifier-system').answer.value.count() = 1 and item.where(linkId = 'client-identifier-value').answer.value.count() = 1) and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').where(item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/nin').count() <= 1 and item.where(linkId = 'client-information').item.where(linkId = 'client-identifier').where(item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert').count() <= 1 and item.where(linkId = 'residential-address').count() <= 1 and item.where(linkId = 'client-caregivers').count() <= 1" ]
+       ] ;
+       fhir:StructureMap.group.rule.rule [
+         fhir:index 0 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "PatientProfile" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+         ] ;
+         fhir:StructureMap.group.rule.target [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+           fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+           fhir:StructureMap.group.rule.target.element [ fhir:value "meta" ] ;
+           fhir:StructureMap.group.rule.target.variable [ fhir:value "metaPatientProfile" ] ;
+           fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+           fhir:StructureMap.group.rule.target.parameter [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Meta" ]
+           ]
+         ] ;
+         fhir:StructureMap.group.rule.rule [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "PatientProfileUri" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "metaPatientProfile" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "profile" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-patient" ]
+             ]
+           ]
+         ], [
+           fhir:index 1 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "candidateTimestamp" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "src" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.variable [ fhir:value "extractionTime" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "src" ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "now().toString()" ]
+             ]
+           ], [
+             fhir:index 1 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "metaPatientProfile" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "lastUpdated" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "cast" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "extractionTime" ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "instant" ]
+             ]
+           ]
+         ]
+       ], [
+         fhir:index 1 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "clientInformation" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+           fhir:StructureMap.group.rule.source.element [ fhir:value "item" ] ;
+           fhir:StructureMap.group.rule.source.variable [ fhir:value "ci" ] ;
+           fhir:StructureMap.group.rule.source.condition [ fhir:value "linkId = 'client-information'" ]
+         ] ;
+         fhir:StructureMap.group.rule.rule [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "patientName" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "ci" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "name" ] ;
+             fhir:StructureMap.group.rule.target.variable [ fhir:value "pn" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "HumanName" ]
+             ]
+           ] ;
+           fhir:StructureMap.group.rule.rule [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "client-full-name" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ci" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-full-name').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "pn" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "text" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ci" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'client-full-name').answer.value" ]
+               ]
+             ]
+           ], [
+             fhir:index 1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "client-given-name" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ci" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-given-name').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "pn" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "given" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ci" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'client-given-name').answer.value" ]
+               ]
+             ]
+           ], [
+             fhir:index 2 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "client-family-name" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ci" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-family-name').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "pn" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "family" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ci" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'client-family-name').answer.value" ]
+               ]
+             ]
+           ]
+         ], [
+           fhir:index 1 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "client-sex" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "ci" ] ;
+             fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-sex').answer.value.ofType(Coding).code.exists()" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "gender" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ci" ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'client-sex').answer.value.ofType(Coding).code" ]
+             ]
+           ]
+         ], [
+           fhir:index 2 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "date-of-birth" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "ci" ] ;
+             fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'date-of-birth').answer.value.exists()" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "birthDate" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ci" ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'date-of-birth').answer.value" ]
+             ]
+           ]
+         ], [
+           fhir:index 3 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "repeatIdentifier" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "ci" ] ;
+             fhir:StructureMap.group.rule.source.element [ fhir:value "item" ] ;
+             fhir:StructureMap.group.rule.source.variable [ fhir:value "ig" ] ;
+             fhir:StructureMap.group.rule.source.condition [ fhir:value "linkId = 'client-identifier'" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "identifier" ] ;
+             fhir:StructureMap.group.rule.target.variable [ fhir:value "ident" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Identifier" ]
+             ]
+           ] ;
+           fhir:StructureMap.group.rule.rule [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "client-identifier-system" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-identifier-system').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "ident" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "system" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ig" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'client-identifier-system').answer.value" ]
+               ]
+             ]
+           ], [
+             fhir:index 1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "client-identifier-value" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-identifier-value').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "ident" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "value" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ig" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'client-identifier-value').answer.value" ]
+               ]
+             ]
+           ], [
+             fhir:index 2 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "birthCertificateType" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/birth-cert'" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "ident" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "type" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "bcType" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "birthCertificateCoding" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "bcType" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "coding" ] ;
+                 fhir:StructureMap.group.rule.target.variable [ fhir:value "bc" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Coding" ]
+                 ]
+               ] ;
+               fhir:StructureMap.group.rule.rule [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.name [ fhir:value "birthCertificateCode" ] ;
+                 fhir:StructureMap.group.rule.source [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ]
+                 ] ;
+                 fhir:StructureMap.group.rule.target [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "bc" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "system" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs" ]
+                   ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "bc" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "code" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "BIRTHCERT" ]
+                   ]
+                 ], [
+                   fhir:index 2 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "bc" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "display" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Birth Certificate Number" ]
+                   ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 3 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "nationalIdentifierType" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'client-identifier-system').answer.value = 'https://fhir-ig.digitalhealth.gov.ng/identifier/nin'" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "ident" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "type" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "ninType" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "nationalIdentifierCoding" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "ninType" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "coding" ] ;
+                 fhir:StructureMap.group.rule.target.variable [ fhir:value "nin" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Coding" ]
+                 ]
+               ] ;
+               fhir:StructureMap.group.rule.rule [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.name [ fhir:value "nationalIdentifierCode" ] ;
+                 fhir:StructureMap.group.rule.source [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.source.context [ fhir:value "ig" ]
+                 ] ;
+                 fhir:StructureMap.group.rule.target [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "nin" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "system" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-patient-identifier-type-cs" ]
+                   ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "nin" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "code" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "NIN" ]
+                   ]
+                 ], [
+                   fhir:index 2 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "nin" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "display" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "National Identity Number of Client or Caregiver" ]
+                   ]
+                 ]
+               ]
+             ]
+           ]
+         ]
+       ], [
+         fhir:index 2 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "residentialGroup" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+           fhir:StructureMap.group.rule.source.element [ fhir:value "item" ] ;
+           fhir:StructureMap.group.rule.source.variable [ fhir:value "ra" ] ;
+           fhir:StructureMap.group.rule.source.condition [ fhir:value "linkId = 'residential-address'" ]
+         ] ;
+         fhir:StructureMap.group.rule.rule [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "residentialAddress" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ] ;
+             fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'residential-house-number').answer.value.exists() or item.where(linkId = 'residential-street-settlement').answer.value.exists() or item.where(linkId = 'residential-city').answer.value.exists() or item.where(linkId = 'residential-lga').answer.value.exists() or item.where(linkId = 'residential-state').answer.value.exists() or item.where(linkId = 'residential-ward').answer.value.exists()" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "address" ] ;
+             fhir:StructureMap.group.rule.target.variable [ fhir:value "residentialAddr" ] ;
+             fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+             fhir:StructureMap.group.rule.target.parameter [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Address" ]
+             ]
+           ] ;
+           fhir:StructureMap.group.rule.rule [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "residentialLine" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'residential-house-number').answer.value.exists() or item.where(linkId = 'residential-street-settlement').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "residentialAddr" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "line" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ra" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "iif(item.where(linkId = 'residential-house-number').answer.value.exists() and item.where(linkId = 'residential-street-settlement').answer.value.exists(), item.where(linkId = 'residential-house-number').answer.value & ' ' & item.where(linkId = 'residential-street-settlement').answer.value, item.where(linkId = 'residential-house-number').answer.value & item.where(linkId = 'residential-street-settlement').answer.value)" ]
+               ]
+             ]
+           ], [
+             fhir:index 1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "residential-city" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'residential-city').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "residentialAddr" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "city" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ra" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'residential-city').answer.value" ]
+               ]
+             ]
+           ], [
+             fhir:index 2 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "residential-lga" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'residential-lga').answer.value.ofType(Coding).code.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "residentialAddr" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "district" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ra" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'residential-lga').answer.value.ofType(Coding).code" ]
+               ]
+             ]
+           ], [
+             fhir:index 3 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "residential-state" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'residential-state').answer.value.ofType(Coding).code.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "residentialAddr" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "state" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ra" ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'residential-state').answer.value.ofType(Coding).code" ]
+               ]
+             ]
+           ], [
+             fhir:index 4 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "residentialWard" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'residential-ward').answer.value.ofType(Coding).exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "residentialAddr" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "extension" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "residentialWardExt" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Extension" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "residentialWardUrl" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "residentialWardExt" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "url" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-administrative-ward" ]
+                 ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "residentialWardExt" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "value" ] ;
+                 fhir:StructureMap.group.rule.target.variable [ fhir:value "residentialWardCC" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+                 ]
+               ] ;
+               fhir:StructureMap.group.rule.rule [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.name [ fhir:value "residentialWardCoding" ] ;
+                 fhir:StructureMap.group.rule.source [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.source.context [ fhir:value "ra" ]
+                 ] ;
+                 fhir:StructureMap.group.rule.target [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "residentialWardCC" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "coding" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "ra" ]
+                   ], [
+                     fhir:index 1 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'residential-ward').answer.value.ofType(Coding)" ]
+                   ]
+                 ]
+               ]
+             ]
+           ]
+         ]
+       ], [
+         fhir:index 3 ;
+         fhir:StructureMap.group.rule.name [ fhir:value "caregiversGroup" ] ;
+         fhir:StructureMap.group.rule.source [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.source.context [ fhir:value "src" ] ;
+           fhir:StructureMap.group.rule.source.element [ fhir:value "item" ] ;
+           fhir:StructureMap.group.rule.source.variable [ fhir:value "cg" ] ;
+           fhir:StructureMap.group.rule.source.condition [ fhir:value "linkId = 'client-caregivers'" ]
+         ] ;
+         fhir:StructureMap.group.rule.rule [
+           fhir:index 0 ;
+           fhir:StructureMap.group.rule.name [ fhir:value "repeatCaregiver" ] ;
+           fhir:StructureMap.group.rule.source [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.source.context [ fhir:value "cg" ] ;
+             fhir:StructureMap.group.rule.source.element [ fhir:value "item" ] ;
+             fhir:StructureMap.group.rule.source.variable [ fhir:value "cg1" ] ;
+             fhir:StructureMap.group.rule.source.condition [ fhir:value "linkId = 'caregiver' and (item.answer.value.exists())" ] ;
+             fhir:StructureMap.group.rule.source.check [ fhir:value "item.where(linkId != 'caregiver-relationship').answer.value.exists()" ]
+           ] ;
+           fhir:StructureMap.group.rule.target [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.target.context [ fhir:value "tgt" ] ;
+             fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+             fhir:StructureMap.group.rule.target.element [ fhir:value "contact" ] ;
+             fhir:StructureMap.group.rule.target.variable [ fhir:value "contact" ]
+           ] ;
+           fhir:StructureMap.group.rule.rule [
+             fhir:index 0 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "caregiverName" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-full-name').answer.value.exists() or item.where(linkId = 'caregiver-given-name').answer.value.exists() or item.where(linkId = 'caregiver-family-name').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "contact" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "name" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "cn" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "HumanName" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiver-full-name" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-full-name').answer.value.exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "cn" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "text" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-full-name').answer.value" ]
+                 ]
+               ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiver-given-name" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-given-name').answer.value.exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "cn" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "given" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-given-name').answer.value" ]
+                 ]
+               ]
+             ], [
+               fhir:index 2 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiver-family-name" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-family-name').answer.value.exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "cn" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "family" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-family-name').answer.value" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 1 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "caregiverPhone" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-gsm').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "contact" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "telecom" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "phone" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "ContactPoint" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "phoneFields" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "phone" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "system" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "phone" ]
+                 ]
+               ], [
+                 fhir:index 1 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "phone" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "value" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-gsm').answer.value" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 2 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "caregiverRelationship" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-relationship').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "contact" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "relationship" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "rel" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "relationshipCoding" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "rel" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "coding" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-relationship').answer.value.ofType(Coding)" ]
+                 ]
+               ]
+             ]
+           ], [
+             fhir:index 3 ;
+             fhir:StructureMap.group.rule.name [ fhir:value "caregiverAddress" ] ;
+             fhir:StructureMap.group.rule.source [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+               fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-address-line').answer.value.exists() or item.where(linkId = 'caregiver-street-settlement').answer.value.exists() or item.where(linkId = 'caregiver-city').answer.value.exists() or item.where(linkId = 'caregiver-lga').answer.value.exists() or item.where(linkId = 'caregiver-state').answer.value.exists() or item.where(linkId = 'caregiver-ward').answer.value.exists()" ]
+             ] ;
+             fhir:StructureMap.group.rule.target [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.target.context [ fhir:value "contact" ] ;
+               fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+               fhir:StructureMap.group.rule.target.element [ fhir:value "address" ] ;
+               fhir:StructureMap.group.rule.target.variable [ fhir:value "caregiverAddr" ] ;
+               fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+               fhir:StructureMap.group.rule.target.parameter [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Address" ]
+               ]
+             ] ;
+             fhir:StructureMap.group.rule.rule [
+               fhir:index 0 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiverLine" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-address-line').answer.value.exists() or item.where(linkId = 'caregiver-street-settlement').answer.value.exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverAddr" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "line" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "iif(item.where(linkId = 'caregiver-address-line').answer.value.exists() and item.where(linkId = 'caregiver-street-settlement').answer.value.exists(), item.where(linkId = 'caregiver-address-line').answer.value & ' ' & item.where(linkId = 'caregiver-street-settlement').answer.value, item.where(linkId = 'caregiver-address-line').answer.value & item.where(linkId = 'caregiver-street-settlement').answer.value)" ]
+                 ]
+               ]
+             ], [
+               fhir:index 1 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiver-city" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-city').answer.value.exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverAddr" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "city" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-city').answer.value" ]
+                 ]
+               ]
+             ], [
+               fhir:index 2 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiver-lga" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-lga').answer.value.ofType(Coding).code.exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverAddr" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "district" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-lga').answer.value.ofType(Coding).code" ]
+                 ]
+               ]
+             ], [
+               fhir:index 3 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiver-state" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-state').answer.value.ofType(Coding).code.exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverAddr" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "state" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-state').answer.value.ofType(Coding).code" ]
+                 ]
+               ]
+             ], [
+               fhir:index 4 ;
+               fhir:StructureMap.group.rule.name [ fhir:value "caregiverWard" ] ;
+               fhir:StructureMap.group.rule.source [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ] ;
+                 fhir:StructureMap.group.rule.source.condition [ fhir:value "item.where(linkId = 'caregiver-ward').answer.value.ofType(Coding).exists()" ]
+               ] ;
+               fhir:StructureMap.group.rule.target [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverAddr" ] ;
+                 fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                 fhir:StructureMap.group.rule.target.element [ fhir:value "extension" ] ;
+                 fhir:StructureMap.group.rule.target.variable [ fhir:value "caregiverWardExt" ] ;
+                 fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+                 fhir:StructureMap.group.rule.target.parameter [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "Extension" ]
+                 ]
+               ] ;
+               fhir:StructureMap.group.rule.rule [
+                 fhir:index 0 ;
+                 fhir:StructureMap.group.rule.name [ fhir:value "caregiverWardUrl" ] ;
+                 fhir:StructureMap.group.rule.source [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ]
+                 ] ;
+                 fhir:StructureMap.group.rule.target [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverWardExt" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "url" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "copy" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-administrative-ward" ]
+                   ]
+                 ], [
+                   fhir:index 1 ;
+                   fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverWardExt" ] ;
+                   fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                   fhir:StructureMap.group.rule.target.element [ fhir:value "value" ] ;
+                   fhir:StructureMap.group.rule.target.variable [ fhir:value "caregiverWardCC" ] ;
+                   fhir:StructureMap.group.rule.target.transform [ fhir:value "create" ] ;
+                   fhir:StructureMap.group.rule.target.parameter [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "CodeableConcept" ]
+                   ]
+                 ] ;
+                 fhir:StructureMap.group.rule.rule [
+                   fhir:index 0 ;
+                   fhir:StructureMap.group.rule.name [ fhir:value "caregiverWardCoding" ] ;
+                   fhir:StructureMap.group.rule.source [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.source.context [ fhir:value "cg1" ]
+                   ] ;
+                   fhir:StructureMap.group.rule.target [
+                     fhir:index 0 ;
+                     fhir:StructureMap.group.rule.target.context [ fhir:value "caregiverWardCC" ] ;
+                     fhir:StructureMap.group.rule.target.contextType [ fhir:value "variable" ] ;
+                     fhir:StructureMap.group.rule.target.element [ fhir:value "coding" ] ;
+                     fhir:StructureMap.group.rule.target.transform [ fhir:value "evaluate" ] ;
+                     fhir:StructureMap.group.rule.target.parameter [
+                       fhir:index 0 ;
+                       fhir:StructureMap.group.rule.target.parameter.valueId [ fhir:value "cg1" ]
+                     ], [
+                       fhir:index 1 ;
+                       fhir:StructureMap.group.rule.target.parameter.valueString [ fhir:value "item.where(linkId = 'caregiver-ward').answer.value.ofType(Coding)" ]
+                     ]
+                   ]
+                 ]
+               ]
+             ]
+           ]
+         ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/StructureMap/ng-imm-client-registration-map.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,70 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Immunization/NgImmUpdatedPenta301> a fhir:Immunization ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "NgImmUpdatedPenta301"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir-ig.digitalhealth.gov.ng/StructureDefinition/ng-immunization>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Pentavalent 3 administered to Ada Okafor at the catch-up visit.</div>"
+  ] ;
+  fhir:Immunization.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifiers/immunization" ] ;
+     fhir:Identifier.value [ fhir:value "DEMO-IMM-001-CATCHUP-W14-PENTA3" ]
+  ] ;
+  fhir:Immunization.status [ fhir:value "completed"] ;
+  fhir:Immunization.vaccineCode [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://fhir-ig.digitalhealth.gov.ng/CodeSystem/ng-vaccine-local-cs" ] ;
+       fhir:Coding.code [ fhir:value "IMMZ.Z.DE14" ] ;
+       fhir:Coding.display [ fhir:value "Pentavalent 3" ]
+     ]
+  ] ;
+  fhir:Immunization.patient [
+     fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000002" ]
+  ] ;
+  fhir:Immunization.occurrenceDateTime [ fhir:value "2027-04-10T09:10:00+01:00"^^xsd:dateTime] ;
+  fhir:Immunization.primarySource [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Immunization.lotNumber [ fhir:value "DEMO-PENTA-003"] ;
+  fhir:Immunization.doseQuantity [
+     fhir:Quantity.value [ fhir:value "0.5"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "mL" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "mL" ]
+  ] ;
+  fhir:Immunization.performer [
+     fhir:index -1 ;
+     fhir:Immunization.performer.actor [
+       fhir:Reference.reference [ fhir:value "urn:uuid:50000000-0000-4000-8000-000000000003" ]
+     ]
+  ] ;
+  fhir:Immunization.note [
+     fhir:index -1 ;
+     fhir:Annotation.text [ fhir:value "Catch-up dose for missed 14-week appointment on 2027-03-09, administered on 2027-04-10." ]
+  ] ;
+  fhir:Immunization.protocolApplied [
+     fhir:index -1 ;
+     fhir:Immunization.protocolApplied.doseNumberPositiveInt [ fhir:value "3"^^xsd:positiveInteger ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir-ig.digitalhealth.gov.ng/Immunization/NgImmUpdatedPenta301.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+
